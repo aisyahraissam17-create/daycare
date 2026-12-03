@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <filter id="craftShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="5" stdDeviation="5" flood-color="#4B5563" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Wooden Craft Table Background -->
+  <rect width="500" height="500" rx="32" fill="#FBF7EE"/>
+  <rect x="20" y="20" width="460" height="460" rx="24" fill="#F8F3E6" stroke="#E6DEC9" stroke-width="2"/>
+
+  <!-- Paper 1: Rainbow & Sun Drawing -->
+  <g transform="translate(60, 50) rotate(-6)" filter="url(#craftShadow)">
+    <rect width="210" height="260" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <!-- Rainbow arcs -->
+    <path d="M 30,150 A 75,75 0 0,1 180,150" fill="none" stroke="#EF4444" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 45,150 A 60,60 0 0,1 165,150" fill="none" stroke="#F59E0B" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 60,150 A 45,45 0 0,1 150,150" fill="none" stroke="#10B981" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 75,150 A 30,30 0 0,1 135,150" fill="none" stroke="#3B82F6" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 90,150 A 15,15 0 0,1 120,150" fill="none" stroke="#8B5CF6" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Happy Clouds -->
+    <ellipse cx="40" cy="150" rx="22" ry="16" fill="#93C5FD"/>
+    <ellipse cx="170" cy="150" rx="22" ry="16" fill="#93C5FD"/>
+
+    <!-- Handprint stamp in corner -->
+    <circle cx="105" cy="205" r="16" fill="#F43F5E" opacity="0.65"/>
+    <circle cx="85" cy="180" r="5" fill="#F43F5E" opacity="0.65"/>
+    <circle cx="95" cy="170" r="5.5" fill="#F43F5E" opacity="0.65"/>
+    <circle cx="110" cy="170" r="5.5" fill="#F43F5E" opacity="0.65"/>
+    <circle cx="125" cy="175" r="5" fill="#F43F5E" opacity="0.65"/>
+  </g>
+
+  <!-- Paper 2: Stick figures Family Drawing (like in screenshot) -->
+  <g transform="translate(230, 180) rotate(8)" filter="url(#craftShadow)">
+    <rect width="210" height="260" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <!-- Child stick figure 1 (Mom/Teacher) -->
+    <circle cx="70" cy="70" r="22" fill="none" stroke="#1F2937" stroke-width="4"/>
+    <!-- Eyes & smile -->
+    <circle cx="63" cy="66" r="3" fill="#1F2937"/>
+    <circle cx="77" cy="66" r="3" fill="#1F2937"/>
+    <path d="M 64,78 Q 70,84 76,78" stroke="#EF4444" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Body & triangle dress -->
+    <path d="M 70,92 L 70,165 M 35,165 L 105,165 L 70,105 Z" fill="#EC4899" stroke="#1F2937" stroke-width="4"/>
+    <!-- Arms -->
+    <path d="M 40,115 L 70,110 L 100,115" stroke="#1F2937" stroke-width="4" stroke-linecap="round"/>
+    <!-- Legs -->
+    <path d="M 55,165 L 55,210 M 85,165 L 85,210" stroke="#1F2937" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Child stick figure 2 (Little kid) -->
+    <circle cx="145" cy="110" r="16" fill="none" stroke="#1F2937" stroke-width="3.5"/>
+    <circle cx="140" cy="108" r="2" fill="#1F2937"/>
+    <circle cx="150" cy="108" r="2" fill="#1F2937"/>
+    <path d="M 141,116 Q 145,120 149,116" stroke="#EF4444" stroke-width="2.5" fill="none"/>
+    <path d="M 145,126 L 145,175" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M 125,145 L 145,138 L 165,145" stroke="#1F2937" stroke-width="3.5"/>
+    <path d="M 135,175 L 135,210 M 155,175 L 155,210" stroke="#1F2937" stroke-width="3.5"/>
+    
+    <!-- Big red crayon heart -->
+    <path d="M 105, 45 C 98, 32 75, 36 75, 50 C 75, 68 105, 88 105, 88 C 105, 88 135, 68 135, 50 C 135, 36 112, 32 105, 45 Z" fill="#EF4444" opacity="0.8"/>
+  </g>
+
+  <!-- Colorful crayons on table -->
+  <g transform="translate(60, 390) rotate(-18)">
+    <rect width="80" height="14" rx="3" fill="#3B82F6"/>
+    <polygon points="80,0 95,7 80,14" fill="#1D4ED8"/>
+  </g>
+  <g transform="translate(100, 420) rotate(-5)">
+    <rect width="85" height="14" rx="3" fill="#F59E0B"/>
+    <polygon points="85,0 100,7 85,14" fill="#B45309"/>
+  </g>
+  <g transform="translate(150, 440) rotate(10)">
+    <rect width="80" height="14" rx="3" fill="#10B981"/>
+    <polygon points="80,0 95,7 80,14" fill="#047857"/>
+  </g>
+</svg>

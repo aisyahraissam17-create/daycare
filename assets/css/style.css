@@ -1,0 +1,172 @@
+/* ==========================================================================
+   Little Steps Day Care - Custom Stylesheet
+   Modern, child-friendly pastel palette with playful micro-interactions
+   ========================================================================== */
+
+:root {
+  --brand-purple: #7C3AED;
+  --brand-purple-light: #EDE9FE;
+  --brand-purple-dark: #5B21B6;
+  --brand-yellow: #F59E0B;
+  --brand-yellow-light: #FEF3C7;
+  --brand-coral: #F43F5E;
+  --brand-teal: #0D9488;
+  --brand-bg: #FCFBF7;
+  --card-bg: #FFFFFF;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: #1F2937;
+  overflow-x: hidden;
+}
+
+/* Cute Font for Headings */
+.font-bubble {
+  font-family: 'Quicksand', 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F4F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #DDD6FE;
+  border-radius: 9999px;
+  border: 2px solid #F3F4F6;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A78BFA;
+}
+
+/* Floating Animation */
+@keyframes softFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: softFloat 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: softFloat 5s ease-in-out infinite 1.5s;
+}
+
+/* Card Hover Shadows */
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(124, 58, 237, 0.12), 0 8px 15px -6px rgba(0, 0, 0, 0.05);
+}
+
+/* Pastel Borders & Badges */
+.badge-border {
+  border-bottom: 4px solid var(--brand-yellow);
+}
+
+.badge-purple {
+  border-bottom: 4px solid var(--brand-purple);
+}
+
+/* Image framing guarantee - NO CUT OFF */
+.teacher-photo-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+}
+
+.teacher-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center; /* Prioritizes head & shoulders framing */
+  transition: transform 0.5s ease;
+}
+
+.teacher-photo-frame:hover img {
+  transform: scale(1.03);
+}
+
+/* Tab active and inactive styles */
+.tab-btn {
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #7C3AED 0%, #6D28D9 100%);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px -4px rgba(124, 58, 237, 0.4);
+  transform: translateY(-2px);
+}
+
+.tab-btn.active .tab-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+.tab-btn:not(.active) {
+  background-color: #FFFFFF;
+  color: #4B5563;
+  border: 1px solid #E5E7EB;
+}
+
+.tab-btn:not(.active):hover {
+  background-color: #F9FAFB;
+  border-color: #DDD6FE;
+  color: #7C3AED;
+}
+
+/* Tab Pane Transitions */
+.tab-pane {
+  display: none;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.tab-pane.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Instagram Post Frame */
+.ig-post-card {
+  transition: all 0.3s ease;
+}
+.ig-post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px -8px rgba(225, 48, 108, 0.18);
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  background-color: rgba(17, 24, 39, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+/* Subtle Dot Pattern */
+.bg-dots-pattern {
+  background-image: radial-gradient(#DDD6FE 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sarahBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3F4F6" />
+      <stop offset="50%" stop-color="#E5E7EB" />
+      <stop offset="100%" stop-color="#D1D5DB" />
+    </linearGradient>
+    <linearGradient id="dressGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F2937" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Interior Window / Sheer White Curtains (matching screenshot) -->
+  <rect width="400" height="500" fill="url(#sarahBg)"/>
+  
+  <!-- Sheer Curtains texture on left -->
+  <path d="M 0,0 L 150,0 C 130,150 170,300 130,500 L 0,500 Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M 40,0 C 70,180 50,320 80,500" stroke="#E5E7EB" stroke-width="4" fill="none" opacity="0.5"/>
+  <path d="M 90,0 C 120,180 100,320 130,500" stroke="#E5E7EB" stroke-width="3" fill="none" opacity="0.4"/>
+
+  <!-- Body / Elegant Black/Navy Sleeveless Dress (matching screenshot) -->
+  <g transform="translate(210, 310)">
+    <!-- Elegant Dark Top/Dress -->
+    <path d="M -75,35 C -75,-25 -45,-45 -22,-45 L 22,-45 C 45,-45 75,-25 75,35 L 85,190 L -85,190 Z" fill="url(#dressGrad)"/>
+    
+    <!-- Gentle neckline -->
+    <path d="M -22,-45 Q 0,-30 22,-45" stroke="#FDE047" stroke-width="1.5" fill="none" opacity="0.7"/>
+
+    <!-- Arms -->
+    <path d="M -75,30 C -85,90 -65,150 -40,180" stroke="#FFEDD5" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M 75,30 C 85,90 65,150 40,180" stroke="#FFEDD5" stroke-width="26" stroke-linecap="round" fill="none"/>
+
+    <!-- Clasped hands in front (warm, welcoming psychologist posture) -->
+    <ellipse cx="0" cy="170" rx="20" ry="14" fill="#FED7AA"/>
+  </g>
+
+  <!-- Neck -->
+  <rect x="193" y="225" width="34" height="48" rx="8" fill="#FED7AA"/>
+
+  <!-- Blonde / Light Brown Curly Hair (Back) -->
+  <path d="M 130, 180 C 120, 270 135, 340 160, 370 C 170, 330 165, 250 160, 200 Z" fill="#B45309"/>
+  <path d="M 290, 180 C 300, 270 285, 340 260, 370 C 250, 330 255, 250 260, 200 Z" fill="#B45309"/>
+
+  <!-- Face Head -->
+  <ellipse cx="210" cy="195" rx="52" ry="65" fill="#FFEDD5"/>
+
+  <!-- Hair Front / Soft Blonde Curls (matching screenshot) -->
+  <path d="M 150, 175 C 145, 115 170, 95 210, 95 C 250, 95 275, 115 270, 175 C 255, 135 235, 135 210, 135 C 180, 135 165, 150 150, 175 Z" fill="#D97706"/>
+  
+  <!-- Soft curls framing face -->
+  <circle cx="152" cy="180" r="14" fill="#F59E0B"/>
+  <circle cx="150" cy="210" r="13" fill="#D97706"/>
+  <circle cx="155" cy="240" r="11" fill="#B45309"/>
+  
+  <circle cx="268" cy="180" r="14" fill="#F59E0B"/>
+  <circle cx="270" cy="210" r="13" fill="#D97706"/>
+  <circle cx="265" cy="240" r="11" fill="#B45309"/>
+
+  <!-- Eyebrows -->
+  <path d="M 175,166 Q 188,160 200,166" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 220,166 Q 232,160 245,165" fill="none" stroke="#78350F" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Kind Eyes -->
+  <ellipse cx="188" cy="180" rx="8" ry="6" fill="#FFFFFF"/>
+  <circle cx="188" cy="180" r="4.5" fill="#1E3A8A"/>
+  <circle cx="186" cy="178" r="1.5" fill="#FFFFFF"/>
+  <path d="M 178,178 Q 188,173 198,178" fill="none" stroke="#1F2937" stroke-width="1.8"/>
+
+  <ellipse cx="232" cy="180" rx="8" ry="6" fill="#FFFFFF"/>
+  <circle cx="232" cy="180" r="4.5" fill="#1E3A8A"/>
+  <circle cx="230" cy="178" r="1.5" fill="#FFFFFF"/>
+  <path d="M 222,178 Q 232,173 242,178" fill="none" stroke="#1F2937" stroke-width="1.8"/>
+
+  <!-- Nose -->
+  <path d="M 208,185 Q 210,198 215,198" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Gentle Warm Smile -->
+  <path d="M 196,215 Q 210,228 224,215" fill="#FB7185" opacity="0.85"/>
+  <path d="M 197,215 Q 210,223 223,215" fill="#FFFFFF"/>
+  <path d="M 194,214 Q 210,226 226,214" fill="none" stroke="#E11D48" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="176" cy="202" rx="7" ry="4.5" fill="#FDA4AF" opacity="0.5"/>
+  <ellipse cx="244" cy="202" rx="7" ry="4.5" fill="#FDA4AF" opacity="0.5"/>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roofGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+    <linearGradient id="houseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#7C3AED" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background Cute Badge Card -->
+  <rect x="15" y="10" width="290" height="260" rx="28" fill="#FFFDF8" stroke="#FDE68A" stroke-width="2.5" filter="url(#softShadow)"/>
+
+  <!-- Sun Rays & Smiling Sun -->
+  <g transform="translate(230, 48)">
+    <!-- Sun Rays -->
+    <path d="M 0,-24 L 0,-29 M 17,-17 L 21,-21 M 24,0 L 29,0 M 17,17 L 21,21 M 0,24 L 0,29 M -17,17 L -21,21 M -24,0 L -29,0 M -17,-17 L -21,-21" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+    <!-- Sun Circle -->
+    <circle cx="0" cy="0" r="18" fill="url(#sunGrad)"/>
+    <!-- Sun Face -->
+    <circle cx="-5" cy="-3" r="2" fill="#78350F"/>
+    <circle cx="5" cy="-3" r="2" fill="#78350F"/>
+    <path d="M -6,5 Q 0,11 6,5" fill="none" stroke="#78350F" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-9" cy="2" r="2.5" fill="#F43F5E" opacity="0.4"/>
+    <circle cx="9" cy="2" r="2.5" fill="#F43F5E" opacity="0.4"/>
+  </g>
+
+  <!-- House Roof & Frame -->
+  <g transform="translate(70, 35)">
+    <!-- Roof outline -->
+    <path d="M 0,46 L 90,0 L 180,46" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- House outline -->
+    <rect x="25" y="44" width="130" height="70" rx="8" fill="url(#houseGrad)" stroke="#F59E0B" stroke-width="3"/>
+    
+    <!-- Heart over roof -->
+    <path d="M 90, -10 C 86, -18 72, -16 72, -8 C 72, 3 90, 14 90, 14 C 90, 14 108, 3 108, -8 C 108, -16 94, -18 90, -10 Z" fill="#F43F5E" opacity="0.85"/>
+  </g>
+
+  <!-- Cute Kids Inside House -->
+  <!-- Kid 1 (Boy on left) -->
+  <g transform="translate(115, 82)">
+    <!-- Hair -->
+    <path d="M -16,-4 C -16,-18 16,-18 16,-4 C 18,-3 14,8 10,8 C 7,8 2,4 -16,-4 Z" fill="#8B4513"/>
+    <!-- Face -->
+    <ellipse cx="0" cy="4" rx="14" ry="13" fill="#FFE4C4"/>
+    <!-- Eyes -->
+    <circle cx="-5" cy="3" r="2" fill="#3E2723"/>
+    <circle cx="5" cy="3" r="2" fill="#3E2723"/>
+    <circle cx="-4" cy="2" r="0.6" fill="#FFFFFF"/>
+    <circle cx="6" cy="2" r="0.6" fill="#FFFFFF"/>
+    <!-- Cheeks -->
+    <ellipse cx="-8" cy="7" rx="2.5" ry="1.5" fill="#FF8A80" opacity="0.7"/>
+    <ellipse cx="8" cy="7" rx="2.5" ry="1.5" fill="#FF8A80" opacity="0.7"/>
+    <!-- Smile -->
+    <path d="M -4,7 Q 0,11 4,7" fill="none" stroke="#3E2723" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Body/Shirt -->
+    <path d="M -13,16 C -13,16 -12,32 -6,32 L 6,32 C 12,32 13,16 13,16 Z" fill="#3B82F6"/>
+  </g>
+
+  <!-- Kid 2 (Girl with pigtails on right) -->
+  <g transform="translate(165, 82)">
+    <!-- Pigtails -->
+    <ellipse cx="-16" cy="-2" rx="5" ry="7" fill="#5D4037" transform="rotate(-15, -16, -2)"/>
+    <ellipse cx="16" cy="-2" rx="5" ry="7" fill="#5D4037" transform="rotate(15, 16, -2)"/>
+    <circle cx="-14" cy="2" r="2.5" fill="#EC4899"/>
+    <circle cx="14" cy="2" r="2.5" fill="#EC4899"/>
+    <!-- Hair & Bangs -->
+    <ellipse cx="0" cy="-2" rx="15" ry="12" fill="#5D4037"/>
+    <path d="M -14,-4 Q -4,2 0,-3 Q 5,3 14,-4" fill="#5D4037"/>
+    <!-- Face -->
+    <ellipse cx="0" cy="4" rx="13" ry="12" fill="#FFE4C4"/>
+    <!-- Eyes -->
+    <path d="M -6,3 Q -4,1 -2,3" fill="none" stroke="#3E2723" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 2,3 Q 4,1 6,3" fill="none" stroke="#3E2723" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Cheeks -->
+    <ellipse cx="-7" cy="7" rx="2.5" ry="1.5" fill="#FF8A80" opacity="0.8"/>
+    <ellipse cx="7" cy="7" rx="2.5" ry="1.5" fill="#FF8A80" opacity="0.8"/>
+    <!-- Smile -->
+    <path d="M -3,8 Q 0,11 3,8" fill="none" stroke="#3E2723" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Body/Dress -->
+    <path d="M -12,16 C -12,16 -10,32 -4,32 L 4,32 C 10,32 12,16 12,16 Z" fill="#EC4899"/>
+  </g>
+
+  <!-- Little Stars / Sparkles -->
+  <g fill="#F59E0B">
+    <path d="M 52,90 Q 52,95 47,95 Q 52,95 52,100 Q 52,95 57,95 Q 52,95 52,90 Z" />
+    <path d="M 240,115 Q 240,118 237,118 Q 240,118 240,121 Q 240,118 243,118 Q 240,118 240,115 Z" />
+  </g>
+
+  <!-- Typography: Little Steps Day Care -->
+  <!-- "Little" -->
+  <text x="160" y="180" font-family="'Quicksand', 'Nunito', 'Segoe UI', cursive, sans-serif" font-weight="900" font-size="34" text-anchor="middle" letter-spacing="1">
+    <tspan fill="#F59E0B">L</tspan><tspan fill="#EC4899">i</tspan><tspan fill="#8B5CF6">t</tspan><tspan fill="#3B82F6">t</tspan><tspan fill="#10B981">l</tspan><tspan fill="#F59E0B">e</tspan>
+  </text>
+
+  <!-- "Steps" -->
+  <text x="160" y="215" font-family="'Quicksand', 'Nunito', 'Segoe UI', cursive, sans-serif" font-weight="900" font-size="38" text-anchor="middle" letter-spacing="2">
+    <tspan fill="#8B5CF6">S</tspan><tspan fill="#EC4899">t</tspan><tspan fill="#F59E0B">e</tspan><tspan fill="#3B82F6">p</tspan><tspan fill="#10B981">s</tspan>
+  </text>
+
+  <!-- Tiny Footprints -->
+  <g fill="#8B5CF6" opacity="0.65" transform="translate(100, 235) scale(0.6)">
+    <ellipse cx="6" cy="12" rx="4.5" ry="7" transform="rotate(-15, 6, 12)"/>
+    <circle cx="3" cy="2" r="1.5"/>
+    <circle cx="7" cy="1.5" r="1.5"/>
+    <circle cx="11" cy="3" r="1.5"/>
+  </g>
+  <g fill="#F59E0B" opacity="0.65" transform="translate(205, 235) scale(0.6)">
+    <ellipse cx="6" cy="12" rx="4.5" ry="7" transform="rotate(15, 6, 12)"/>
+    <circle cx="1" cy="3" r="1.5"/>
+    <circle cx="5" cy="1.5" r="1.5"/>
+    <circle cx="9" cy="2" r="1.5"/>
+  </g>
+
+  <!-- "DAY CARE" badge subtitle -->
+  <text x="160" y="247" font-family="'Quicksand', 'Nunito', 'Segoe UI', sans-serif" font-weight="800" font-size="13" fill="#6B7280" text-anchor="middle" letter-spacing="4">
+    DAY CARE
+  </text>
+</svg>

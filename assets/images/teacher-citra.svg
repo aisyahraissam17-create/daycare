@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="citraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="scrubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Clean Clinic / Daycare Health Room -->
+  <rect width="400" height="500" fill="url(#citraBg)"/>
+  
+  <!-- Subtle healthcare cross watermark on background -->
+  <g opacity="0.06" fill="#0891B2">
+    <rect x="280" y="80" width="80" height="24" rx="4"/>
+    <rect x="308" y="52" width="24" height="80" rx="4"/>
+  </g>
+
+  <!-- Body / Medical Scrubs (Teal/Cyan scrub top, arms crossed, matching screenshot) -->
+  <g transform="translate(200, 310)">
+    <!-- Scrub Top (V-Neck) -->
+    <path d="M -85,45 C -85,-20 -50,-45 -22,-45 L 22,-45 C 50,-45 85,-20 85,45 L 100,190 L -100,190 Z" fill="url(#scrubGrad)"/>
+    
+    <!-- V-neck collar -->
+    <path d="M -22,-45 L 0,-15 L 22,-45" stroke="#155E75" stroke-width="3" fill="none"/>
+    <path d="M -22,-45 L 0,-15 L 22,-45 Z" fill="#FFE4E6" opacity="0.5"/>
+
+    <!-- Daycare Clinic Embroidered Logo on Pocket -->
+    <rect x="40" y="0" width="30" height="26" rx="4" fill="#0E7490" opacity="0.4"/>
+    <circle cx="55" cy="13" r="6" fill="#FFFFFF" opacity="0.8"/>
+    <path d="M 52,13 L 58,13 M 55,10 L 55,16" stroke="#0891B2" stroke-width="2"/>
+
+    <!-- Arms Crossed in Front (Confident, professional, caring pose) -->
+    <!-- Left arm over right -->
+    <path d="M -80,35 C -60,90 -20,130 50,110" stroke="#0891B2" stroke-width="34" stroke-linecap="round" fill="none"/>
+    <path d="M 80,35 C 60,90 20,130 -50,110" stroke="#06B6D4" stroke-width="34" stroke-linecap="round" fill="none"/>
+
+    <!-- Hands tucked in arms -->
+    <ellipse cx="-40" cy="100" rx="14" ry="10" fill="#FED7AA"/>
+    <ellipse cx="45" cy="100" rx="14" ry="10" fill="#FED7AA"/>
+  </g>
+
+  <!-- Neck -->
+  <rect x="183" y="222" width="34" height="50" rx="8" fill="#FED7AA"/>
+
+  <!-- Dark Wavy/Voluminous Hair (Back) -->
+  <path d="M 120, 170 C 105, 260 120, 330 145, 360 C 155, 320 150, 240 150, 190 Z" fill="#1C1917"/>
+  <path d="M 280, 170 C 295, 260 280, 330 255, 360 C 245, 320 250, 240 250, 190 Z" fill="#1C1917"/>
+
+  <!-- Face Head -->
+  <ellipse cx="200" cy="192" rx="52" ry="64" fill="#FFEDD5"/>
+
+  <!-- Dark Brunette Voluminous Hair Front (matching screenshot 3rd image) -->
+  <path d="M 135, 165 C 130, 105 160, 85 200, 85 C 240, 85 270, 105 265, 165 C 250, 125 230, 125 200, 125 C 170, 125 150, 140 135, 165 Z" fill="#292524"/>
+  
+  <!-- Waves falling down shoulders -->
+  <path d="M 138, 150 C 130, 200 128, 270 142, 310 C 150, 260 152, 200 145, 160 Z" fill="#292524"/>
+  <path d="M 262, 150 C 270, 200 272, 270 258, 310 C 250, 260 248, 200 255, 160 Z" fill="#292524"/>
+
+  <!-- Eyebrows -->
+  <path d="M 166,163 Q 178,157 190,163" fill="none" stroke="#1C1917" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 210,163 Q 222,157 234,163" fill="none" stroke="#1C1917" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Bright, expressive eyes -->
+  <ellipse cx="178" cy="177" rx="8" ry="6" fill="#FFFFFF"/>
+  <circle cx="178" cy="177" r="4.5" fill="#292524"/>
+  <circle cx="176" cy="175" r="1.5" fill="#FFFFFF"/>
+  <path d="M 168,175 Q 178,170 188,175" fill="none" stroke="#1F2937" stroke-width="1.8"/>
+
+  <ellipse cx="222" cy="177" rx="8" ry="6" fill="#FFFFFF"/>
+  <circle cx="222" cy="177" r="4.5" fill="#292524"/>
+  <circle cx="220" cy="175" r="1.5" fill="#FFFFFF"/>
+  <path d="M 212,175 Q 222,170 232,175" fill="none" stroke="#1F2937" stroke-width="1.8"/>
+
+  <!-- Nose -->
+  <path d="M 198,182 Q 200,195 204,195" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Warm, beaming smile -->
+  <path d="M 185,212 Q 200,226 215,212" fill="#E11D48" opacity="0.85"/>
+  <path d="M 187,212 Q 200,220 213,212" fill="#FFFFFF"/>
+  <path d="M 183,211 Q 200,225 217,211" fill="none" stroke="#BE123C" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Soft Cheeks -->
+  <ellipse cx="166" cy="198" rx="7" ry="4.5" fill="#FDA4AF" opacity="0.45"/>
+  <ellipse cx="234" cy="198" rx="7" ry="4.5" fill="#FDA4AF" opacity="0.45"/>
+
+  <!-- Stethoscope around neck -->
+  <path d="M 175,250 C 160,285 160,335 185,345 C 195,350 205,348 205,335" fill="none" stroke="#475569" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="205" cy="335" r="9" fill="#94A3B8" stroke="#334155" stroke-width="2"/>
+</svg>
