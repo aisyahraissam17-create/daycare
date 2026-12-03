@@ -1,0 +1,1755 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Steps Day Care - Tempat Tumbuh Kembang & Edukasi Penuh Kasih</title>
+  
+  <!-- SEO & Social Meta -->
+  <meta name="description" content="Little Steps Day Care adalah penitipan anak & preschool terpercaya dengan stimulasi sensorik, kurikulum bermain & belajar, pengasuh tersertifikasi, dan konsultasi langsung dengan guru.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+
+  <!-- Google Fonts: Quicksand (headings) & Plus Jakarta Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              purple: '#7C3AED',
+              purpleLight: '#EDE9FE',
+              purpleDark: '#5B21B6',
+              yellow: '#F59E0B',
+              yellowLight: '#FEF3C7',
+              coral: '#F43F5E',
+              teal: '#0D9488',
+              bg: '#FCFBF7',
+            }
+          },
+          fontFamily: {
+            bubble: ['Quicksand', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#FCFBF7] text-gray-800 antialiased selection:bg-purple-200 selection:text-purple-900">
+
+<!-- ==========================================================================
+     SECTION 1: HEADER & NAVIGATION BAR
+     ========================================================================== -->
+<!-- Top Announcement Banner -->
+<div class="bg-gradient-to-r from-purple-700 via-purple-600 to-indigo-700 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium shadow-sm">
+  <div class="container mx-auto flex items-center justify-center gap-2 flex-wrap">
+    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-amber-400 text-purple-950">
+      ✨ Pendaftaran Dibuka
+    </span>
+    <span>Trial Class Gratis 1 Hari & Konsultasi Tumbuh Kembang bersama Guru Kami!</span>
+    <a href="#guru" class="underline font-bold hover:text-amber-300 transition-colors ml-1">Pilih Guru Konsul &rarr;</a>
+  </div>
+</div>
+
+<!-- Sticky Main Navbar -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-purple-100 shadow-sm transition-all duration-300">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      
+      <!-- Brand Logo: Baby Grow Day Care Center -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-2xl bg-[#E8F5E9] p-0.5 border-2 border-[#A5D6A7] shadow-sm group-hover:rotate-3 transition-transform overflow-hidden">
+          <img src="assets/images/hero-logo.jpg" alt="Baby Grow Day Care Center Logo" class="w-full h-full object-cover rounded-xl">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-bubble text-2xl font-bold tracking-tight text-gray-900 leading-none">
+            Baby <span class="text-purple-600">Grow</span>
+          </span>
+          <span class="text-[11px] font-bold text-teal-700 tracking-wider uppercase mt-0.5">
+            Day Care Center
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-600">
+        <a href="#beranda" class="hover:text-purple-600 transition-colors">Beranda</a>
+        <a href="#keunggulan" class="hover:text-purple-600 transition-colors">Keunggulan</a>
+        <a href="#guru" class="hover:text-purple-600 transition-colors flex items-center gap-1.5">
+          Tim Guru
+          <span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-1.5 py-0.5 rounded-full">Konsul</span>
+        </a>
+        <a href="#program" class="hover:text-purple-600 transition-colors">Kategori Usia (Tab)</a>
+        <a href="#instagram" class="hover:text-purple-600 transition-colors flex items-center gap-1">
+          <i data-lucide="instagram" class="w-4 h-4 text-pink-500"></i>
+          Instagram Daycare
+        </a>
+        <a href="#faq" class="hover:text-purple-600 transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Header CTA Buttons -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 bg-pink-50 hover:bg-pink-100 border border-pink-200 px-3.5 py-2 rounded-xl transition-all">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          @littlesteps.daycare_
+        </a>
+        <button onclick="directBookPackage('toddler')" 
+                class="inline-flex items-center gap-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
+          <i data-lucide="calendar-check" class="w-4 h-4"></i>
+          Booking Paket (Auto WA)
+        </button>
+      </div>
+
+      <!-- Mobile Menu Hamburger Button -->
+      <button id="mobileMenuToggle" class="md:hidden p-2 rounded-xl text-gray-600 hover:bg-purple-50 hover:text-purple-600 focus:outline-none" aria-label="Buka Menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu Drawer (Hidden by default) -->
+  <div id="mobileMenuDrawer" class="hidden md:hidden bg-white border-b border-purple-100 px-4 pt-3 pb-6 space-y-3">
+    <div class="flex justify-between items-center pb-2 border-b border-gray-100">
+      <span class="text-xs font-bold text-gray-400 uppercase tracking-wider">Navigasi Little Steps</span>
+      <button id="closeMobileMenu" class="p-1 text-gray-400 hover:text-gray-700">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div class="flex flex-col space-y-2 text-base font-medium">
+      <a href="#beranda" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5">Beranda</a>
+      <a href="#keunggulan" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5">Keunggulan Kami</a>
+      <a href="#guru" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5 flex items-center justify-between">
+        <span>Tim Guru & Konsultasi</span>
+        <span class="bg-amber-100 text-amber-800 text-xs px-2 py-0.5 rounded-full font-bold">No. Khusus</span>
+      </a>
+      <a href="#program" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5">Kategori Usia & Paket</a>
+      <a href="#instagram" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5 flex items-center gap-2">
+        <i data-lucide="instagram" class="w-4 h-4 text-pink-500"></i>
+        Instagram Resmi
+      </a>
+      <a href="#faq" class="mobile-nav-link text-gray-700 hover:text-purple-600 py-1.5">Tanya Jawab (FAQ)</a>
+    </div>
+    <div class="pt-3 border-t border-gray-100 flex flex-col gap-2">
+      <button onclick="directBookPackage('toddler')" class="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-bold text-center rounded-xl shadow-md">
+        Booking Paket Sekarang (Auto WA)
+      </button>
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="w-full py-2.5 bg-pink-50 text-pink-600 border border-pink-200 font-bold text-center rounded-xl flex items-center justify-center gap-2">
+        <i data-lucide="instagram" class="w-4 h-4"></i>
+        Follow @littlesteps.daycare_
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- ==========================================================================
+     SECTION 2: HERO SECTION
+     ========================================================================== -->
+<section id="beranda" class="relative overflow-hidden py-12 md:py-20 lg:py-24 bg-gradient-to-b from-purple-100/60 via-purple-50/40 to-transparent">
+  <!-- Decorative Floating Background Glow -->
+  <div class="absolute top-10 left-10 w-28 h-28 bg-amber-200/40 rounded-full blur-2xl pointer-events-none"></div>
+  <div class="absolute bottom-10 right-10 w-36 h-36 bg-purple-300/40 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+      
+      <!-- Left Column: Big Cute Logo Badge Card (Matching Screenshot) -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative w-full max-w-sm sm:max-w-md animate-float">
+          <!-- Ambient Glow -->
+          <div class="absolute -inset-2 bg-gradient-to-r from-amber-300 via-pink-300 to-purple-400 rounded-3xl blur-xl opacity-40"></div>
+          
+          <!-- Card Container -->
+          <div class="relative bg-white/95 backdrop-blur-sm p-5 sm:p-6 rounded-3xl border-4 border-[#C8E6C9] shadow-2xl flex flex-col items-center text-center">
+            <div class="w-60 h-60 sm:w-68 sm:h-68 rounded-2xl overflow-hidden shadow-sm border border-gray-100 bg-[#FCFBF7]">
+              <img src="assets/images/hero-logo.jpg" 
+                   alt="Baby Grow Day Care Center Logo" 
+                   class="w-full h-full object-cover filter drop-shadow-sm">
+            </div>
+            <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 px-4 py-1.5 rounded-full text-xs font-bold border border-emerald-200 mt-3">
+              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+              Baby Grow Day Care Center � Terakreditasi
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Headline, Description & Direct CTAs -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 text-amber-900 text-xs sm:text-sm font-bold border border-amber-300">
+          <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+          Rumah Kedua Paling Aman & Hangat untuk Si Kecil
+        </div>
+
+        <h1 class="font-bubble text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
+          Tumbuh Kembang Optimal, <br class="hidden sm:inline">
+          Aman & Penuh <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Kasih Sayang</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
+          Little Steps Day Care menghadirkan lingkungan asuh terpadu dengan stimulasi sensori, nutrisi seimbang, pendidik profesional, dan pemantauan transparan untuk mendukung masa emas si kecil setiap hari.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#program" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 active:scale-95 text-white font-bold text-base px-7 py-3.5 rounded-2xl shadow-lg shadow-amber-500/25 transition-all">
+            <i data-lucide="sparkles" class="w-5 h-5"></i>
+            Pilih Kategori Usia (Tab)
+          </a>
+          
+          <a href="#guru" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-purple-50 active:scale-95 text-purple-700 border-2 border-purple-300 hover:border-purple-500 font-bold text-base px-6 py-3.5 rounded-2xl shadow-sm transition-all">
+            <i data-lucide="phone-call" class="w-5 h-5 text-purple-600"></i>
+            Konsultasi Langsung Guru
+          </a>
+        </div>
+
+        <!-- Trust Badges Bar -->
+        <div class="pt-4 grid grid-cols-3 gap-3 max-w-md mx-auto lg:mx-0">
+          <div class="bg-white/80 border border-purple-100 rounded-xl p-2.5 text-center shadow-sm">
+            <div class="font-bubble text-lg sm:text-xl font-bold text-purple-700">1 : 3</div>
+            <div class="text-[11px] text-gray-500 font-medium">Rasio Pengasuh Ideal</div>
+          </div>
+          <div class="bg-white/80 border border-purple-100 rounded-xl p-2.5 text-center shadow-sm">
+            <div class="font-bubble text-lg sm:text-xl font-bold text-amber-600">CCTV 24/7</div>
+            <div class="text-[11px] text-gray-500 font-medium">Akses Pantau Ortu</div>
+          </div>
+          <div class="bg-white/80 border border-purple-100 rounded-xl p-2.5 text-center shadow-sm">
+            <div class="font-bubble text-lg sm:text-xl font-bold text-teal-600">3x Sehat</div>
+            <div class="text-[11px] text-gray-500 font-medium">Menu Bergizi & Buah</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 3: 4 KEUNGGULAN UTAMA (4 CARDS SESUAI SCREENSHOT)
+     ========================================================================== -->
+<section id="keunggulan" class="py-14 sm:py-18 bg-white border-y border-purple-50 relative">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="text-xs font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
+        Mengapa Little Steps?
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+        Standar Kualitas & Kenyamanan Terbaik untuk Si Kecil
+      </h2>
+      <p class="text-gray-500 text-sm sm:text-base mt-2">
+        Setiap aspek dirancang dengan cermat untuk memastikan keselamatan fisik, ketenangan emosional, dan stimulasi motorik optimal.
+      </p>
+    </div>
+
+    <!-- 4 Cards Grid with Bottom Gradient/Border Accent -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- Card 1: Lingkungan Aman & Nyaman -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md card-hover badge-purple flex flex-col items-center text-center">
+        <div class="w-16 h-16 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center mb-4 shadow-inner">
+          <i data-lucide="home" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+          Lingkungan Aman & Ramah Anak
+        </h3>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Ruangan ber-AC bebas sudut tajam (child-proof), sanitasi rutin berstandar RS, dan pantauan CCTV 24/7 yang dapat diakses orang tua.
+        </p>
+      </div>
+
+      <!-- Card 2: Aktivitas Edukatif & Sensori -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md card-hover badge-border flex flex-col items-center text-center">
+        <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4 shadow-inner">
+          <i data-lucide="party-popper" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+          Aktivitas Sensori & Edukatif
+        </h3>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Metode bermain bermakna, sensory path, pengenalan bahasa awal, motorik kasar & halus yang disesuaikan per tahap usia anak.
+        </p>
+      </div>
+
+      <!-- Card 3: Pendidik & Pengasuh Tersertifikasi -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md card-hover badge-purple flex flex-col items-center text-center">
+        <div class="w-16 h-16 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center mb-4 shadow-inner">
+          <i data-lucide="graduation-cap" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+          Pendidik & Pengasuh Ahli
+        </h3>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Lulusan PAUD, Psikologi, dan Keperawatan terlatih First Aid & CPR anak, siap memberikan pendampingan personal penuh empati.
+        </p>
+      </div>
+
+      <!-- Card 4: Gizi Sehat & Laporan Harian -->
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-md card-hover badge-border flex flex-col items-center text-center">
+        <div class="w-16 h-16 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4 shadow-inner">
+          <i data-lucide="apple" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+          Nutrisi Sehat & Laporan Harian
+        </h3>
+        <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+          Menu makan 3x + 2x snack bergizi tanpa MSG & pengawet, disertai buku laporan digital aktivitas harian si kecil via aplikasi.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 4: TIM PENDIDIK & PENGASUH (GURU)
+     * Aturan Khusus:
+       - Gambar dipastikan TIDAK KEPOTONG (Full vertical ratio, framing rapi)
+       - Nomor telepon HANYA ADA pada masing-masing guru untuk sesi konsultasi
+     ========================================================================== -->
+<section id="guru" class="py-16 sm:py-20 bg-[#FAF9F5] relative">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="text-xs font-bold text-amber-700 uppercase tracking-widest bg-amber-100 px-3.5 py-1 rounded-full border border-amber-300">
+        Konsultasi Personal Guru
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+        Tim Pendidik & Pengasuh Berpengalaman
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Setiap anak memiliki kebutuhan unik. Hubungi langsung guru yang sesuai melalui kontak WhatsApp resmi khusus di bawah ini untuk konsultasi perkembangan si kecil.
+      </p>
+    </div>
+
+    <!-- Teachers List (Vertical Layout Matching Screenshot) -->
+    <div class="space-y-8 max-w-5xl mx-auto">
+      
+      <!-- ================= Teacher 1: Bunda Alya ================= -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-purple-100 shadow-lg card-hover">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+          
+          <!-- Photo: Guaranteed Uncropped, Full Portrait Frame -->
+          <div class="md:col-span-4 flex justify-center">
+            <div class="w-full max-w-[260px] aspect-[3/4] teacher-photo-frame bg-amber-50 border-4 border-amber-200">
+              <img src="assets/images/teacher-1.jpg" 
+                   alt="Bunda Alya Maharani, S.Pd., Gr. - Lead Early Childhood Educator" 
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='assets/images/teacher-alya.svg';">
+              <div class="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-sm text-center py-1.5 px-2 rounded-xl text-xs font-bold text-purple-800 shadow-sm border border-purple-100">
+                Kepala Pendidik PAUD
+              </div>
+            </div>
+          </div>
+
+          <!-- Info & Consultation Phone Number (Khusus Bunda Alya) -->
+          <div class="md:col-span-8 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+              <div>
+                <h3 class="font-bubble text-xl sm:text-2xl font-bold text-gray-900">
+                  Bunda Alya Maharani, S.Pd., Gr.
+                </h3>
+                <p class="text-sm font-semibold text-purple-600">
+                  Lead Early Childhood Educator & Montessori Specialist
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 bg-amber-50 text-amber-800 text-xs font-bold px-3 py-1 rounded-full border border-amber-200">
+                <i data-lucide="award" class="w-3.5 h-3.5 text-amber-600"></i>
+                Pengalaman 8+ Tahun
+              </span>
+            </div>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              "Fokus utama saya adalah menciptakan rasa aman dan antusiasme belajar alami bagi si kecil melalui pendekatan sensori montessori dan stimulasi motorik terarah sejak dini."
+            </p>
+
+            <!-- Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-600">
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>S1 Pendidikan Guru PAUD (Akreditasi A)</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Certified Montessori Infant-Toddler</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Spesialis Sensori & Motorik Halus</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Sertifikasi Pelatih Guru PAUD Nasional</span>
+              </div>
+            </div>
+
+            <!-- DEDICATED PHONE NUMBER FOR TEACHER CONSULTATION -->
+            <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-4 mt-4">
+              <div class="flex items-center gap-3 w-full sm:w-auto">
+                <div class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] font-bold text-gray-500 uppercase tracking-wide">Nomor Konsultasi Bunda Alya:</div>
+                  <div class="text-base font-extrabold text-gray-900 font-mono">0813-2503-4250</div>
+                </div>
+              </div>
+              <button onclick="consultTeacher('alya')" 
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                Konsultasi Kurikulum & Edukasi
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= Teacher 2: Bunda Sarah ================= -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-purple-100 shadow-lg card-hover">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+          
+          <!-- Photo: Guaranteed Uncropped, Full Portrait Frame -->
+          <div class="md:col-span-4 flex justify-center">
+            <div class="w-full max-w-[260px] aspect-[3/4] teacher-photo-frame bg-purple-50 border-4 border-purple-200">
+              <img src="assets/images/teacher-2.jpg" 
+                   alt="Bunda Sarah Nabila, M.Psi., Psikolog - Child Psychologist" 
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='assets/images/teacher-sarah.svg';">
+              <div class="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-sm text-center py-1.5 px-2 rounded-xl text-xs font-bold text-purple-800 shadow-sm border border-purple-100">
+                Psikolog Tumbuh Kembang
+              </div>
+            </div>
+          </div>
+
+          <!-- Info & Consultation Phone Number (Khusus Bunda Sarah) -->
+          <div class="md:col-span-8 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+              <div>
+                <h3 class="font-bubble text-xl sm:text-2xl font-bold text-gray-900">
+                  Bunda Sarah Nabila, M.Psi., Psikolog
+                </h3>
+                <p class="text-sm font-semibold text-purple-600">
+                  Konsultan Psikologi Anak & Evaluasi Perilaku Tumbuh Kembang
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 bg-purple-50 text-purple-800 text-xs font-bold px-3 py-1 rounded-full border border-purple-200">
+                <i data-lucide="award" class="w-3.5 h-3.5 text-purple-600"></i>
+                Pengalaman 6+ Tahun
+              </span>
+            </div>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              "Masa transisi anak ke lingkungan baru butuh pendampingan emosi yang tepat. Kami membantu meminimalkan separation anxiety dan mendampingi kemandirian emosional anak."
+            </p>
+
+            <!-- Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-600">
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Magister Profesi Psikologi Anak (HIMPSI)</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Certified Child Behavioral Assessor</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Spesialis Separation Anxiety & Potty Training</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Konselor Pengasuhan Ramah Anak & Parenting</span>
+              </div>
+            </div>
+
+            <!-- DEDICATED PHONE NUMBER FOR TEACHER CONSULTATION -->
+            <div class="bg-purple-50/70 border border-purple-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-4 mt-4">
+              <div class="flex items-center gap-3 w-full sm:w-auto">
+                <div class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] font-bold text-gray-500 uppercase tracking-wide">Nomor Konsultasi Bunda Sarah:</div>
+                  <div class="text-base font-extrabold text-gray-900 font-mono">0813-2503-4250</div>
+                </div>
+              </div>
+              <button onclick="consultTeacher('sarah')" 
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                Konsultasi Psikologi & Adaptasi
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= Teacher 3: Ns. Citra ================= -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-purple-100 shadow-lg card-hover">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 items-center">
+          
+          <!-- Photo: Guaranteed Uncropped, Full Portrait Frame -->
+          <div class="md:col-span-4 flex justify-center">
+            <div class="w-full max-w-[260px] aspect-[3/4] teacher-photo-frame bg-cyan-50 border-4 border-cyan-200">
+              <img src="assets/images/teacher-3.jpg" 
+                   alt="Ns. Citra Lestari, S.Kep. - Pediatric Nurse & Health Coordinator" 
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='assets/images/teacher-citra.svg';">
+              <div class="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-sm text-center py-1.5 px-2 rounded-xl text-xs font-bold text-teal-800 shadow-sm border border-teal-100">
+                Koordinator Medis & Nutrisi
+              </div>
+            </div>
+          </div>
+
+          <!-- Info & Consultation Phone Number (Khusus Ns. Citra) -->
+          <div class="md:col-span-8 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+              <div>
+                <h3 class="font-bubble text-xl sm:text-2xl font-bold text-gray-900">
+                  Ns. Citra Lestari, S.Kep.
+                </h3>
+                <p class="text-sm font-semibold text-teal-700">
+                  Koordinator Kesehatan Anak, Sanitasi Daycare & Manajemen Gizi
+                </p>
+              </div>
+              <span class="inline-flex items-center gap-1 bg-teal-50 text-teal-800 text-xs font-bold px-3 py-1 rounded-full border border-teal-200">
+                <i data-lucide="award" class="w-3.5 h-3.5 text-teal-600"></i>
+                Pengalaman 7+ Tahun
+              </span>
+            </div>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              "Kesehatan fisik, pencegahan alergi, higienitas mainan dan ruangan, serta kecukupan nutrisi harian adalah pondasi utama agar si kecil selalu ceria dan berenergi."
+            </p>
+
+            <!-- Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-600">
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Profesi Ners & Sarjana Keperawatan (PPNI)</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Certified Pediatric CPR & First Aid Provider</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Spesialis Manajemen Alergi Makanan Anak</span>
+              </div>
+              <div class="flex items-center gap-2 bg-gray-50 p-2 rounded-lg border border-gray-100">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>SOP Sterilisasi & Sanitasi Ruang Bermain</span>
+              </div>
+            </div>
+
+            <!-- DEDICATED PHONE NUMBER FOR TEACHER CONSULTATION -->
+            <div class="bg-teal-50/70 border border-teal-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-4 mt-4">
+              <div class="flex items-center gap-3 w-full sm:w-auto">
+                <div class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] font-bold text-gray-500 uppercase tracking-wide">Nomor Konsultasi Ns. Citra:</div>
+                  <div class="text-base font-extrabold text-gray-900 font-mono">0813-2503-4250</div>
+                </div>
+              </div>
+              <button onclick="consultTeacher('citra')" 
+                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                Konsultasi Kesehatan & Nutrisi
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 5: HIGHLIGHT KREATIVITAS & FILOSOFI BELAJAR
+     ========================================================================== -->
+<section class="py-14 sm:py-20 bg-white border-y border-purple-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center max-w-5xl mx-auto">
+      
+      <!-- Left: Kid's Art / Drawing Image (Rounded container, like in screenshot) -->
+      <div class="lg:col-span-6 flex justify-center">
+        <div class="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden shadow-2xl border-4 border-amber-200 bg-amber-50">
+          <img src="assets/images/artwork.jpg" 
+               alt="Karya Seni dan Gambar Anak Little Steps Day Care" 
+               class="w-full h-full object-cover"
+               onerror="this.onerror=null; this.src='assets/images/kids-art.svg';">
+          <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-md border border-gray-100 flex items-center justify-between">
+            <div>
+              <p class="text-xs font-bold text-gray-900">Galeri Karya Seni Anak</p>
+              <p class="text-[11px] text-gray-500">Mengekspresikan imajinasi bebas</p>
+            </div>
+            <span class="text-xs font-bold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200">
+              🎨 Seni & Kriya
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Description & Approach -->
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
+          Metode Belajar Kami
+        </span>
+        <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 leading-snug">
+          Belajar Melalui Eksplorasi Nyata, Seni, dan Kegembiraan
+        </h2>
+        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+          Di Little Steps, kami percaya bahwa setiap coretan warna, permainan balok, dan tawa ceria adalah proses belajar yang penting bagi perkembangan kognitif serta motorik halus anak.
+        </p>
+
+        <div class="space-y-3 pt-1">
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-4 h-4"></i>
+            </div>
+            <p class="text-sm text-gray-700"><strong>Sensory Play Harian:</strong> Melatih kepekaan sentuhan, koordinasi mata-tangan, dan konsentrasi.</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-4 h-4"></i>
+            </div>
+            <p class="text-sm text-gray-700"><strong>Circle Time & Storytelling:</strong> Memperkaya kosakata, imajinasi, dan kemampuan sosial anak.</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+              <i data-lucide="check" class="w-4 h-4"></i>
+            </div>
+            <p class="text-sm text-gray-700"><strong>Kemandirian Praktis:</strong> Melatih makan sendiri, merapikan mainan, dan toilet learning.</p>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <button onclick="openBookingModal('preschool', 'Program Eksplorasi Kreatif')" 
+                  class="inline-flex items-center gap-2 bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-bold text-sm px-6 py-3 rounded-xl shadow-md transition-all">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            Jadwalkan Kunjungan & Survey
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 6: KATEGORI USIA ANAK DENGAN TABS (TIDAK DIJADIKAN SATU)
+     * Aturan Khusus:
+       - Setiap kategori (Infant, Toddler, Preschool, Afterschool) punya TAB SENDIRI
+       - Klik tombol booking paket langsung mengarah ke auto-message WA dengan template siap kirim
+     ========================================================================== -->
+<section id="program" class="py-16 sm:py-24 bg-[#FCFBF7] relative">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="text-xs font-bold text-purple-700 uppercase tracking-widest bg-purple-100 px-3.5 py-1 rounded-full border border-purple-200">
+        Program Sesuai Tahap Tumbuh Kembang
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+        Pilihan Paket Penitipan & Edukasi Berdasarkan Usia
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Pilih kategori usia si kecil melalui pilihan di bawah ini. Masing-masing kategori memiliki kurikulum, fasilitas, dan template booking otomatis ke WhatsApp.
+      </p>
+    </div>
+
+    <!-- ================= INTERACTIVE TABS NAV ================= -->
+    <div class="flex items-center justify-center mb-10">
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 p-1.5 bg-gray-100/90 rounded-2xl border border-gray-200 shadow-inner max-w-full">
+        
+        <!-- Tab 1: Infant -->
+        <button class="tab-btn px-4 sm:px-6 py-3 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2" 
+                data-tab="infant" 
+                role="tab" 
+                aria-selected="false">
+          <span class="tab-icon w-6 h-6 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs">👶</span>
+          <span>Infant / Bayi</span>
+          <span class="text-[10px] opacity-75 font-normal hidden sm:inline">(3-18 Bln)</span>
+        </button>
+
+        <!-- Tab 2: Toddler (ACTIVE BY DEFAULT) -->
+        <button class="tab-btn active px-4 sm:px-6 py-3 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2" 
+                data-tab="toddler" 
+                role="tab" 
+                aria-selected="true">
+          <span class="tab-icon w-6 h-6 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs">🧸</span>
+          <span>Toddler / Batita</span>
+          <span class="text-[10px] opacity-75 font-normal hidden sm:inline">(1.5-3 Thn)</span>
+        </button>
+
+        <!-- Tab 3: Preschool -->
+        <button class="tab-btn px-4 sm:px-6 py-3 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2" 
+                data-tab="preschool" 
+                role="tab" 
+                aria-selected="false">
+          <span class="tab-icon w-6 h-6 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs">🎨</span>
+          <span>Preschool</span>
+          <span class="text-[10px] opacity-75 font-normal hidden sm:inline">(3-5 Thn)</span>
+        </button>
+
+        <!-- Tab 4: After School -->
+        <button class="tab-btn px-4 sm:px-6 py-3 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2" 
+                data-tab="afterschool" 
+                role="tab" 
+                aria-selected="false">
+          <span class="tab-icon w-6 h-6 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs">🎒</span>
+          <span>After School</span>
+          <span class="text-[10px] opacity-75 font-normal hidden sm:inline">(5-7 Thn)</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- ================= TAB CONTENT PANES ================= -->
+    <div class="max-w-5xl mx-auto">
+      
+      <!-- ==================== PANE 1: INFANT / BAYI ==================== -->
+      <div id="tab-infant" class="tab-pane">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-purple-100 shadow-xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Left: Baby Photo (Full Height, Uncropped) -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-full max-w-sm aspect-[4/5] rounded-3xl overflow-hidden border-4 border-purple-200 shadow-lg bg-purple-50">
+                <img src="assets/images/program-infant.jpg" 
+                     alt="Program Penitipan Bayi & Infant Little Steps" 
+                     class="w-full h-full object-cover object-center"
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&crop=faces,top&w=800&q=85';">
+                <div class="absolute top-3 left-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-purple-700 shadow-sm">
+                  Usia 3 - 18 Bulan
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Details & Auto-WA CTA -->
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+                <div>
+                  <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">Perawatan Khusus Bayi</span>
+                  <h3 class="font-bubble text-2xl font-bold text-gray-900 mt-0.5">
+                    Paket Bayi Sehat & Ceria (Infant Care)
+                  </h3>
+                </div>
+                <span class="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full border border-purple-200">
+                  Perawatan Khusus & Steril
+                </span>
+              </div>
+
+              <p class="text-gray-600 text-sm leading-relaxed">
+                Ruang khusus bayi berkarpet empuk, steril, dan tenang. Dilengkapi stimulasi tummy time, pijat bayi higienis, pengawasan jadwal tidur & menyusui ASI/sufor yang teratur.
+              </p>
+
+              <!-- Inclusions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gray-700 bg-gray-50/70 p-4 rounded-2xl border border-gray-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>Tummy time & stimulasi motorik</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>Penyimpanan ASI perah higienis</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>Laporan harian minum & BAB/BAK</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>Baby gym & sensory sound play</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>Mandi air hangat 2x sehari</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-purple-600 shrink-0"></i>
+                  <span>CCTV kamar bayi real-time</span>
+                </div>
+              </div>
+
+              <!-- Price & Auto-WA Booking Button -->
+              <div class="bg-purple-50/70 p-4 rounded-2xl border border-purple-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs text-gray-500 font-medium">Mulai Dari Biaya Bulanan:</span>
+                  <div class="text-2xl font-bubble font-extrabold text-purple-700">Rp 2.450.000 <span class="text-xs font-normal text-gray-600">/ Bulan</span></div>
+                  <span class="text-[11px] text-gray-500">Tersedia Full Day & Half Day</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+                  <button onclick="directBookPackage('infant', 'Full Day')" 
+                          class="inline-flex items-center justify-center gap-2 bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    Booking Paket Ini (Auto WA)
+                  </button>
+                  <button onclick="openBookingModal('infant')" 
+                          class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-purple-100 text-purple-700 border border-purple-300 font-bold text-xs px-3.5 py-3 rounded-xl transition-all">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    Preview Template
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== PANE 2: TODDLER / BATITA (ACTIVE DEFAULT) ==================== -->
+      <div id="tab-toddler" class="tab-pane active">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-amber-200 shadow-xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Left: Toddler Photo (Full Frame) -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-full max-w-md aspect-[4/3] rounded-3xl overflow-hidden border-4 border-amber-300 shadow-lg bg-amber-50">
+                <img src="assets/images/program-toddler.jpg" 
+                     alt="Program Toddler Ceria Baby Grow Day Care" 
+                     class="w-full h-full object-cover object-center">
+                <div class="absolute top-3 left-3 bg-amber-500 text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                  Usia 1.5 - 3 Tahun (Paling Favorit)
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Details & Auto-WA CTA -->
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+                <div>
+                  <span class="text-xs font-bold text-amber-600 uppercase tracking-wider">Eksplorasi & Motorik</span>
+                  <h3 class="font-bubble text-2xl font-bold text-gray-900 mt-0.5">
+                    Paket Toddler Eksplorasi Aktif
+                  </h3>
+                </div>
+                <span class="bg-amber-100 text-amber-900 text-xs font-bold px-3 py-1 rounded-full border border-amber-300">
+                  Eksplorasi Aktif & Ceria
+                </span>
+              </div>
+
+              <p class="text-gray-600 text-sm leading-relaxed">
+                Periode emas pembentukan karakter dan kemandirian. Program meliputi sensory play berwarna, latihan makan mandiri, toilet training bertahap, dan aktivitas motorik kasar di playground.
+              </p>
+
+              <!-- Inclusions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gray-700 bg-amber-50/50 p-4 rounded-2xl border border-amber-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Sensory mess & water play</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Makan 3x + 2x snack organik</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Pendampingan toilet training</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Circle time & dongeng bergambar</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Tidur siang teratur & ber-AC</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-amber-600 shrink-0"></i>
+                  <span>Laporan tumbuh kembang via App</span>
+                </div>
+              </div>
+
+              <!-- Price & Auto-WA Booking Button -->
+              <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs text-gray-500 font-medium">Mulai Dari Biaya Bulanan:</span>
+                  <div class="text-2xl font-bubble font-extrabold text-amber-600">Rp 2.250.000 <span class="text-xs font-normal text-gray-600">/ Bulan</span></div>
+                  <span class="text-[11px] text-gray-500">Pilihan: Full Day / Half Day</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+                  <button onclick="directBookPackage('toddler', 'Full Day')" 
+                          class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    Booking Paket Ini (Auto WA)
+                  </button>
+                  <button onclick="openBookingModal('toddler')" 
+                          class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-amber-100 text-amber-800 border border-amber-300 font-bold text-xs px-3.5 py-3 rounded-xl transition-all">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    Preview Template
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== PANE 3: PRESCHOOL / BALITA ==================== -->
+      <div id="tab-preschool" class="tab-pane">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-teal-200 shadow-xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Left: Preschool Nature Tree Photo (Full Height, Uncropped) -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-full max-w-sm aspect-[4/5] rounded-3xl overflow-hidden border-4 border-teal-300 shadow-lg bg-teal-50">
+                <img src="assets/images/program-preschool.jpg" 
+                     alt="Program Preschool & Playgroup Little Steps" 
+                     class="w-full h-full object-cover object-center"
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&crop=faces,top&w=800&q=85';">
+                <div class="absolute top-3 left-3 bg-teal-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                  Usia 3 - 5 Tahun
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Details & Auto-WA CTA -->
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+                <div>
+                  <span class="text-xs font-bold text-teal-600 uppercase tracking-wider">Kesiapan Sekolah & Karakter</span>
+                  <h3 class="font-bubble text-2xl font-bold text-gray-900 mt-0.5">
+                    Paket Preschool Mandiri & Kreatif
+                  </h3>
+                </div>
+                <span class="bg-teal-100 text-teal-900 text-xs font-bold px-3 py-1 rounded-full border border-teal-300">
+                  Kesiapan Masuk TK & SD
+                </span>
+              </div>
+
+              <p class="text-gray-600 text-sm leading-relaxed">
+                Menyiapkan si kecil menuju jenjang TK/SD dengan pengenalan literasi dasar yang menyenangkan, sains sederhana, sosialisasi kelompok, dan kepemimpinan dini.
+              </p>
+
+              <!-- Inclusions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gray-700 bg-teal-50/50 p-4 rounded-2xl border border-teal-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Pra-membaca & fonik interaktif</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Eksperimen sains seru & alam</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Art, craft & clay project</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Makan siang bersama & adab makan</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Outdoor playground gymnastics</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                  <span>Portofolio karya & rapor semester</span>
+                </div>
+              </div>
+
+              <!-- Price & Auto-WA Booking Button -->
+              <div class="bg-teal-50 p-4 rounded-2xl border border-teal-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs text-gray-500 font-medium">Mulai Dari Biaya Bulanan:</span>
+                  <div class="text-2xl font-bubble font-extrabold text-teal-700">Rp 1.950.000 <span class="text-xs font-normal text-gray-600">/ Bulan</span></div>
+                  <span class="text-[11px] text-gray-500">Pilihan: Full Day / Half Day</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+                  <button onclick="directBookPackage('preschool', 'Full Day')" 
+                          class="inline-flex items-center justify-center gap-2 bg-teal-600 hover:bg-teal-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    Booking Paket Ini (Auto WA)
+                  </button>
+                  <button onclick="openBookingModal('preschool')" 
+                          class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-teal-100 text-teal-800 border border-teal-300 font-bold text-xs px-3.5 py-3 rounded-xl transition-all">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    Preview Template
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== PANE 4: AFTER SCHOOL ==================== -->
+      <div id="tab-afterschool" class="tab-pane">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-indigo-200 shadow-xl overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Left: After School Kid Photo (Nature Craft Project) -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div class="relative w-full max-w-sm aspect-square rounded-3xl overflow-hidden border-4 border-indigo-300 shadow-lg bg-indigo-50">
+                <img src="assets/images/program-afterschool.jpg" 
+                     alt="Program After School Transit Baby Grow Day Care" 
+                     class="w-full h-full object-cover object-center">
+                <div class="absolute top-3 left-3 bg-indigo-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                  Usia 5 - 7 Tahun
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Details & Auto-WA CTA -->
+            <div class="lg:col-span-7 space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 pb-3">
+                <div>
+                  <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Transit & Bimbingan Belajar</span>
+                  <h3 class="font-bubble text-2xl font-bold text-gray-900 mt-0.5">
+                    Paket After School Transit & Pendampingan
+                  </h3>
+                </div>
+                <span class="bg-indigo-100 text-indigo-900 text-xs font-bold px-3 py-1 rounded-full border border-indigo-300">
+                  Waktu: 12.00 - 18.00 WIB
+                </span>
+              </div>
+
+              <p class="text-gray-600 text-sm leading-relaxed">
+                Solusi ideal bagi orang tua bekerja setelah jam kepulangan sekolah anak TK/SD. Anak disambut makan siang hangat, istirahat siang, pendampingan PR sekolah, serta aktivitas santai yang bermanfaat.
+              </p>
+
+              <!-- Inclusions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-gray-700 bg-indigo-50/50 p-4 rounded-2xl border border-indigo-100">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Makan siang & snack sore bergizi</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Pendampingan PR & tugas sekolah</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Mandi sore sebelum pulang</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Koleksi buku cerita & perpustakaan</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Permainan logika (board games seru)</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-4 h-4 text-indigo-600 shrink-0"></i>
+                  <span>Bebas gadget / screen-free time</span>
+                </div>
+              </div>
+
+              <!-- Price & Auto-WA Booking Button -->
+              <div class="bg-indigo-50 p-4 rounded-2xl border border-indigo-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs text-gray-500 font-medium">Mulai Dari Biaya Bulanan:</span>
+                  <div class="text-2xl font-bubble font-extrabold text-indigo-700">Rp 1.450.000 <span class="text-xs font-normal text-gray-600">/ Bulan</span></div>
+                  <span class="text-[11px] text-gray-500">Transit Siang s/d Sore</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+                  <button onclick="directBookPackage('afterschool', 'Transit')" 
+                          class="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 active:scale-95 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    Booking Paket Ini (Auto WA)
+                  </button>
+                  <button onclick="openBookingModal('afterschool')" 
+                          class="inline-flex items-center justify-center gap-1.5 bg-white hover:bg-indigo-100 text-indigo-800 border border-indigo-300 font-bold text-xs px-3.5 py-3 rounded-xl transition-all">
+                    <i data-lucide="eye" class="w-4 h-4"></i>
+                    Preview Template
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 7: INSTAGRAM DAY CARE SHOWCASE (UNTUK MENINGKATKAN TRUST ORANG TUA)
+     ========================================================================== -->
+<section id="instagram" class="py-16 sm:py-20 bg-gradient-to-b from-white via-pink-50/20 to-white border-y border-pink-100">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-flex items-center gap-1.5 text-xs font-bold text-pink-600 uppercase tracking-widest bg-pink-50 px-3.5 py-1 rounded-full border border-pink-200">
+        <i data-lucide="instagram" class="w-3.5 h-3.5"></i>
+        Instagram Resmi Day Care
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mt-3">
+        Dokumentasi Harian & Keseruan Si Kecil di Instagram
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base mt-2">
+        Pantau keceriaan harian, menu makan sehat, tips pengasuhan anak, dan kegiatan belajar si kecil melalui akun Instagram resmi kami <strong>@littlesteps.daycare_</strong>.
+      </p>
+    </div>
+
+    <!-- Instagram Profile Card & Trust Showcase -->
+    <div class="max-w-4xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-pink-100 shadow-xl mb-10">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-6 border-b border-gray-100">
+        
+        <!-- IG Profile Avatar & Names -->
+        <div class="flex items-center gap-4 text-center sm:text-left">
+          <div class="relative p-1 rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 shrink-0">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white p-1 overflow-hidden">
+              <img src="assets/images/logo.svg" alt="Instagram Little Steps" class="w-full h-full object-contain">
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-center sm:justify-start gap-1.5">
+              <h3 class="font-bubble text-xl font-bold text-gray-900">littlesteps.daycare_</h3>
+              <i data-lucide="badge-check" class="w-5 h-5 text-blue-500 fill-blue-500"></i>
+            </div>
+            <p class="text-xs text-gray-500 mt-0.5">Little Steps Daycare & Early Learning Center</p>
+            <div class="flex items-center justify-center sm:justify-start gap-4 text-xs font-semibold text-gray-700 mt-2">
+              <span><strong>542</strong> Post</span>
+              <span><strong>14.8k</strong> Pengikut</span>
+              <span><strong>4.9 ★</strong> Rating Ortu</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Follow Button -->
+        <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 via-rose-500 to-purple-600 hover:opacity-95 text-white font-bold text-sm px-6 py-3 rounded-2xl shadow-md hover:shadow-lg transition-all active:scale-95">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          Follow @littlesteps.daycare_
+        </a>
+      </div>
+
+      <!-- Highlight Story Circles -->
+      <div class="flex items-center justify-center sm:justify-start gap-4 sm:gap-6 pt-5 overflow-x-auto no-scrollbar pb-2">
+        <div class="flex flex-col items-center gap-1.5 text-center shrink-0">
+          <div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-amber-400 to-purple-600">
+            <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-lg">🏫</div>
+          </div>
+          <span class="text-[11px] font-semibold text-gray-600">Fasilitas</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5 text-center shrink-0">
+          <div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-amber-400 to-purple-600">
+            <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-lg">🥗</div>
+          </div>
+          <span class="text-[11px] font-semibold text-gray-600">Menu Sehat</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5 text-center shrink-0">
+          <div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-amber-400 to-purple-600">
+            <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-lg">👩‍🏫</div>
+          </div>
+          <span class="text-[11px] font-semibold text-gray-600">Guru Kami</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5 text-center shrink-0">
+          <div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-amber-400 to-purple-600">
+            <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-lg">🎨</div>
+          </div>
+          <span class="text-[11px] font-semibold text-gray-600">Sensori</span>
+        </div>
+        <div class="flex flex-col items-center gap-1.5 text-center shrink-0">
+          <div class="w-14 h-14 rounded-full p-0.5 bg-gradient-to-tr from-amber-400 to-purple-600">
+            <div class="w-full h-full rounded-full bg-white flex items-center justify-center text-lg">💬</div>
+          </div>
+          <span class="text-[11px] font-semibold text-gray-600">Testimoni</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Instagram Feed Preview Grid (6 Posts) -->
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 max-w-6xl mx-auto">
+      
+      <!-- Post 1: Circle Time -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&crop=faces,top&w=500&q=80" 
+             alt="Storytelling Time Little Steps" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 342</span>
+            <span>💬 18</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Circle time pagi ini seru banget membaca dongeng!</p>
+        </div>
+      </a>
+
+      <!-- Post 2: Sensory Art -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&crop=faces,top&w=500&q=80" 
+             alt="Sensory Art Painting" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 512</span>
+            <span>💬 34</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Mengeksplorasi warna-warni cat air yang aman tertelan.</p>
+        </div>
+      </a>
+
+      <!-- Post 3: Outdoor Playground -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1576267423445-b2e0074d68a4?auto=format&fit=crop&crop=faces,top&w=500&q=80" 
+             alt="Aktivitas Luar Ruangan" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 428</span>
+            <span>💬 22</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Sinar matahari pagi & melatih keseimbangan motorik kasar.</p>
+        </div>
+      </a>
+
+      <!-- Post 4: Healthy Meal -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=500&q=80" 
+             alt="Menu Makan Siang Sehat" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 295</span>
+            <span>💬 15</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Menu hari ini: Sup ayam jagung organik & buah melon segar.</p>
+        </div>
+      </a>
+
+      <!-- Post 5: Sensory Blocks -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&crop=faces,top&w=500&q=80" 
+             alt="Sensory Balok Kayu Montessori" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 389</span>
+            <span>💬 19</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Membangun menara tinggi bersama teman sekelas!</p>
+        </div>
+      </a>
+
+      <!-- Post 6: Nap & Rest -->
+      <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="group relative rounded-2xl overflow-hidden aspect-square bg-gray-100 border border-gray-200 ig-post-card">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&crop=faces,top&w=500&q=80" 
+             alt="Tidur Siang Nyaman" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-3 flex flex-col justify-end text-white text-xs">
+          <div class="flex items-center gap-2 font-bold mb-1">
+            <span>❤️ 610</span>
+            <span>💬 41</span>
+          </div>
+          <p class="text-[11px] line-clamp-2">Suasana kamar tidur redup dengan musik lullaby menenangkan.</p>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 8: GALERI & DOKUMENTASI KEGIATAN (SESUAI BAGIAN BAWAH SCREENSHOT)
+     ========================================================================== -->
+<section id="galeri" class="py-14 sm:py-20 bg-white">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold text-amber-600 uppercase tracking-widest bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+        Dokumentasi Nyata
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+        Momen Ceria & Kegiatan Harian di Little Steps
+      </h2>
+      <p class="text-gray-500 text-sm mt-2">
+        Suasana belajar yang ceria, interaktif, dan penuh kasih di setiap sudut ruangan kami.
+      </p>
+    </div>
+
+    <!-- 4 Cards Grid Matching Screenshot -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-3xl p-3 border border-gray-100 shadow-md card-hover flex flex-col">
+        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-purple-50 mb-3">
+          <img src="assets/images/gallery-1-perfect.jpg" 
+               alt="Kegiatan Circle Time Little Steps" 
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-2">
+          <h4 class="font-bubble text-sm font-bold text-gray-900">Circle Time Interaktif</h4>
+          <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+            Membangun kedekatan sosial dan melatih anak menyimak cerita dengan antusias.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-3xl p-3 border border-gray-100 shadow-md card-hover flex flex-col">
+        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-amber-50 mb-3">
+          <img src="assets/images/gallery-2-perfect.jpg" 
+               alt="Kebersamaan Kelas & Guru Little Steps" 
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-2">
+          <h4 class="font-bubble text-sm font-bold text-gray-900">Keluarga Besar Little Steps</h4>
+          <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+            Komunitas pendidik dan pengasuh yang hangat mendampingi tumbuh kembang anak.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-3xl p-3 border border-gray-100 shadow-md card-hover flex flex-col">
+        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-teal-50 mb-3">
+          <img src="assets/images/gallery-3-perfect.jpg" 
+               alt="Membaca Dongeng bersama Bunda Pendidik" 
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-2">
+          <h4 class="font-bubble text-sm font-bold text-gray-900">Pendampingan Penuh Kasih</h4>
+          <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+            Perhatian personal agar setiap anak merasa dihargai, aman, dan dicintai.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-3xl p-3 border border-gray-100 shadow-md card-hover flex flex-col">
+        <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-rose-50 mb-3">
+          <img src="assets/images/gallery-4-perfect.jpg" 
+               alt="Permainan Sensori Kelompok" 
+               class="w-full h-full object-cover">
+        </div>
+        <div class="p-2">
+          <h4 class="font-bubble text-sm font-bold text-gray-900">Eksplorasi & Kolaborasi</h4>
+          <p class="text-xs text-gray-500 mt-1 leading-relaxed">
+            Melatih kemampuan berbagi dan empati sejak dini bersama teman sebaya.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 9: TESTIMONI ORANG TUA
+     ========================================================================== -->
+<section class="py-14 sm:py-20 bg-[#FAF9F5] border-t border-purple-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold text-amber-600 uppercase tracking-widest bg-amber-50 px-3 py-1 rounded-full border border-amber-200">
+        Kata Mereka
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+        Ketenangan Hati Para Orang Tua
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+      
+      <!-- Testi 1 -->
+      <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm space-y-3">
+        <div class="flex text-amber-400 gap-1">
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+        </div>
+        <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+          "Awalnya ragu nitipin anak usia 1 tahun, tapi Bunda Alya dan tim sangat sabar. Sekarang anak saya jauh lebih mandiri makannya dan selalu excited kalau diajak ke Little Steps."
+        </p>
+        <div class="pt-2 border-t border-gray-100 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-purple-100 text-purple-700 font-bold flex items-center justify-center text-xs">
+            MW
+          </div>
+          <div>
+            <p class="text-xs font-bold text-gray-900">Mama Wynne</p>
+            <p class="text-[10px] text-gray-500">Ibu dari Kenzo (Toddler)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testi 2 -->
+      <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm space-y-3">
+        <div class="flex text-amber-400 gap-1">
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+        </div>
+        <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+          "Fitur nomor konsul langsung ke Bunda Sarah sangat membantu! Waktu anak saya ada separation anxiety, Bunda Sarah kasih tips praktis yang ampuh banget. Sangat rekomended!"
+        </p>
+        <div class="pt-2 border-t border-gray-100 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center text-xs">
+            DA
+          </div>
+          <div>
+            <p class="text-xs font-bold text-gray-900">Dimas Anggara</p>
+            <p class="text-[10px] text-gray-500">Ayah dari Claire (Preschool)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testi 3 -->
+      <div class="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm space-y-3">
+        <div class="flex text-amber-400 gap-1">
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+        </div>
+        <p class="text-gray-600 text-xs sm:text-sm leading-relaxed">
+          "Menu makanannya bersih dan sehat, anak saya yang tadinya susah makan sayur sekarang lahap banget. Ns. Citra juga tanggap banget kalau ada keluhan alergi."
+        </p>
+        <div class="pt-2 border-t border-gray-100 flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-teal-100 text-teal-800 font-bold flex items-center justify-center text-xs">
+            SR
+          </div>
+          <div>
+            <p class="text-xs font-bold text-gray-900">dr. Siska Rahma</p>
+            <p class="text-[10px] text-gray-500">Ibu dari Mikael (Infant Care)</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 10: FAQ (PERTANYAAN UMUM)
+     ========================================================================== -->
+<section id="faq" class="py-14 sm:py-20 bg-white border-t border-purple-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
+        Bantuan Informasi
+      </span>
+      <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+        Pertanyaan yang Sering Diajukan
+      </h2>
+    </div>
+
+    <div class="max-w-3xl mx-auto space-y-3.5">
+      
+      <!-- FAQ 1 -->
+      <div class="faq-item bg-white rounded-2xl border border-gray-200 p-4 sm:p-5 shadow-sm">
+        <button class="faq-question w-full flex items-center justify-between text-left font-bold text-gray-900 text-sm sm:text-base">
+          <span>Bagaimana cara melakukan booking paket penitipan?</span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-purple-600 transition-transform"></i>
+        </button>
+        <div class="faq-answer hidden mt-3 pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Cukup pilih kategori usia anak Anda pada tab di atas, lalu klik tombol <strong>"Booking Paket Ini (Auto WA)"</strong>. Anda akan langsung diarahkan ke chat WhatsApp resmi dengan format template pendaftaran yang siap dikirim tanpa perlu mengetik ulang!
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item bg-white rounded-2xl border border-gray-200 p-4 sm:p-5 shadow-sm">
+        <button class="faq-question w-full flex items-center justify-between text-left font-bold text-gray-900 text-sm sm:text-base">
+          <span>Apakah ada nomor telepon untuk berkonsultasi dengan guru?</span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-purple-600 transition-transform"></i>
+        </button>
+        <div class="faq-answer hidden mt-3 pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Ya! Nomor kontak konsultasi tertera khusus pada masing-masing profil guru (Bunda Alya untuk kurikulum & edukasi, Bunda Sarah untuk psikologi anak & adaptasi, dan Ns. Citra untuk nutrisi & kesehatan). Anda dapat langsung berkonsultasi dengan guru yang bersangkutan.
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item bg-white rounded-2xl border border-gray-200 p-4 sm:p-5 shadow-sm">
+        <button class="faq-question w-full flex items-center justify-between text-left font-bold text-gray-900 text-sm sm:text-base">
+          <span>Apakah tersedia sesi Trial Class sebelum mendaftar penuh?</span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-purple-600 transition-transform"></i>
+        </button>
+        <div class="faq-answer hidden mt-3 pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Tentu! Kami menyediakan Trial Class gratis selama 1 hari agar si kecil dapat merasakan suasana ruangan dan berinteraksi dengan guru serta teman-temannya terlebih dahulu.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item bg-white rounded-2xl border border-gray-200 p-4 sm:p-5 shadow-sm">
+        <button class="faq-question w-full flex items-center justify-between text-left font-bold text-gray-900 text-sm sm:text-base">
+          <span>Bagaimana kebijakan jika si kecil sakit saat berada di daycare?</span>
+          <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-purple-600 transition-transform"></i>
+        </button>
+        <div class="faq-answer hidden mt-3 pt-3 border-t border-gray-100 text-xs sm:text-sm text-gray-600 leading-relaxed">
+          Kami memiliki ruang isolasi sehat khusus dengan pengawasan Ns. Citra Lestari (perawat bersertifikasi). Jika anak menunjukkan gejala demam atau sakit, tim medis segera memberikan pertolongan pertama sesuai persetujuan orang tua dan segera mengabari pihak keluarga.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==========================================================================
+     SECTION 11: FOOTER (WARNA UNGU SIGNATURE SESUAI SCREENSHOT)
+     ========================================================================== -->
+<footer class="bg-gradient-to-b from-[#6D28D9] to-[#5B21B6] text-white pt-14 pb-8 border-t-4 border-amber-400">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-purple-400/40">
+      
+      <!-- Col 1: Brand & Bio -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-2xl bg-white p-1 border-2 border-amber-300 shadow-md">
+            <img src="assets/images/logo.svg" alt="Little Steps Day Care Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <span class="font-bubble text-2xl font-bold tracking-tight text-white leading-none">
+              Little <span class="text-amber-300">Steps</span>
+            </span>
+            <p class="text-[10px] text-purple-200 font-bold uppercase tracking-wider">Day Care & Learning</p>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-purple-100 leading-relaxed">
+          Pusat penitipan anak dan stimulasi usia dini dengan kasih sayang, rasa aman, dan metode bermain terarah untuk masa depan cemerlang si kecil.
+        </p>
+        <!-- Social Badges -->
+        <div class="flex items-center gap-3 pt-1">
+          <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" rel="noopener noreferrer" 
+             class="w-9 h-9 rounded-xl bg-pink-500/20 hover:bg-pink-500 border border-pink-300/40 flex items-center justify-center transition-all text-white">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <button onclick="directBookPackage('toddler')" 
+             class="w-9 h-9 rounded-xl bg-emerald-500/20 hover:bg-emerald-500 border border-emerald-300/40 flex items-center justify-center transition-all text-white">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Col 2: Program Usia (Tabs Quick Jump) -->
+      <div class="space-y-3">
+        <h4 class="font-bubble text-base font-bold text-amber-300">Kategori Program</h4>
+        <ul class="space-y-2 text-xs sm:text-sm text-purple-100">
+          <li><a href="#program" onclick="document.querySelector('[data-tab=infant]').click()" class="hover:text-amber-300 transition-colors">👶 Infant & Baby (3-18 Bulan)</a></li>
+          <li><a href="#program" onclick="document.querySelector('[data-tab=toddler]').click()" class="hover:text-amber-300 transition-colors">🧸 Toddler Care (1.5-3 Tahun)</a></li>
+          <li><a href="#program" onclick="document.querySelector('[data-tab=preschool]').click()" class="hover:text-amber-300 transition-colors">🎨 Preschool & Playgroup (3-5 Tahun)</a></li>
+          <li><a href="#program" onclick="document.querySelector('[data-tab=afterschool]').click()" class="hover:text-amber-300 transition-colors">🎒 After School Care (5-7 Tahun)</a></li>
+          <li><a href="#program" class="hover:text-amber-300 transition-colors">✨ Paket Harian / Fleksibel</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Tim Guru & Nomor Konsul Khusus -->
+      <div class="space-y-3">
+        <h4 class="font-bubble text-base font-bold text-amber-300">Konsultasi Khusus Guru</h4>
+        <ul class="space-y-2 text-xs sm:text-sm text-purple-100">
+          <li>
+            <a href="#guru" onclick="consultTeacher('alya')" class="hover:text-amber-300 transition-colors block">
+              <strong>Bunda Alya:</strong> 0813-2503-4250
+              <span class="block text-[11px] text-purple-200">Kurikulum & Montessori</span>
+            </a>
+          </li>
+          <li>
+            <a href="#guru" onclick="consultTeacher('sarah')" class="hover:text-amber-300 transition-colors block">
+              <strong>Bunda Sarah:</strong> 0813-2503-4250
+              <span class="block text-[11px] text-purple-200">Psikologi & Adaptasi</span>
+            </a>
+          </li>
+          <li>
+            <a href="#guru" onclick="consultTeacher('citra')" class="hover:text-amber-300 transition-colors block">
+              <strong>Ns. Citra:</strong> 0813-2503-4250
+              <span class="block text-[11px] text-purple-200">Kesehatan & Nutrisi</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Jam Operasional & Lokasi -->
+      <div class="space-y-3">
+        <h4 class="font-bubble text-base font-bold text-amber-300">Jam Operasional & Alamat</h4>
+        <div class="text-xs sm:text-sm text-purple-100 space-y-1.5 leading-relaxed">
+          <p><strong>Senin - Jumat:</strong> 07.00 - 18.00 WIB</p>
+          <p><strong>Sabtu:</strong> 08.00 - 14.00 WIB (Half Day)</p>
+          <p><strong>Minggu & Libur Nasional:</strong> Tutup</p>
+          <div class="pt-2 text-purple-200 text-xs">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 inline text-amber-300 mr-1"></i>
+            Jl. Melati Indah No. 28, Menteng Kidul, Jakarta Selatan
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright Bottom Bar -->
+    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-purple-200 gap-3">
+      <p>© 2026 Little Steps Day Care. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://www.instagram.com/littlesteps.daycare_?bqrl=MTN6eXRxejNta2F6Yw==" target="_blank" class="hover:text-amber-300 transition-colors">Instagram: @littlesteps.daycare_</a>
+        <span>•</span>
+        <a href="#program" class="hover:text-amber-300 transition-colors">Booking Paket</a>
+        <span>•</span>
+        <a href="#guru" class="hover:text-amber-300 transition-colors">Kontak Guru</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- ==========================================================================
+     SECTION 12: MODAL POPUP & FLOATING WHATSAPP BUTTON
+     ========================================================================== -->
+<!-- Booking Customizer & Template Preview Modal -->
+<div id="bookingModal" class="fixed inset-0 z-50 modal-overlay hidden items-center justify-center p-4">
+  <div class="bg-white w-full max-w-lg rounded-3xl p-6 sm:p-7 shadow-2xl border-2 border-purple-200 relative animate-float">
+    
+    <!-- Close Button -->
+    <button onclick="closeBookingModal()" class="absolute top-4 right-4 p-1.5 rounded-full bg-gray-100 text-gray-500 hover:bg-gray-200 hover:text-gray-900 transition-colors" aria-label="Tutup Modal">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+
+    <!-- Modal Header -->
+    <div class="flex items-center gap-3 mb-4">
+      <div class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center">
+        <i data-lucide="calendar-check" class="w-5 h-5"></i>
+      </div>
+      <div>
+        <h3 class="font-bubble text-lg sm:text-xl font-bold text-gray-900">
+          Formulir & Template Booking Day Care
+        </h3>
+        <p id="modalCategoryName" class="text-xs text-purple-600 font-semibold"></p>
+      </div>
+    </div>
+
+    <!-- Selected Package Info Banner -->
+    <div class="bg-purple-50 p-3 rounded-2xl border border-purple-200 mb-4 flex items-center justify-between text-xs">
+      <div>
+        <span class="text-gray-500 block">Paket Dipilih:</span>
+        <strong id="modalPackageTitle" class="text-purple-900 text-sm"></strong>
+      </div>
+      <div class="text-right">
+        <span id="modalRatioBadge" class="bg-purple-200 text-purple-800 text-[10px] font-bold px-2 py-0.5 rounded-full block mb-0.5"></span>
+        <span id="modalPriceTag" class="text-amber-600 font-bold"></span>
+      </div>
+    </div>
+
+    <!-- Quick Interactive Fields (Optional customization) -->
+    <div class="space-y-3 mb-4 text-xs">
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Nama Si Kecil:</label>
+          <input type="text" id="inputChildName" placeholder="Contoh: Kenzo Alfarizi" oninput="updateTemplatePreview()"
+                 class="w-full px-3 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-400 focus:outline-none">
+        </div>
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Usia / Tgl Lahir:</label>
+          <input type="text" id="inputChildAge" placeholder="Contoh: 2 Tahun / Mei 2024" oninput="updateTemplatePreview()"
+                 class="w-full px-3 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-400 focus:outline-none">
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Pilihan Durasi:</label>
+          <select id="selectDuration" onchange="updateTemplatePreview()"
+                  class="w-full px-3 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-400 focus:outline-none bg-white">
+            <option value="Full Day (07.00 - 18.00)">Full Day (07.00 - 18.00)</option>
+            <option value="Half Day (07.00 - 13.00)">Half Day (07.00 - 13.00)</option>
+            <option value="Paket Harian / Fleksibel">Paket Harian / Fleksibel</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-bold text-gray-700 mb-1">Rencana Mulai Masuk:</label>
+          <input type="text" id="inputStartDate" placeholder="Contoh: 1 Desember" oninput="updateTemplatePreview()"
+                 class="w-full px-3 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-400 focus:outline-none">
+        </div>
+      </div>
+
+      <div>
+        <label class="block font-bold text-gray-700 mb-1">Nama Orang Tua (Ayah / Ibu):</label>
+        <input type="text" id="inputParentName" placeholder="Contoh: Ibu Rina Maharani" oninput="updateTemplatePreview()"
+               class="w-full px-3 py-2 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-400 focus:outline-none">
+      </div>
+    </div>
+
+    <!-- Live Template Box Preview -->
+    <div class="mb-4">
+      <div class="flex items-center justify-between mb-1">
+        <label class="text-[11px] font-bold text-gray-500 uppercase tracking-wide">
+          Template Chat WhatsApp Otomatis:
+        </label>
+        <button onclick="copyTemplateToClipboard()" class="text-[11px] text-purple-600 hover:text-purple-800 font-bold flex items-center gap-1">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i> Salin Teks
+        </button>
+      </div>
+      <div id="liveTemplatePreview" class="bg-gray-50 border border-gray-200 rounded-2xl p-3 text-[11px] font-mono text-gray-700 whitespace-pre-line max-h-36 overflow-y-auto leading-relaxed">
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="flex items-center gap-3">
+      <button onclick="closeBookingModal()" class="w-1/3 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl text-xs transition-colors">
+        Batal
+      </button>
+      <button onclick="submitBookingViaWA()" class="w-2/3 py-2.5 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-2 shadow-md transition-all">
+        <i data-lucide="send" class="w-4 h-4"></i>
+        Kirim ke WhatsApp Sekarang
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- Floating Quick WhatsApp Button -->
+<div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-2">
+  <div class="hidden sm:flex items-center gap-1.5 bg-white text-gray-800 px-3 py-1.5 rounded-full shadow-lg border border-purple-100 text-xs font-bold animate-bounce">
+    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+    Tanya Admin / Booking Cepat
+  </div>
+  <button onclick="directBookPackage('toddler')" 
+          class="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 active:scale-90 text-white flex items-center justify-center shadow-2xl transition-all border-2 border-white"
+          aria-label="Chat WhatsApp Day Care">
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </button>
+</div>
+
+
+  <!-- Lucide Icons Initializer -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

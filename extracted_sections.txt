@@ -1,0 +1,221 @@
+﻿  </section>
+
+  <!-- ==========================================================================
+       SECTION PROFIL & TENTANG KAMI (ABOUT DAY CARE)
+       ========================================================================== -->
+  <section id="profil" class="py-16 sm:py-24 bg-[#FCFBF7] relative">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+        
+        <!-- Sisi Kiri: Gambar / Ilustrasi Profil -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-purple-200 bg-white">
+              <img src="assets/images/gallery-2-perfect.jpg" 
+                   alt="Profil Pengasuh dan Anak Baby Grow Day Care" 
+                   class="w-full h-full object-cover">
+            </div>
+            <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 flex items-center gap-3">
+              <div class="w-12 h-12 rounded-xl bg-purple-600 text-white flex items-center justify-center font-bold text-xl">
+                â˜…
+              </div>
+              <div>
+                <p class="font-bold text-sm text-gray-900">Akreditasi A Unggul</p>
+                <p class="text-[11px] text-gray-500">Standar Resmi PAUD PNF</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sisi Kanan: Visi, Misi & Filosofi Kami -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="text-xs font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
+            Profil & Tentang Kami
+          </span>
+          <h2 class="font-bubble text-3xl sm:text-4xl font-bold text-gray-900 leading-snug">
+            Membangun Karakter Ceria & Percaya Diri Sejak Langkah Pertama
+          </h2>
+          <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+            <strong>Baby Grow Day Care Center</strong> didirikan dengan komitmen untuk menjadi mitra terpercaya para orang tua dalam mendampingi masa emas (*golden age*) si kecil. Kami memadukan pendekatan pengasuhan penuh kehangatan keluarga dengan kurikulum stimulasi dini yang menyenangkan.
+          </p>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="bg-white p-4 rounded-2xl border border-purple-100 shadow-sm space-y-1">
+              <div class="flex items-center gap-2 text-purple-700 font-bold text-sm">
+                <i data-lucide="check-circle" class="w-4 h-4 text-purple-600"></i>
+                <span>Visi Day Care</span>
+              </div>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                Menjadi rumah asuh kedua yang paling dicintai anak dan paling dipercaya orang tua dengan standar kebersihan serta stimulasi kelas satu.
+              </p>
+            </div>
+            <div class="bg-white p-4 rounded-2xl border border-purple-100 shadow-sm space-y-1">
+              <div class="flex items-center gap-2 text-emerald-700 font-bold text-sm">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i>
+                <span>Misi Pengasuhan</span>
+              </div>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                Menciptakan ruang eksplorasi aman, menumbuhkan kemandirian anak, dan memfasilitasi komunikasi transparan dengan orang tua setiap hari.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tombol Link Cepat -->
+          <div class="pt-2 flex flex-wrap gap-4">
+            <a href="page2.html" class="inline-flex items-center gap-2 text-purple-700 bg-purple-50 hover:bg-purple-100 font-bold text-sm px-5 py-2.5 rounded-xl border border-purple-200 transition-all">
+              <i data-lucide="users" class="w-4 h-4"></i>
+              <span>Kenali Tim Pendidik Kami</span>
+            </a>
+            <a href="page3.html" class="inline-flex items-center gap-2 text-amber-800 bg-amber-50 hover:bg-amber-100 font-bold text-sm px-5 py-2.5 rounded-xl border border-amber-200 transition-all">
+              <i data-lucide="calendar" class="w-4 h-4"></i>
+              <span>Lihat Detail Program Usia</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECTION FASILITAS LENGKAP DAY CARE
+       ========================================================================== -->
+  <section id="fasilitas" class="py-16 sm:py-24 bg-white border-t border-purple-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+          Kenyamanan & Keamanan Holistik
+        </span>
+        <h2 class="font-bubble text-3xl sm:text-4xl font-bold text-gray-900 mt-3">
+          Fasilitas Berstandar Tinggi untuk Si Kecil
+        </h2>
+        <p class="text-gray-500 text-sm sm:text-base mt-2">
+          Setiap sudut ruangan dirancang khusus ramah anak dengan furnitur tanpa sudut tajam, sirkulasi udara bersih, dan perlindungan optimal.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        
+        <!-- Fasilitas 1 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
+              <i data-lucide="shapes" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              Ruang Bermain & Stimulasi Sensori
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Dilengkapi karpet lembut non-toksik, sensory bins, mainan kayu edukatif bersertifikasi SNI, serta materi Montessori untuk melatih konsentrasi si kecil.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-purple-700 font-semibold">
+            <span>Standar Montessori</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Fasilitas 2 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+              <i data-lucide="moon" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              Kamar Tidur Steril & Hipoalergenik
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Boks tidur bayi individual dengan seprai katun organik anti-alergi, pendingin ruangan sejuk 24Â°C, dan Air Purifier filter HEPA menyaring debu serta kuman.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-amber-700 font-semibold">
+            <span>Air Purifier HEPA 24 Jam</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Fasilitas 3 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+              <i data-lucide="video" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              CCTV Online Streaming 24 Jam
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Kamera HD terpasang di semua area aktivitas anak. Ayah dan Bunda dapat mengakses siaran langsung kapan saja secara aman langsung dari smartphone.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-emerald-700 font-semibold">
+            <span>Akses Aplikasi Mobile</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Fasilitas 4 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4">
+              <i data-lucide="soup" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              Dapur Nutrisi & Sterilisasi Botol
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Dapur terpisah berstandar higiene tinggi dengan alat steril botol uap medis, kulkas khusus ASI perah, dan menu MPASI/makanan sehat tanpa zat aditif.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-rose-700 font-semibold">
+            <span>Food Grade & Halal</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Fasilitas 5 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center mb-4">
+              <i data-lucide="sun" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              Area Bermain Outdoor Aman
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Taman bermain berpagar rapat dengan lantai karet empuk (rubber matting) untuk berjemur pagi, melatih motorik kasar, dan interaksi ceria dengan alam.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-teal-700 font-semibold">
+            <span>Rubber Mat Anti-Benturan</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Fasilitas 6 -->
+        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 shadow-sm card-hover flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-4">
+              <i data-lucide="stethoscope" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900 mb-2">
+              Ruang Isolasi Sehat & Medis
+            </h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Ruangan tersendiri untuk penanganan pertama jika si kecil merasa kurang sehat atau demam, didampingi oleh koordinator medis bersertifikat (Ns. Citra).
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between text-xs text-blue-700 font-semibold">
+            <span>Didampingi Tenaga Medis</span>
+            <i data-lucide="check" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
