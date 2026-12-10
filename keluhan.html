@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Keluhan Orang Tua - Baby Grow Day Care Center</title>
+
+  <!-- SEO & Social Meta -->
+  <meta name="description" content="Formulir keluhan dan masukan orang tua Baby Grow Day Care Center terkait jam operasional, harga dan biaya, fasilitas, pengasuhan, serta layanan kesehatan anak.">
+  <link rel="icon" type="image/jpeg" href="assets/images/baby-grow-logo.jpg">
+
+  <!-- Google Fonts: Quicksand (Headings) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              purple: '#7C3AED',
+              purpleLight: '#EDE9FE',
+              purpleDark: '#5B21B6',
+              yellow: '#F59E0B',
+              yellowLight: '#FEF3C7',
+              coral: '#F43F5E',
+              teal: '#0D9488',
+              mint: '#E6F4EA',
+              bg: '#FCFBF7',
+            }
+          },
+          fontFamily: {
+            bubble: ['Quicksand', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      background-color: #FCFBF7;
+      color: #1F2937;
+      overflow-x: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-bubble {
+      font-family: 'Quicksand', sans-serif;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body class="bg-[#FCFBF7] text-gray-800 antialiased selection:bg-sky-200 selection:text-sky-900">
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION BAR
+       ========================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Logo -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-2xl overflow-hidden border-2 border-sky-200 bg-white shadow-sm flex items-center justify-center p-0.5 group-hover:scale-105 transition-transform">
+            <img src="assets/images/baby-grow-logo.jpg" alt="Baby Grow Day Care Center Logo" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="font-bubble text-xl sm:text-2xl font-bold tracking-tight text-gray-900 group-hover:text-sky-600 transition-colors">
+                BABY GROW
+              </span>
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            </div>
+            <p class="text-[10px] font-bold tracking-wider text-sky-600 uppercase">
+              Day Care Center
+            </p>
+          </div>
+        </a>
+
+        <!-- Desktop Menu Navigasi -->
+        <nav class="hidden xl:flex items-center gap-7 text-sm font-semibold">
+          <a href="index.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
+            <span>Beranda</span>
+          </a>
+          <a href="profil.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
+            <span>Profil</span>
+            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Detail</span>
+          </a>
+          <a href="fasilitas.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
+            <span>Fasilitas</span>
+            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Detail</span>
+          </a>
+          <a href="page3.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
+            <span>Program</span>
+            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Detail</span>
+          </a>
+          <a href="page2.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
+            <span>Guru</span>
+            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Detail</span>
+          </a>
+          <a href="keluhan.html" class="py-1 border-b-2 border-sky-500 text-sky-600 font-bold transition-all flex items-center gap-1.5">
+            <i data-lucide="message-square-warning" class="w-4 h-4 text-rose-500"></i>
+            <span>Keluhan</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button onclick="openCartModal()" class="relative inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-gradient-to-r from-sky-50 to-blue-50 hover:from-sky-100 hover:to-blue-100 border border-sky-300 text-sky-700 font-bold text-xs sm:text-sm shadow-sm transition-all hover:scale-105 active:scale-95" title="Buka Keranjang Pendaftaran Multi-Anak">
+            <i data-lucide="shopping-bag" class="w-4 h-4 text-sky-600"></i>
+            <span class="hidden sm:inline">Keranjang</span>
+            <span class="cart-badge-count inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-black text-white bg-rose-500 rounded-full shadow-sm">0</span>
+          </button>
+
+          <button id="mobileMenuToggle" class="xl:hidden p-2 rounded-xl bg-gray-100 text-gray-700 hover:bg-gray-200" aria-label="Buka Menu">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- HORIZONTAL NAVIGATION BAR -->
+      <nav class="border-t border-purple-100/70 bg-[#FAF9F5] py-2 sm:py-2.5 px-2 overflow-x-auto flex items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold whitespace-nowrap scrollbar-none">
+        <a href="index.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
+          <span>Beranda</span>
+        </a>
+        <span class="text-gray-300 font-normal">&bull;</span>
+        <a href="profil.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
+          <span>Profil</span>
+        </a>
+        <span class="text-gray-300 font-normal">&bull;</span>
+        <a href="fasilitas.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
+          <span>Fasilitas</span>
+        </a>
+        <span class="text-gray-300 font-normal">&bull;</span>
+        <a href="page3.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
+          <span>Program</span>
+        </a>
+        <span class="text-gray-300 font-normal">&bull;</span>
+        <a href="page2.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
+          <span>Guru</span>
+        </a>
+        <span class="text-gray-300 font-normal">&bull;</span>
+        <a href="keluhan.html" class="py-1 px-3 rounded-lg bg-sky-100 text-sky-700 font-bold border-b-2 border-sky-500 shadow-sm transition-all flex items-center gap-1.5">
+          <span>Keluhan</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Drawer Mobile Menu -->
+    <div id="mobileMenuDrawer" class="hidden xl:hidden fixed inset-0 z-50 bg-gray-900/50 backdrop-blur-sm">
+      <div class="fixed top-0 right-0 w-80 h-full bg-white shadow-2xl p-6 flex flex-col justify-between overflow-y-auto">
+        <div>
+          <div class="flex items-center justify-between pb-4 border-b border-gray-100">
+            <div class="flex items-center gap-2">
+              <img src="assets/images/baby-grow-logo.jpg" alt="Logo" class="w-8 h-8 object-contain">
+              <span class="font-bubble font-bold text-gray-900">Baby Grow Day Care</span>
+            </div>
+            <button id="closeMobileMenu" class="p-1 rounded-lg bg-gray-100 text-gray-500 hover:text-gray-900">
+              <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+          </div>
+          <div class="flex flex-col gap-2 mt-6">
+            <a href="index.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Beranda</a>
+            <a href="profil.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
+              <span>Profil &amp; Tentang</span>
+              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">Detail</span>
+            </a>
+            <a href="fasilitas.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
+              <span>Fasilitas Lengkap</span>
+              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">Detail</span>
+            </a>
+            <a href="page3.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
+              <span>Program Usia (Detail)</span>
+              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">Booking</span>
+            </a>
+            <a href="page2.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
+              <span>Tim Guru &amp; Konsultasi (Detail)</span>
+              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">4 Guru</span>
+            </a>
+            <a href="keluhan.html" class="p-2.5 rounded-xl text-sm font-bold bg-sky-100 text-sky-700 flex items-center justify-between">
+              <span>Formulir Keluhan Orang Tua</span>
+              <span class="text-[10px] bg-white text-rose-600 font-bold px-2 py-0.5 rounded-full">WA</span>
+            </a>
+          </div>
+        </div>
+        <div class="pt-6 border-t border-gray-100 space-y-2 mt-6">
+          <a href="https://wa.me/6281325034250" target="_blank" class="w-full py-2.5 bg-emerald-600 text-white rounded-xl font-bold text-center text-xs flex items-center justify-center gap-2">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            WhatsApp: 0813-2503-4250
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       SECTION FORMULIR KELUHAN & MASUKAN ORANG TUA
+       ========================================================================== -->
+  <section class="py-12 sm:py-16 bg-gradient-to-b from-rose-50/40 via-[#FCFBF7] to-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold text-rose-700 uppercase tracking-widest bg-rose-100 px-3.5 py-1 rounded-full border border-rose-200 inline-flex items-center gap-1.5">
+          <i data-lucide="message-square-warning" class="w-3.5 h-3.5"></i>
+          <span>Layanan Aspirasi &amp; Keluhan Orang Tua</span>
+        </span>
+        <h1 class="font-bubble text-2xl sm:text-4xl font-extrabold text-gray-900 mt-3 leading-snug">
+          Formulir Keluhan &amp; Masukan Orang Tua
+        </h1>
+        <p class="text-gray-600 text-xs sm:text-sm mt-2 leading-relaxed">
+          Sampaikan kendala terkait <strong>jam operasional, harga atau rincian biaya, fasilitas, pengasuhan, maupun layanan lainnya</strong>. Keluhan Anda akan langsung diteruskan ke WhatsApp resmi manajemen Baby Grow (<strong class="text-emerald-700">0813-2503-4250</strong>) agar segera ditindaklanjuti.
+        </p>
+      </div>
+
+      <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Info Ringkas Jam & Biaya di Samping -->
+        <aside class="lg:col-span-4 space-y-4">
+          <div class="bg-white rounded-3xl p-5 border border-purple-100 shadow-sm space-y-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <h2 class="font-bubble text-base font-bold text-gray-900">Jam Operasional</h2>
+            </div>
+            <ul class="text-xs text-gray-600 space-y-1.5">
+              <li class="flex justify-between">
+                <span>Senin &ndash; Jumat:</span>
+                <span class="font-bold text-gray-900">07.00 &ndash; 18.00 WIB</span>
+              </li>
+              <li class="flex justify-between">
+                <span>Sabtu:</span>
+                <span class="font-bold text-gray-900">07.30 &ndash; 14.00 WIB</span>
+              </li>
+              <li class="flex justify-between">
+                <span>Minggu / Libur:</span>
+                <span class="font-bold text-rose-600">Tutup</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-white rounded-3xl p-5 border border-purple-100 shadow-sm space-y-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                <i data-lucide="wallet" class="w-5 h-5"></i>
+              </div>
+              <h2 class="font-bubble text-base font-bold text-gray-900">Topik Keluhan Umum</h2>
+            </div>
+            <ul class="text-xs text-gray-600 space-y-2 list-disc list-inside leading-relaxed">
+              <li><strong>Jam &amp; Jadwal:</strong> jam penjemputan, keterlambatan, atau jadwal istirahat/makan anak.</li>
+              <li><strong>Harga &amp; Biaya:</strong> kesesuaian tarif paket, biaya overtime, atau rincian tagihan.</li>
+              <li><strong>Layanan &amp; Fasilitas:</strong> kebersihan ruangan, suhu AC, CCTV, nutrisi, atau komunikasi pengasuh.</li>
+            </ul>
+          </div>
+
+          <div class="bg-emerald-50 rounded-3xl p-5 border border-emerald-200 space-y-2">
+            <p class="text-xs font-bold text-emerald-900 flex items-center gap-1.5">
+              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
+              <span>Respon Langsung Manajemen</span>
+            </p>
+            <p class="text-[11px] text-emerald-800 leading-relaxed">
+              Setiap keluhan dikirim langsung ke WhatsApp <strong>0813-2503-4250</strong> secara pribadi dan dijaga kerahasiaannya.
+            </p>
+          </div>
+        </aside>
+
+        <!-- Form Utama -->
+        <div class="lg:col-span-8 bg-white rounded-3xl p-6 sm:p-8 border border-gray-200/80 shadow-md">
+          <form data-keluhan-form class="space-y-5">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="keluhan-namaOrtu" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Nama Orang Tua / Wali <span class="text-rose-500">*</span>
+                </label>
+                <input
+                  id="keluhan-namaOrtu"
+                  name="namaOrtu"
+                  type="text"
+                  required
+                  placeholder="Contoh: Ibu Rina / Bapak Andi"
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+
+              <div>
+                <label for="keluhan-waOrtu" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  No. WhatsApp Orang Tua <span class="text-rose-500">*</span>
+                </label>
+                <input
+                  id="keluhan-waOrtu"
+                  name="waOrtu"
+                  type="tel"
+                  required
+                  placeholder="Contoh: 0812xxxxxxxx"
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="keluhan-namaAnak" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Nama Anak
+                </label>
+                <input
+                  id="keluhan-namaAnak"
+                  name="namaAnak"
+                  type="text"
+                  placeholder="Contoh: Kenzo"
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+
+              <div>
+                <label for="keluhan-kelasProgram" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Kelompok Usia / Kelas
+                </label>
+                <select
+                  id="keluhan-kelasProgram"
+                  name="kelasProgram"
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+                  <option value="Infant & Bayi Care (3 - 18 Bulan)">Infant &amp; Bayi Care (3 - 18 Bulan)</option>
+                  <option value="Toddler Eksplorasi (1.5 - 3 Tahun)">Toddler Eksplorasi (1.5 - 3 Tahun)</option>
+                  <option value="Preschool & Playgroup (3 - 5 Tahun)">Preschool &amp; Playgroup (3 - 5 Tahun)</option>
+                  <option value="After School Transit (5 - 7 Tahun)">After School Transit (5 - 7 Tahun)</option>
+                  <option value="Belum Terdaftar / Calon Orang Tua">Belum Terdaftar / Calon Orang Tua</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="keluhan-kategori" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Kategori Keluhan Utama <span class="text-rose-500">*</span>
+                </label>
+                <select
+                  id="keluhan-kategori"
+                  name="kategoriKeluhan"
+                  required
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+                  <option value="Jam Operasional & Jadwal">Jam Operasional &amp; Jadwal</option>
+                  <option value="Harga, Biaya & Tagihan">Harga, Biaya &amp; Tagihan</option>
+                  <option value="Pelayanan Pengasuh & Komunikasi">Pelayanan Pengasuh &amp; Komunikasi</option>
+                  <option value="Fasilitas, Kebersihan & CCTV">Fasilitas, Kebersihan &amp; CCTV</option>
+                  <option value="Nutrisi, Menu Makan & Kesehatan">Nutrisi, Menu Makan &amp; Kesehatan</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="keluhan-urgensi" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Tingkat Urgensi
+                </label>
+                <select
+                  id="keluhan-urgensi"
+                  name="tingkatUrgensi"
+                  class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+                  <option value="Biasa / Masukan">Biasa / Masukan</option>
+                  <option value="Perlu Tindak Lanjut Cepat">Perlu Tindak Lanjut Cepat</option>
+                  <option value="Mendesak (Hari Ini)">Mendesak (Hari Ini)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Baris Khusus: Tanggal, Jam, dan Harga/Biaya -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-amber-50/60 p-4 rounded-2xl border border-amber-200/70">
+              <div>
+                <label for="keluhan-tanggal" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Tanggal Kejadian
+                </label>
+                <input
+                  id="keluhan-tanggal"
+                  name="tanggalKejadian"
+                  type="date"
+                  class="w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+
+              <div>
+                <label for="keluhan-jam" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Jam Terkait Keluhan
+                </label>
+                <input
+                  id="keluhan-jam"
+                  name="jamKejadian"
+                  type="text"
+                  placeholder="Misal: 17.30 WIB / Jam pulang"
+                  class="w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+
+              <div>
+                <label for="keluhan-biaya" class="block text-xs font-bold text-gray-700 mb-1.5">
+                  Harga / Biaya Terkait
+                </label>
+                <input
+                  id="keluhan-biaya"
+                  name="biayaTerkait"
+                  type="text"
+                  placeholder="Misal: Biaya bulanan / Overtime"
+                  class="w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all">
+              </div>
+            </div>
+
+            <div>
+              <label for="keluhan-detail" class="block text-xs font-bold text-gray-700 mb-1.5">
+                Uraian Keluhan Orang Tua <span class="text-rose-500">*</span>
+              </label>
+              <textarea
+                id="keluhan-detail"
+                name="detailKeluhan"
+                rows="4"
+                required
+                placeholder="Jelaskan keluhan Anda secara rinci (misal: keterlambatan respon jam penjemputan, selisih rincian biaya paket, kondisi ruangan, atau kendala lainnya)..."
+                class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all"></textarea>
+            </div>
+
+            <div>
+              <label for="keluhan-harapan" class="block text-xs font-bold text-gray-700 mb-1.5">
+                Harapan / Solusi yang Diinginkan
+              </label>
+              <textarea
+                id="keluhan-harapan"
+                name="harapanSolusi"
+                rows="2"
+                placeholder="Contoh: Mohon konfirmasi rincian biaya overtime dan penyesuaian jadwal penjemputan..."
+                class="w-full rounded-xl border border-gray-300 px-3.5 py-2.5 text-sm focus:border-sky-500 focus:ring-2 focus:ring-sky-200 outline-none transition-all"></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3">
+              <p class="text-[11px] text-gray-500">
+                Data akan dibuka di WhatsApp tujuan: <strong class="text-gray-800">0813-2503-4250</strong>
+              </p>
+              <button
+                type="submit"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-sm px-6 py-3 rounded-xl shadow-md transition-all">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Kirim Keluhan via WhatsApp</span>
+              </button>
+            </div>
+
+            <!-- Status Box jika Pop-up Terblokir / Konfirmasi -->
+            <div data-keluhan-status class="hidden mt-3 bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-xs text-emerald-900 space-y-2">
+              <p class="font-bold flex items-center gap-1.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
+                <span>Pesan keluhan telah disiapkan untuk WhatsApp 0813-2503-4250.</span>
+              </p>
+              <p>Jika jendela WhatsApp belum terbuka otomatis, klik tombol di bawah ini:</p>
+              <a
+                data-keluhan-walink
+                href="https://wa.me/6281325034250"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2 rounded-lg transition-all">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Buka WhatsApp Sekarang</span>
+              </a>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER RINGKAS
+       ========================================================================== -->
+  <footer class="bg-gray-900 text-gray-300 py-8 sm:py-10 border-t border-gray-800 text-xs">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-6 border-b border-gray-800">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-xl overflow-hidden bg-white p-0.5 border border-purple-300 shrink-0">
+              <img src="assets/images/baby-grow-logo.jpg" alt="Logo" class="w-full h-full object-contain">
+            </div>
+            <div>
+              <span class="font-bubble text-base font-bold text-white tracking-wide">BABY GROW</span>
+              <p class="text-[9px] text-purple-400 font-bold uppercase">Day Care Center</p>
+            </div>
+          </div>
+          <p class="text-gray-400 text-[11px] leading-relaxed">
+            PT Tumbuh Kembang Si Kecil &bull; Izin Kemendikbud No. 421.1/0892-PAUD/2023 &bull; Akreditasi A BAN PAUD PNF.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-bubble text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i>
+            <span>Alamat &amp; Jam Operasional</span>
+          </h4>
+          <p class="text-gray-400 text-[11px] leading-relaxed">
+            Jl. Melati Indah No. 28, Kebayoran Baru, Jakarta Selatan 12160
+          </p>
+          <div class="text-[11px] text-gray-400 space-y-0.5 pt-0.5">
+            <p><span class="text-emerald-400 font-semibold">Senin - Jumat:</span> 07.00 - 18.00 WIB</p>
+            <p><span class="text-amber-400 font-semibold">Sabtu:</span> 07.30 - 14.00 WIB &bull; <span class="text-rose-400 font-semibold">Minggu:</span> Tutup</p>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-bubble text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
+            <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>Kontak Kami</span>
+          </h4>
+          <div class="flex flex-col gap-2 pt-0.5">
+            <a href="https://wa.me/6281325034250?text=Halo%20Admin%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20konsultasi%20paket%20penitipan%20anak."
+               target="_blank"
+               class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors text-[11px] font-semibold">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+              <span>WhatsApp: 0813-2503-4250</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-500 gap-2 text-center sm:text-left">
+        <p>&copy; 2026 Baby Grow Day Care Center. All rights reserved.</p>
+        <p class="text-gray-500">Pusat Penitipan &amp; Stimulasi Tumbuh Kembang Anak Usia Dini</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       JAVASCRIPT
+       ========================================================================== -->
+  <script>
+    lucide.createIcons();
+
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+    const closeMobileMenu = document.getElementById('closeMobileMenu');
+
+    if (mobileMenuToggle && mobileMenuDrawer) {
+      mobileMenuToggle.addEventListener('click', () => {
+        mobileMenuDrawer.classList.toggle('hidden');
+      });
+      if (closeMobileMenu) {
+        closeMobileMenu.addEventListener('click', () => {
+          mobileMenuDrawer.classList.add('hidden');
+        });
+      }
+    }
+  </script>
+  <script src="keluhan.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>
