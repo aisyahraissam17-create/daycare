@@ -311,69 +311,213 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
 
         <!-- Fasilitas 1 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="shapes" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-montessori.jpg"
+              data-start="0"
+              data-end="11">
+              <source src="assets/videos/daycare-kids.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Area Bermain</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Area Bermain Sensori &amp; Motorik</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Dilengkapi matras empuk anti-selip, mainan edukatif kayu berstandar aman anak, serta sudut baca dan seni untuk stimulasi kreatif harian.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="shapes" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Area Bermain Sensori &amp; Motorik</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Dilengkapi matras empuk anti-selip, mainan edukatif kayu berstandar aman anak, serta sudut baca dan seni untuk stimulasi kreatif harian.
+            </p>
+          </div>
         </div>
 
         <!-- Fasilitas 2 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="shield-check" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-playground.jpg"
+              data-start="0"
+              data-end="12">
+              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Sterilisasi &amp; Ruang</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Sterilisasi UV-C &amp; HEPA Purifier</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Setiap ruangan disterilisasi secara berkala menggunakan lampu UV-C dan dilengkapi penyaring udara HEPA agar kualitas udara selalu bersih.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Sterilisasi UV-C &amp; HEPA Purifier</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Setiap ruangan disterilisasi secara berkala menggunakan lampu UV-C dan dilengkapi penyaring udara HEPA agar kualitas udara selalu bersih.
+            </p>
+          </div>
         </div>
 
         <!-- Fasilitas 3 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="cctv" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-cctv.jpg"
+              data-start="12"
+              data-end="22">
+              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Pantauan CCTV</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Pemantauan CCTV 24 Jam</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Seluruh area kelas, ruang bermain, dan koridor terpantau kamera CCTV sehingga keamanan aktivitas anak selalu terjaga.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="cctv" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Pemantauan CCTV 24 Jam</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Seluruh area kelas, ruang bermain, dan koridor terpantau kamera CCTV sehingga keamanan aktivitas anak selalu terjaga.
+            </p>
+          </div>
         </div>
 
         <!-- Fasilitas 4 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="bed-double" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-bedroom.jpg"
+              data-start="22"
+              data-end="32">
+              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Ruang Istirahat</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Ruang Tidur &amp; Istirahat Terpisah</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Area tidur tenang dengan suhu ruang terkontrol, pencahayaan lembut, dan tempat tidur khusus bayi serta balita yang selalu diganti sprei bersih.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="bed-double" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Ruang Tidur &amp; Istirahat Terpisah</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Area tidur tenang dengan suhu ruang terkontrol, pencahayaan lembut, dan tempat tidur khusus bayi serta balita yang selalu diganti sprei bersih.
+            </p>
+          </div>
         </div>
 
         <!-- Fasilitas 5 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="utensils" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-kitchen.jpg"
+              data-start="32"
+              data-end="45">
+              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Dapur &amp; Nutrisi</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Dapur Nutrisi &amp; Ruang Makan</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Penyajian makanan segar 3x makan dan 2x snack sehat bebas MSG/pengawet, serta sterilisasi khusus botol susu dan perlengkapan makan bayi.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="utensils" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Dapur Nutrisi &amp; Ruang Makan</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Penyajian makanan segar 3x makan dan 2x snack sehat bebas MSG/pengawet, serta sterilisasi khusus botol susu dan perlengkapan makan bayi.
+            </p>
+          </div>
         </div>
 
         <!-- Fasilitas 6 -->
-        <div class="bg-[#FCFBF7] rounded-3xl p-6 border border-gray-100 card-hover space-y-3">
-          <div class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center shadow-sm">
-            <i data-lucide="stethoscope" class="w-6 h-6"></i>
+        <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
+          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+            <video
+              class="facility-card-video w-full h-full object-cover"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="auto"
+              poster="assets/images/facility-medical.svg"
+              data-start="11"
+              data-end="22">
+              <source src="assets/videos/daycare-kids.mp4" type="video/mp4">
+            </video>
+            <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Video Kesehatan &amp; P3K</span>
+            </div>
+            <button type="button" class="facility-mute-btn absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-black/60 hover:bg-black/80 text-white text-[10px] font-bold backdrop-blur-sm transition-all" aria-label="Buka suara video">
+              <i data-lucide="volume-x" class="w-3 h-3"></i>
+              <span>Suara</span>
+            </button>
           </div>
-          <h3 class="font-bubble text-lg font-bold text-gray-900">Ruang Kesehatan &amp; P3K</h3>
-          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
-            Pemeriksaan suhu serta kondisi harian saat kedatangan dan pendampingan tenaga medis bersertifikat untuk respons cepat kebutuhan anak.
-          </p>
+          <div class="p-6 space-y-3 flex-1">
+            <div class="w-11 h-11 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center shadow-sm">
+              <i data-lucide="stethoscope" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bubble text-lg font-bold text-gray-900">Ruang Kesehatan &amp; P3K</h3>
+            <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+              Pemeriksaan suhu serta kondisi harian saat kedatangan dan pendampingan tenaga medis bersertifikat untuk respons cepat kebutuhan anak.
+            </p>
+          </div>
         </div>
 
       </div>
@@ -580,6 +724,87 @@
 
       fasilitasVideo.addEventListener('volumechange', updateSoundUI);
     }
+
+    // Autoplay & Looping Segmen untuk Video Setiap Kartu Fasilitas
+    const facilityVideos = document.querySelectorAll('.facility-card-video');
+    facilityVideos.forEach((video) => {
+      const start = Number(video.dataset.start || 0);
+      const end = Number(video.dataset.end || 0);
+      const card = video.closest('.rounded-3xl');
+      const muteBtn = card ? card.querySelector('.facility-mute-btn') : null;
+
+      const seekToStartAndPlay = () => {
+        if (start > 0 && video.currentTime < start) {
+          try {
+            video.currentTime = start;
+          } catch (e) {}
+        }
+        video.muted = true;
+        video.play().catch(() => {});
+      };
+
+      if (video.readyState >= 1) {
+        seekToStartAndPlay();
+      } else {
+        video.addEventListener('loadedmetadata', seekToStartAndPlay, { once: true });
+      }
+
+      if (end > start) {
+        video.addEventListener('timeupdate', () => {
+          if (video.currentTime >= end) {
+            video.currentTime = start;
+            if (video.paused) video.play().catch(() => {});
+          }
+        });
+      }
+
+      if (muteBtn) {
+        const syncMuteBtn = () => {
+          const icon = muteBtn.querySelector('i');
+          const label = muteBtn.querySelector('span');
+          if (video.muted) {
+            if (icon) icon.setAttribute('data-lucide', 'volume-x');
+            if (label) label.textContent = 'Suara';
+            muteBtn.classList.remove('bg-emerald-600');
+            muteBtn.classList.add('bg-black/60');
+          } else {
+            if (icon) icon.setAttribute('data-lucide', 'volume-2');
+            if (label) label.textContent = 'Aktif';
+            muteBtn.classList.remove('bg-black/60');
+            muteBtn.classList.add('bg-emerald-600');
+          }
+          lucide.createIcons();
+        };
+
+        muteBtn.addEventListener('click', () => {
+          const willUnmute = video.muted;
+          if (willUnmute) {
+            // Bisukan video lain agar suara tidak bertumpuk
+            if (fasilitasVideo) fasilitasVideo.muted = true;
+            facilityVideos.forEach((other) => {
+              if (other !== video) other.muted = true;
+            });
+          }
+          video.muted = !willUnmute;
+          if (!video.muted) {
+            video.volume = 1.0;
+            video.play().catch(() => {});
+          }
+          document.querySelectorAll('.facility-card-video').forEach((v) => {
+            const btn = v.closest('.rounded-3xl')?.querySelector('.facility-mute-btn');
+            if (btn && v !== video && v.muted) {
+              const i = btn.querySelector('i');
+              const s = btn.querySelector('span');
+              if (i) i.setAttribute('data-lucide', 'volume-x');
+              if (s) s.textContent = 'Suara';
+              btn.classList.remove('bg-emerald-600');
+              btn.classList.add('bg-black/60');
+            }
+          });
+          syncMuteBtn();
+        });
+      }
+    });
   </script>
   <!-- Sistem Formulir Keluhan Orang Tua -->
   <script src="keluhan.js"></script>
