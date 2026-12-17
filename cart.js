@@ -55,27 +55,44 @@ const DAYCARE_CLASSES = {
   }
 };
 
-// State Keranjang
+// State Keranjang (LocalStorage + Memory Fallback agar tidak pernah hilang)
 const CART_STORAGE_KEY = "babygrow_daycare_cart_v1";
+window.__babyGrowCartState = window.__babyGrowCartState || { children: [], parent: {} };
 
 function getRegistrationCart() {
   try {
     const raw = localStorage.getItem(CART_STORAGE_KEY);
-    if (!raw) return { children: [], parent: {} };
-    return JSON.parse(raw);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.children)) {
+        window.__babyGrowCartState = {
+          children: parsed.children,
+          parent: parsed.parent || {}
+        };
+        return window.__babyGrowCartState;
+      }
+    }
   } catch (e) {
-    console.error("Error reading cart:", e);
-    return { children: [], parent: {} };
+    console.warn("LocalStorage tidak tersedia, memakai memori sesi:", e);
   }
+  if (!Array.isArray(window.__babyGrowCartState.children)) {
+    window.__babyGrowCartState.children = [];
+  }
+  return window.__babyGrowCartState;
 }
 
 function saveRegistrationCart(cart) {
+  const safeCart = {
+    children: Array.isArray(cart.children) ? cart.children : [],
+    parent: cart.parent || {}
+  };
+  window.__babyGrowCartState = safeCart;
   try {
-    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
-    updateCartBadges();
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(safeCart));
   } catch (e) {
-    console.error("Error saving cart:", e);
+    console.warn("Gagal menyimpan ke LocalStorage, tersimpan di memori sesi:", e);
   }
+  updateCartBadges();
 }
 
 function formatRupiah(num) {
@@ -134,7 +151,7 @@ function showCartToast(message, isSuccess = true) {
   `;
   
   toastContainer.appendChild(toast);
-  if (window.lucide) lucide.createIcons();
+  try { if (window.lucide && typeof window.lucide.createIcons === "function") window.lucide.createIcons(); } catch (err) {}
 
   requestAnimationFrame(() => {
     toast.classList.remove("translate-y-4", "opacity-0");
@@ -544,10 +561,14 @@ function openCartModal() {
     modal = document.getElementById("registrationCartModal");
   }
 
+  if (modal) {
+    modal.classList.remove("hidden");
+    modal.classList.add("flex");
+    modal.style.display = "flex";
+    document.body.style.overflow = "hidden";
+  }
+
   renderCartModalContent();
-  modal.classList.remove("hidden");
-  modal.classList.add("flex");
-  document.body.style.overflow = "hidden";
 }
 
 function closeCartModal() {
@@ -556,6 +577,7 @@ function closeCartModal() {
   if (modal) {
     modal.classList.add("hidden");
     modal.classList.remove("flex");
+    modal.style.display = "none";
     document.body.style.overflow = "auto";
   }
 }
@@ -672,7 +694,7 @@ function renderCartModalContent() {
     livePreview.innerText = generateRegistrationTemplate();
   }
 
-  if (window.lucide) lucide.createIcons();
+  try { if (window.lucide && typeof window.lucide.createIcons === "function") window.lucide.createIcons(); } catch (err) {}
 }
 
 /**
@@ -972,7 +994,7 @@ function injectModalsAndFloatingCart() {
   `;
 
   document.body.appendChild(wrapper);
-  if (window.lucide) lucide.createIcons();
+  try { if (window.lucide && typeof window.lucide.createIcons === "function") window.lucide.createIcons(); } catch (err) {}
 }
 
 // Inisialisasi saat halaman dimuat
@@ -985,3 +1007,39 @@ document.addEventListener("DOMContentLoaded", () => {
   const birthEl = document.getElementById("newChildBirthDate");
   if (birthEl) birthEl.max = today;
 });
+
+
+// Pastikan fungsi utama tersedia di window secara eksplisit
+window.addChildToCart = addChildToCart;
+window.removeChildFromCart = removeChildFromCart;
+window.openAddChildModal = openAddChildModal;
+window.closeAddChildModal = closeAddChildModal;
+window.openCartModal = openCartModal;
+window.closeCartModal = closeCartModal;
+window.sendRegistrationToWhatsApp = sendRegistrationToWhatsApp;
+window.injectModalsAndFloatingCart = injectModalsAndFloatingCart;
+
+
+// Fungsi cepat agar tombol "Masukkan Kelas" di halaman mana pun langsung masuk ke keranjang
+window.pilihProgram = function (namaProgram, harga, classKey) {
+  let resolvedKey = classKey || "toddler";
+  const lower = String(namaProgram || "").toLowerCase();
+  if (!classKey) {
+    if (lower.includes("infant") || lower.includes("bayi")) resolvedKey = "infant";
+    else if (lower.includes("toddler")) resolvedKey = "toddler";
+    else if (lower.includes("preschool") || lower.includes("playgroup")) resolvedKey = "preschool";
+    else if (lower.includes("after school")) resolvedKey = "afterschool";
+  }
+
+  injectModalsAndFloatingCart();
+  addChildToCart({
+    fullName: "Calon Peserta - " + namaProgram,
+    nickname: String(namaProgram || "Kelas").split("(")[0].trim(),
+    ageString: "Sesuai Kategori Kelas",
+    gender: "Laki-laki",
+    classKey: resolvedKey,
+    duration: "Full Day (07.00 - 18.00)",
+    specialNotes: "Dipilih langsung dari daftar program (Estimasi Rp " + (Number(harga) || 0).toLocaleString("id-ID") + "/bln)"
+  });
+  openCartModal();
+};
