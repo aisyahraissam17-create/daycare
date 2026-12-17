@@ -624,46 +624,108 @@ function renderCartModalContent() {
       ? '<span class="bg-pink-100 text-pink-700 text-[10px] font-bold px-2 py-0.5 rounded-full">👧 Perempuan</span>'
       : '<span class="bg-blue-100 text-blue-700 text-[10px] font-bold px-2 py-0.5 rounded-full">👦 Laki-laki</span>';
 
+    const isEditing = (window.__editingChildId === c.id);
+    const cleanDefaultName = String(c.fullName || "").startsWith("Calon Peserta - ") ? "" : c.fullName;
+    const cleanDefaultNick = String(c.nickname || "").includes("Calon Peserta") ? "" : c.nickname;
+    const cleanDefaultAge = c.ageString === "Sesuai Kategori Kelas" ? "" : c.ageString;
+
     html += `
-      <div class="bg-white rounded-2xl p-4 border border-gray-200 shadow-sm hover:border-sky-300 transition-all flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-        <div class="flex items-start gap-3.5">
-          <div class="w-10 h-10 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center font-extrabold text-sm shrink-0 border border-sky-200">
-            #${index + 1}
-          </div>
-          <div class="space-y-1">
-            <div class="flex flex-wrap items-center gap-2">
-              <h4 class="font-bold text-gray-900 text-sm sm:text-base">${c.fullName}</h4>
-              <span class="text-xs text-gray-500 font-medium">(${c.nickname})</span>
-              ${genderBadge}
-              <span class="bg-sky-50 text-sky-700 text-[10px] font-bold px-2 py-0.5 rounded-full border border-sky-200">${c.ageString}</span>
+      <div class="bg-white rounded-2xl p-4 border border-gray-200 shadow-sm hover:border-sky-300 transition-all space-y-3">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center font-extrabold text-sm shrink-0 border border-sky-200">
+              #${index + 1}
             </div>
-            <div class="flex flex-wrap items-center gap-2 text-xs text-gray-600">
-              <span class="font-bold text-sky-700">${c.className}</span>
-              <span>•</span>
-              <span class="font-medium text-gray-700">${c.duration}</span>
-            </div>
-            ${c.specialNotes && c.specialNotes !== "Tidak ada catatan alergi / khusus" ? `
-              <div class="text-[11px] text-amber-800 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200 inline-flex items-center gap-1.5 mt-1">
-                <i data-lucide="alert-circle" class="w-3 h-3 text-amber-600 shrink-0"></i>
-                <span>${c.specialNotes}</span>
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <h4 class="font-bold text-gray-900 text-sm sm:text-base">${c.fullName}</h4>
+                <span class="text-xs text-gray-500 font-medium">(${c.nickname})</span>
+                ${genderBadge}
+                <span class="bg-sky-50 text-sky-700 text-[10px] font-bold px-2 py-0.5 rounded-full border border-sky-200">${c.ageString}</span>
               </div>
-            ` : ""}
+              <div class="flex flex-wrap items-center gap-2 text-xs text-gray-600">
+                <span class="font-bold text-sky-700">${c.className}</span>
+                <span>•</span>
+                <span class="font-medium text-gray-700">${c.duration}</span>
+              </div>
+              ${c.specialNotes && c.specialNotes !== "Tidak ada catatan alergi / khusus" ? `
+                <div class="text-[11px] text-amber-800 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200 inline-flex items-center gap-1.5 mt-1">
+                  <i data-lucide="alert-circle" class="w-3 h-3 text-amber-600 shrink-0"></i>
+                  <span>${c.specialNotes}</span>
+                </div>
+              ` : ""}
+            </div>
+          </div>
+
+          <div class="flex sm:flex-col items-center sm:items-end justify-between w-full sm:w-auto pt-2 sm:pt-0 border-t sm:border-t-0 border-gray-100 gap-2 shrink-0">
+            <div class="text-right">
+              <span class="text-[10px] text-gray-400 uppercase font-semibold block sm:inline">Biaya Paket:</span>
+              <span class="text-sm sm:text-base font-extrabold text-gray-900 font-bubble">${formatRupiah(c.price)}</span>
+              <span class="text-[10px] text-gray-500 block">/ Bulan</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button onclick="toggleEditChildInline('${c.id}')" 
+                      class="inline-flex items-center gap-1 text-xs text-sky-700 bg-sky-50 hover:bg-sky-100 px-2.5 py-1 rounded-lg font-semibold transition-all" 
+                      title="Isi atau ubah nama & data anak">
+                <span>✏️ Isi / Ubah Anak</span>
+              </button>
+              <button onclick="removeChildFromCart('${c.id}')" 
+                      class="inline-flex items-center gap-1 text-xs text-rose-600 hover:text-rose-800 hover:bg-rose-50 px-2.5 py-1 rounded-lg transition-all" 
+                      title="Hapus anak dari keranjang">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                <span>Hapus</span>
+              </button>
+            </div>
           </div>
         </div>
 
-        <div class="flex sm:flex-col items-center sm:items-end justify-between w-full sm:w-auto pt-2 sm:pt-0 border-t sm:border-t-0 border-gray-100 gap-2 shrink-0">
-          <div class="text-right">
-            <span class="text-[10px] text-gray-400 uppercase font-semibold block sm:inline">Biaya Paket:</span>
-            <span class="text-sm sm:text-base font-extrabold text-gray-900 font-bubble">${formatRupiah(c.price)}</span>
-            <span class="text-[10px] text-gray-500 block">/ Bulan</span>
+        ${isEditing ? `
+          <div class="bg-sky-50/70 border border-sky-200 rounded-2xl p-3.5 space-y-3">
+            <div class="text-xs font-bold text-sky-900">Isi Data Anak untuk #${index + 1}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Nama Lengkap Anak *</label>
+                <input id="editChildName_${c.id}" type="text" value="${cleanDefaultName}" placeholder="Contoh: Raka Pratama"
+                       class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none focus:ring-2 focus:ring-sky-400">
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Nama Panggilan</label>
+                <input id="editChildNick_${c.id}" type="text" value="${cleanDefaultNick}" placeholder="Contoh: Raka"
+                       class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none focus:ring-2 focus:ring-sky-400">
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Usia Anak</label>
+                <input id="editChildAge_${c.id}" type="text" value="${cleanDefaultAge}" placeholder="Contoh: 2 Tahun"
+                       class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none focus:ring-2 focus:ring-sky-400">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Jenis Kelamin</label>
+                <select id="editChildGender_${c.id}" class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none">
+                  <option value="Laki-laki" ${c.gender === "Laki-laki" ? "selected" : ""}>👦 Laki-laki</option>
+                  <option value="Perempuan" ${c.gender === "Perempuan" ? "selected" : ""}>👧 Perempuan</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Paket Durasi</label>
+                <select id="editChildDuration_${c.id}" class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none">
+                  <option value="Full Day (07.00 - 18.00)" ${String(c.duration).includes("Full") ? "selected" : ""}>Full Day (07.00 - 18.00)</option>
+                  <option value="Half Day (07.00 - 13.00)" ${String(c.duration).includes("Half") ? "selected" : ""}>Half Day (07.00 - 13.00)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[11px] font-bold text-gray-700 mb-1">Catatan / Alergi</label>
+                <input id="editChildNotes_${c.id}" type="text" value="${c.specialNotes || ""}" placeholder="Opsional"
+                       class="w-full text-xs px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none focus:ring-2 focus:ring-sky-400">
+              </div>
+            </div>
+            <div class="flex justify-end gap-2">
+              <button onclick="toggleEditChildInline('${c.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold text-gray-600 hover:bg-white transition-all">Batal</button>
+              <button onclick="saveEditedChildInline('${c.id}')" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-sky-600 hover:bg-sky-700 text-white transition-all">Simpan Data Anak</button>
+            </div>
           </div>
-          <button onclick="removeChildFromCart('${c.id}')" 
-                  class="inline-flex items-center gap-1 text-xs text-rose-600 hover:text-rose-800 hover:bg-rose-50 px-2.5 py-1 rounded-lg transition-all" 
-                  title="Hapus anak dari keranjang">
-            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-            <span>Hapus</span>
-          </button>
-        </div>
+        ` : ""}
       </div>
     `;
   });
@@ -1020,26 +1082,55 @@ window.sendRegistrationToWhatsApp = sendRegistrationToWhatsApp;
 window.injectModalsAndFloatingCart = injectModalsAndFloatingCart;
 
 
-// Fungsi cepat agar tombol "Masukkan Kelas" di halaman mana pun langsung masuk ke keranjang
-window.pilihProgram = function (namaProgram, harga, classKey) {
-  let resolvedKey = classKey || "toddler";
-  const lower = String(namaProgram || "").toLowerCase();
-  if (!classKey) {
-    if (lower.includes("infant") || lower.includes("bayi")) resolvedKey = "infant";
-    else if (lower.includes("toddler")) resolvedKey = "toddler";
-    else if (lower.includes("preschool") || lower.includes("playgroup")) resolvedKey = "preschool";
-    else if (lower.includes("after school")) resolvedKey = "afterschool";
-  }
+window.__editingChildId = window.__editingChildId || null;
 
-  injectModalsAndFloatingCart();
-  addChildToCart({
-    fullName: "Calon Peserta - " + namaProgram,
-    nickname: String(namaProgram || "Kelas").split("(")[0].trim(),
-    ageString: "Sesuai Kategori Kelas",
-    gender: "Laki-laki",
-    classKey: resolvedKey,
-    duration: "Full Day (07.00 - 18.00)",
-    specialNotes: "Dipilih langsung dari daftar program (Estimasi Rp " + (Number(harga) || 0).toLocaleString("id-ID") + "/bln)"
-  });
-  openCartModal();
+window.toggleEditChildInline = function (childId) {
+  window.__editingChildId = (window.__editingChildId === childId) ? null : childId;
+  renderCartModalContent();
+};
+
+window.saveEditedChildInline = function (childId) {
+  const cart = getRegistrationCart();
+  if (!cart.children) return;
+
+  const idx = cart.children.findIndex(c => c.id === childId);
+  if (idx === -1) return;
+
+  const nameInput = document.getElementById("editChildName_" + childId);
+  const nickInput = document.getElementById("editChildNick_" + childId);
+  const ageInput = document.getElementById("editChildAge_" + childId);
+  const genderSelect = document.getElementById("editChildGender_" + childId);
+  const durationSelect = document.getElementById("editChildDuration_" + childId);
+  const notesInput = document.getElementById("editChildNotes_" + childId);
+
+  const current = cart.children[idx];
+  const cls = DAYCARE_CLASSES[current.classKey] || DAYCARE_CLASSES.toddler;
+
+  const newFullName = nameInput ? nameInput.value.trim() : current.fullName;
+  const newNick = nickInput && nickInput.value.trim()
+    ? nickInput.value.trim()
+    : (newFullName ? newFullName.split(" ")[0] : current.nickname);
+  const newAge = ageInput ? ageInput.value.trim() : current.ageString;
+  const newGender = genderSelect ? genderSelect.value : current.gender;
+  const newDuration = durationSelect ? durationSelect.value : current.duration;
+  const newNotes = notesInput ? notesInput.value.trim() : current.specialNotes;
+
+  const isFullDay = String(newDuration).includes("Full");
+  const newPrice = isFullDay ? cls.fullDayPrice : cls.halfDayPrice;
+
+  cart.children[idx] = {
+    ...current,
+    fullName: newFullName || current.fullName,
+    nickname: newNick || current.nickname,
+    ageString: newAge || current.ageString,
+    gender: newGender,
+    duration: newDuration,
+    specialNotes: newNotes || "Tidak ada catatan alergi / khusus",
+    price: newPrice
+  };
+
+  window.__editingChildId = null;
+  saveRegistrationCart(cart);
+  showCartToast("✏️ Data anak berhasil diperbarui!");
+  renderCartModalContent();
 };
