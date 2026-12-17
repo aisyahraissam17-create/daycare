@@ -552,25 +552,13 @@ function renderCartModalContent() {
           </div>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wider mb-1">Pilihan Kelas / Program</label>
-            <select onchange="updateChildFieldDirect('${c.id}', 'classKey', this.value)"
-                    class="w-full text-xs sm:text-sm px-3 py-2 rounded-xl border border-gray-300 bg-white outline-none font-medium">
-              <option value="infant" ${c.classKey === "infant" ? "selected" : ""}>Infant Care (Bayi 3 - 18 Bulan)</option>
-              <option value="toddler" ${c.classKey === "toddler" ? "selected" : ""}>Toddler Class (Batita 1.5 - 3 Tahun)</option>
-              <option value="preschool" ${c.classKey === "preschool" ? "selected" : ""}>Preschool & Playgroup (3 - 5 Tahun)</option>
-              <option value="afterschool" ${c.classKey === "afterschool" ? "selected" : ""}>After School Care (5 - 7 Tahun)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wider mb-1">Catatan Khusus / Alergi</label>
-            <input type="text"
-                   value="${String(c.specialNotes || "").replace(/"/g, '&quot;')}"
-                   oninput="updateChildFieldDirect('${c.id}', 'specialNotes', this.value)"
-                   placeholder="Opsional (mis. alergi susu sapi)"
-                   class="w-full text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-gray-300 focus:ring-2 focus:ring-sky-400 outline-none">
-          </div>
+        <div>
+          <label class="block text-[11px] font-bold text-gray-700 uppercase tracking-wider mb-1">Catatan Khusus / Alergi</label>
+          <input type="text"
+                 value="${String(c.specialNotes || "").replace(/"/g, '&quot;')}"
+                 oninput="updateChildFieldDirect('${c.id}', 'specialNotes', this.value)"
+                 placeholder="Opsional (mis. alergi susu sapi)"
+                 class="w-full text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-gray-300 focus:ring-2 focus:ring-sky-400 outline-none">
         </div>
       </div>
     `;
