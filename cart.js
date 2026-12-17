@@ -945,31 +945,6 @@ function injectModalsAndFloatingCart() {
               </div>
             </div>
 
-            <!-- 4. Template Pendaftaran Resmi (Formatted Text Box) -->
-            <div class="bg-white rounded-3xl p-5 border border-gray-200 space-y-3">
-              <div class="flex items-center justify-between flex-wrap gap-2">
-                <h4 class="font-bubble text-sm font-bold text-gray-900 flex items-center gap-1.5">
-                  <i data-lucide="file-text" class="w-4 h-4 text-sky-600"></i>
-                  <span>Format Template Pendaftaran yang Akan Diterima Day Care:</span>
-                </h4>
-                <div class="flex items-center gap-2">
-                  <button type="button" onclick="copyRegistrationTemplateToClipboard()" 
-                          class="inline-flex items-center gap-1 text-[11px] font-bold text-gray-600 hover:text-sky-700 bg-gray-100 hover:bg-sky-50 px-2.5 py-1 rounded-lg transition-all">
-                    <i data-lucide="copy" class="w-3 h-3"></i>
-                    <span>Salin Format</span>
-                  </button>
-                  <button type="button" onclick="printRegistrationForm()" 
-                          class="inline-flex items-center gap-1 text-[11px] font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 px-2.5 py-1 rounded-lg border border-sky-200 transition-all">
-                    <i data-lucide="printer" class="w-3 h-3"></i>
-                    <span>Cetak Formulir (PDF)</span>
-                  </button>
-                </div>
-              </div>
-              <pre id="cartLiveTemplatePreview" class="bg-gray-900 text-gray-100 text-xs p-4 rounded-2xl overflow-x-auto whitespace-pre-wrap font-mono leading-relaxed border border-gray-800 max-h-56 scrollbar-thin">
-                (Template pendaftaran otomatis terisi di sini)
-              </pre>
-            </div>
-
           </div>
 
         </div>

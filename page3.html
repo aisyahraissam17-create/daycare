@@ -3,13 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pilihan Program Penitipan Anak - Baby Grow Day Care Center</title>
-
-  <!-- SEO & Social Meta -->
-  <meta name="description" content="Pilihan program penitipan anak Baby Grow Day Care Center: Infant Care (3-18 bulan), Toddler (1.5-3 tahun), Preschool (3-5 tahun), dan After School (5-7 tahun).">
+  <title>Program Usia & Pendaftaran - Baby Grow Day Care Center</title>
+  <meta name="description" content="Daftar lengkap 4 program unggulan Baby Grow Day Care Center: Infant & Bayi Care, Toddler Eksplorasi, Preschool & Playgroup, dan After School Transit. Langsung pilih kelas & masuk keranjang.">
   <link rel="icon" type="image/jpeg" href="assets/images/baby-grow-logo.jpg">
 
-  <!-- Google Fonts: Quicksand (Headings) & Plus Jakarta Sans (Body) -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700;800&display=swap" rel="stylesheet">
@@ -63,24 +61,15 @@
       transform: translateY(-4px);
       box-shadow: 0 20px 30px -10px rgba(124, 58, 237, 0.12), 0 8px 15px -6px rgba(0, 0, 0, 0.05);
     }
-    .program-tab-pane {
-      display: none;
-    }
-    .program-tab-pane.active {
-      display: block;
-    }
   </style>
 </head>
 <body class="bg-[#FCFBF7] text-gray-800 antialiased selection:bg-sky-200 selection:text-sky-900">
 
-  <!-- ==========================================================================
-       HEADER & NAVIGATION BAR (PROGRAM ACTIVE)
-       ========================================================================== -->
+  <!-- HEADER & NAVIGATION BAR -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
-
-        <!-- Brand Logo: Baby Grow Day Care Center -->
+        
         <a href="index.html" class="flex items-center gap-3 group">
           <div class="w-12 h-12 rounded-2xl overflow-hidden border-2 border-sky-200 bg-white shadow-sm flex items-center justify-center p-0.5 group-hover:scale-105 transition-transform">
             <img src="assets/images/baby-grow-logo.jpg" alt="Baby Grow Day Care Center Logo" class="w-full h-full object-contain">
@@ -98,7 +87,6 @@
           </div>
         </a>
 
-        <!-- Desktop Menu Navigasi Lengkap -->
         <nav class="hidden xl:flex items-center gap-7 text-sm font-semibold">
           <a href="index.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
             <span>Beranda</span>
@@ -111,9 +99,9 @@
             <span>Fasilitas</span>
             <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Detail</span>
           </a>
-          <a href="page3.html" class="py-1 border-b-2 border-sky-500 text-sky-700 font-bold transition-all flex items-center gap-1">
+          <a href="page3.html" class="py-1 border-b-2 border-sky-500 text-sky-600 font-bold transition-all flex items-center gap-1">
             <span>Program</span>
-            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">Aktif</span>
+            <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded-full">4 Kelas</span>
           </a>
           <a href="page2.html" class="py-1 border-b-2 border-transparent text-sky-600 hover:text-sky-800 hover:border-sky-300 transition-all flex items-center gap-1">
             <span>Guru</span>
@@ -126,21 +114,18 @@
         </nav>
 
         <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Tombol Buka Formulir Keluhan Orang Tua -->
-          <button type="button" onclick="openKeluhanModal()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-bold text-xs sm:text-sm shadow-sm transition-all hover:scale-105 active:scale-95" title="Buka Formulir Keluhan Orang Tua">
+          <button type="button" onclick="openKeluhanModal()" class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-700 font-bold text-xs sm:text-sm shadow-sm transition-all">
             <i data-lucide="message-square-warning" class="w-4 h-4 text-rose-600"></i>
             <span class="hidden sm:inline">Formulir Keluhan</span>
             <span class="sm:hidden">Keluhan</span>
           </button>
 
-          <!-- Tombol Keranjang Pendaftaran -->
-          <button onclick="openCartModal()" class="relative inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-gradient-to-r from-sky-50 to-blue-50 hover:from-sky-100 hover:to-blue-100 border border-sky-300 text-sky-700 font-bold text-xs sm:text-sm shadow-sm transition-all hover:scale-105 active:scale-95" title="Buka Keranjang Pendaftaran Multi-Anak">
+          <button onclick="openCartModal()" class="relative inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-gradient-to-r from-sky-50 to-blue-50 hover:from-sky-100 hover:to-blue-100 border border-sky-300 text-sky-700 font-bold text-xs sm:text-sm shadow-sm transition-all hover:scale-105 active:scale-95">
             <i data-lucide="shopping-bag" class="w-4 h-4 text-sky-600"></i>
             <span class="hidden sm:inline">Keranjang</span>
             <span class="cart-badge-count inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-black text-white bg-rose-500 rounded-full shadow-sm">0</span>
           </button>
 
-          <!-- Tombol Hamburger Mobile -->
           <button id="mobileMenuToggle" class="xl:hidden p-2 rounded-xl bg-gray-100 text-gray-700 hover:bg-gray-200" aria-label="Buka Menu">
             <i data-lucide="menu" class="w-6 h-6"></i>
           </button>
@@ -148,7 +133,7 @@
 
       </div>
 
-      <!-- HORIZONTAL NAVIGATION BAR (Beranda • Profil • Fasilitas • Program • Guru • Keluhan) -->
+      <!-- HORIZONTAL NAVIGATION BAR -->
       <nav class="border-t border-purple-100/70 bg-[#FAF9F5] py-2 sm:py-2.5 px-2 overflow-x-auto flex items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold whitespace-nowrap scrollbar-none">
         <a href="index.html" class="py-1 px-3 rounded-lg text-sky-600 hover:text-sky-800 hover:bg-sky-50 transition-all flex items-center gap-1.5">
           <span>Beranda</span>
@@ -174,7 +159,6 @@
           <span>Keluhan</span>
         </button>
       </nav>
-
     </div>
 
     <!-- Drawer Mobile Menu -->
@@ -192,612 +176,386 @@
           </div>
           <div class="flex flex-col gap-2 mt-6">
             <a href="index.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Beranda</a>
-            <a href="profil.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
-              <span>Profil &amp; Tentang</span>
-              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">Detail</span>
-            </a>
-            <a href="fasilitas.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
-              <span>Fasilitas Lengkap</span>
-              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">Detail</span>
-            </a>
-            <a href="page3.html" class="p-2.5 rounded-xl text-sm font-bold bg-sky-100 text-sky-700 flex items-center justify-between">
-              <span>Program Usia (Detail)</span>
-              <span class="text-[10px] bg-white text-sky-700 font-bold px-2 py-0.5 rounded-full">Aktif</span>
-            </a>
-            <a href="page2.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
-              <span>Tim Guru &amp; Konsultasi (Detail)</span>
-              <span class="text-[10px] bg-sky-100 text-sky-700 font-bold px-2 py-0.5 rounded-full">4 Guru</span>
-            </a>
-            <button type="button" onclick="document.getElementById('mobileMenuDrawer').classList.add('hidden'); openKeluhanModal();" class="w-full text-left p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50 flex items-center justify-between">
-              <span>Formulir Keluhan Orang Tua</span>
-              <span class="text-[10px] bg-rose-100 text-rose-700 font-bold px-2 py-0.5 rounded-full">WA</span>
-            </button>
+            <a href="profil.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Profil &amp; Tentang</a>
+            <a href="fasilitas.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Fasilitas Lengkap</a>
+            <a href="page3.html" class="p-2.5 rounded-xl text-sm font-bold bg-sky-100 text-sky-700">Program Usia (4 Kelas)</a>
+            <a href="page2.html" class="p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Tim Guru &amp; Konsultasi</a>
+            <button type="button" onclick="document.getElementById('mobileMenuDrawer').classList.add('hidden'); openKeluhanModal();" class="w-full text-left p-2.5 rounded-xl text-sm font-semibold text-sky-600 hover:bg-sky-50">Formulir Keluhan</button>
           </div>
-        </div>
-        <div class="pt-6 border-t border-gray-100 space-y-2 mt-6">
-          <a href="https://wa.me/6281325034250" target="_blank" class="w-full py-2.5 bg-emerald-600 text-white rounded-xl font-bold text-center text-xs flex items-center justify-center gap-2">
-            <i data-lucide="message-circle" class="w-4 h-4"></i>
-            WhatsApp: 0813-2503-4250
-          </a>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- ==========================================================================
-       SECTION HEADER PROGRAM & BANNER DISKON MULTI-ANAK
-       ========================================================================== -->
-  <section class="py-10 sm:py-14 bg-[#FCFBF7]">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+  <!-- HERO HEADER HALAMAN PROGRAM -->
+  <section class="bg-gradient-to-br from-purple-700 via-indigo-700 to-sky-700 text-white py-12 sm:py-16">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
+      <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/15 backdrop-blur border border-white/25 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        <span>Semua 4 Program Tersedia Langsung</span>
+      </span>
+      <h1 class="font-bubble text-3xl sm:text-4xl font-extrabold leading-tight">
+        Program Usia &amp; Pendaftaran Kelas
+      </h1>
+      <p class="text-purple-100 text-sm sm:text-base mt-3 leading-relaxed">
+        Tidak perlu klik satu-satu dulu—seluruh <strong>4 program unggulan</strong> Baby Grow Day Care Center langsung tampil lengkap di halaman ini. Cukup klik <strong>Masukkan Kelas</strong> untuk langsung menambahkan ke keranjang pendaftaran.
+      </p>
+    </div>
+  </section>
 
-      <!-- Page Heading -->
-      <div class="text-center max-w-3xl mx-auto space-y-3 mb-8">
-        <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-sky-700 uppercase tracking-widest bg-sky-100 px-3.5 py-1 rounded-full border border-sky-200">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-sky-600"></i>
-          <span>Program Tumbuh Kembang Si Kecil</span>
-        </span>
-        <h1 class="font-bubble text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-gray-900 leading-tight">
-          Pilihan Program
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-sky-500 to-blue-500">Penitipan Anak</span>
-        </h1>
-        <p class="text-gray-600 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-          Program penitipan dan edukasi yang dirancang khusus sesuai tahap perkembangan si buah hati. Pilih kategori usia untuk melihat rincian fasilitas dan harga, lalu konsultasikan / booking langsung ke WhatsApp resmi <strong>0813-2503-4250</strong>.
-        </p>
+  <!-- DAFTAR LENGKAP 4 PROGRAM (LANGSUNG TERBUKA & BISA MASUK KERANJANG) -->
+  <section class="py-12 sm:py-16">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl space-y-8">
 
-        <!-- Step Indicators -->
-        <div class="pt-2 flex flex-wrap items-center justify-center gap-2 text-[11px] font-semibold text-gray-500">
-          <a href="index.html" class="px-2.5 py-1 rounded-full bg-white border border-gray-200 hover:border-sky-300 hover:text-sky-700 transition-colors">1. Beranda</a>
-          <span class="text-gray-300">&rsaquo;</span>
-          <a href="page2.html" class="px-2.5 py-1 rounded-full bg-white border border-gray-200 hover:border-sky-300 hover:text-sky-700 transition-colors">2. Guru &amp; Tim</a>
-          <span class="text-gray-300">&rsaquo;</span>
-          <span class="px-3 py-1 rounded-full bg-sky-100 text-sky-700 font-bold border border-sky-300">3. Kategori Usia &amp; Program</span>
-          <span class="text-gray-300">&rsaquo;</span>
-          <button type="button" onclick="openKeluhanModal()" class="px-2.5 py-1 rounded-full bg-white border border-rose-200 text-rose-600 hover:bg-rose-50 transition-colors">4. Formulir Keluhan</button>
+      <!-- Program 1: Infant & Bayi Care -->
+      <div class="bg-white rounded-3xl border border-purple-100 shadow-sm card-hover overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-4 bg-purple-50 relative min-h-[220px]">
+          <img src="assets/images/program-infant.jpg" alt="Infant & Bayi Care" class="w-full h-full object-cover">
+          <span class="absolute top-3 left-3 text-[11px] font-bold uppercase text-purple-800 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm">
+            Usia 3 - 18 Bulan
+          </span>
         </div>
-      </div>
-
-      <!-- Banner Keranjang Multi-Anak (Sibling Discount) -->
-      <div class="max-w-5xl mx-auto bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-700 text-white rounded-3xl p-5 sm:p-7 shadow-xl mb-10">
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
-          <div class="space-y-2 max-w-2xl">
-            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider bg-white/15 px-3 py-1 rounded-full border border-white/20">
-              <i data-lucide="shopping-bag" class="w-3 h-3 text-amber-300"></i>
-              <span>Keranjang Pendaftaran Multi-Anak</span>
-            </span>
-            <h2 class="font-bubble text-xl sm:text-2xl font-extrabold leading-snug">
-              Punya 2 atau Lebih Anak? Daftarkan Sekaligus &amp; Dapatkan Diskon Sibling 10%!
-            </h2>
-            <p class="text-xs sm:text-sm text-sky-100 leading-relaxed">
-              Daftarkan beberapa anak di kelas berbeda dalam satu transaksi &mdash; otomatis hitung total &amp; kirim formulir resmi ke WhatsApp Admin Baby Grow Day Care.
+        <div class="md:col-span-8 p-6 sm:p-8 flex flex-col justify-between gap-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h2 class="font-bubble text-2xl font-bold text-gray-900">1. Infant &amp; Bayi Care</h2>
+              <span class="font-bubble text-lg font-extrabold text-purple-700 bg-purple-50 px-3.5 py-1 rounded-xl border border-purple-200">
+                Rp 2.500.000 <span class="text-xs font-sans font-normal text-gray-500">/bln</span>
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Perawatan lembut khusus bayi dengan suasana hangat menyerupai rumah. Fokus pada tummy time, stimulasi sensori visual-auditori, pemantauan jadwal ASI/MPASI, dan pola tidur teratur.
             </p>
-            <div class="flex flex-wrap gap-2 pt-1 text-[11px] font-bold">
-              <span class="bg-white/15 px-2.5 py-1 rounded-lg border border-white/15">Bisa Banyak Anak</span>
-              <span class="bg-white/15 px-2.5 py-1 rounded-lg border border-white/15">Diskon Sibling 10%</span>
-              <span class="bg-white/15 px-2.5 py-1 rounded-lg border border-white/15">Formulir Resmi WA</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4 text-xs text-gray-700 bg-purple-50/50 p-4 rounded-2xl border border-purple-100">
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-purple-600 shrink-0"></i><span>Rasio 1 pengasuh : 2 bayi</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-purple-600 shrink-0"></i><span>Laporan ASI, makan &amp; tidur harian</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-purple-600 shrink-0"></i><span>Sterilisasi UV-C &amp; HEPA air purifier</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-purple-600 shrink-0"></i><span>Akses pantau CCTV 24 jam via HP</span></div>
             </div>
           </div>
-
-          <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
-            <button type="button" onclick="openCartModal()" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sky-50 text-sky-700 font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all active:scale-95">
-              <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-              <span>Buka Keranjang (<span class="cart-badge-count">0</span> Anak)</span>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-gray-100">
+            <button type="button" onclick="pilihProgram('Infant & Bayi Care (3-18 Bln)', 2500000, 'infant')" class="flex-1 inline-flex items-center justify-center gap-2 bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-bold text-sm py-3 px-5 rounded-xl shadow-md transition-all">
+              <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              <span>Masukkan Kelas ke Keranjang</span>
             </button>
-            <button type="button" onclick="openAddChildModal('toddler')" class="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-gray-900 font-extrabold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-md transition-all active:scale-95">
-              <i data-lucide="user-plus" class="w-4 h-4"></i>
-              <span>+ Masukkan Data Anak</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Tab Buttons Kategori Usia -->
-      <div class="max-w-4xl mx-auto mb-8">
-        <div class="bg-white p-2 rounded-2xl border border-gray-200/80 shadow-sm grid grid-cols-2 lg:grid-cols-4 gap-2" role="tablist">
-          <button type="button" data-program-tab="infant" class="program-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-gray-600 hover:bg-purple-50 hover:text-purple-700 transition-all flex items-center justify-center gap-1.5">
-            <span>Infant / Bayi</span>
-            <span class="text-[10px] opacity-75">(3-18 Bln)</span>
-          </button>
-          <button type="button" data-program-tab="toddler" class="program-tab-btn active px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-purple-600 text-white shadow-sm transition-all flex items-center justify-center gap-1.5">
-            <span>Toddler / Batita</span>
-            <span class="text-[10px] opacity-90">(1.5-3 Thn)</span>
-          </button>
-          <button type="button" data-program-tab="preschool" class="program-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-gray-600 hover:bg-emerald-50 hover:text-emerald-700 transition-all flex items-center justify-center gap-1.5">
-            <span>Preschool</span>
-            <span class="text-[10px] opacity-75">(3-5 Thn)</span>
-          </button>
-          <button type="button" data-program-tab="afterschool" class="program-tab-btn px-3 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-gray-600 hover:bg-rose-50 hover:text-rose-700 transition-all flex items-center justify-center gap-1.5">
-            <span>After School</span>
-            <span class="text-[10px] opacity-75">(5-7 Thn)</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Tab Panes Detail Paket -->
-      <div class="max-w-5xl mx-auto">
-
-        <!-- TAB 1: INFANT -->
-        <div id="pane-infant" class="program-tab-pane bg-white rounded-[30px] p-6 sm:p-8 border border-purple-200 shadow-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
-            <div class="lg:col-span-5">
-              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] border border-purple-100 shadow-sm">
-                <img src="assets/images/program-infant.jpg" alt="Paket Infant & Bayi Care" class="w-full h-full object-cover">
-                <span class="absolute top-3 left-3 bg-purple-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">Usia 3 - 18 Bulan (Infant)</span>
-                <div class="absolute inset-x-3 bottom-3 bg-gray-900/75 backdrop-blur-sm text-white p-3 rounded-xl text-xs">
-                  <p class="font-bold">Rasio Ideal 1 Pengasuh : 2 Bayi</p>
-                  <p class="text-[11px] text-gray-200">Ruang bayi tenang, steril UV-C, dan pemantauan penuh kasih.</p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:col-span-7 space-y-4">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-600">Program Perawatan Bayi</span>
-                <h2 class="font-bubble text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">Paket Bayi Sehat Ceria (Infant Care)</h2>
-                <span class="inline-block mt-2 text-[11px] font-bold bg-purple-50 text-purple-700 border border-purple-200 px-3 py-0.5 rounded-full">Pengasuhan Lembut &amp; Higienis</span>
-              </div>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Dirancang khusus untuk kebutuhan bayi usia 3 hingga 18 bulan dengan jadwal makan MPASI terpantau, tummy time, pijat relaksasi ringan, dan tidur siang yang nyenyak di kamar ber-HEPA filter.
-              </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-gray-700">
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Menu MPASI Segar &amp; Snack Buah</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Stimulasi Sensori &amp; Tummy Time</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Pemantauan Perawat Bersertifikat</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Sterilisasi Botol &amp; Mainan UV-C</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Laporan Tidur, Minum &amp; Popok via WA</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Akses CCTV Real-Time 24 Jam</span></div>
-              </div>
-              <div class="flex flex-wrap gap-3 text-[11px] font-semibold text-gray-600 pt-1">
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Jam Layanan: 07.00 - 18.00 WIB</span>
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Rasio Ideal: 1 Pengasuh : 2 Bayi</span>
-              </div>
-              <div class="bg-purple-50/80 border border-purple-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <span class="text-[11px] font-semibold text-gray-500 block">Mulai dari Biaya Bulanan</span>
-                  <div class="font-bubble text-2xl font-black text-purple-700">Rp 2.450.000 <span class="text-xs font-semibold text-gray-500">/ Bulan</span></div>
-                  <span class="text-[11px] text-gray-500">Tersedia paket Half Day Rp 1.750.000 / Bln</span>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-2">
-                  <button type="button" onclick="openAddChildModal('infant')" class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all active:scale-95">
-                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                    <span>+ Masukkan Keranjang</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 2: TODDLER (DEFAULT ACTIVE) -->
-        <div id="pane-toddler" class="program-tab-pane active bg-white rounded-[30px] p-6 sm:p-8 border border-amber-200 shadow-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
-            <div class="lg:col-span-5">
-              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] border border-amber-100 shadow-sm">
-                <img src="assets/images/program-toddler.jpg" alt="Paket Toddler Eksplorasi Aktif" class="w-full h-full object-cover">
-                <span class="absolute top-3 left-3 bg-amber-500 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">Usia 1.5 - 3 Tahun (Batita)</span>
-                <div class="absolute inset-x-3 bottom-3 bg-gray-900/75 backdrop-blur-sm text-white p-3 rounded-xl text-xs">
-                  <p class="font-bold">Playroom Montessori &amp; Circle Time Ceria</p>
-                  <p class="text-[11px] text-gray-200">Pengenalan kosakata, dongeng &amp; bermain aktif.</p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:col-span-7 space-y-4">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Program Eksplorasi Batita</span>
-                <h2 class="font-bubble text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">Paket Toddler Eksplorasi Aktif</h2>
-                <span class="inline-block mt-2 text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-0.5 rounded-full">Eksplorasi Aktif &amp; Ceria</span>
-              </div>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Masa emas pembentukan motorik dan bahasa. Anak diajak bereksplorasi, bersosialisasi dengan teman sebaya, makan mandiri, serta dilatih toilet training secara bertahap dan penuh kesabaran.
-              </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-gray-700">
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Stimulasi Sensori &amp; Keterampilan Motorik</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Pelatihan Toilet Training Bertahap</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Pendampingan Makan Mandiri &amp; Bergizi</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Circle Time &amp; Dongeng Interaktif</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Lingkungan Aman &amp; Pemantauan CCTV</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Laporan Aktivitas &amp; Foto Harian via WA</span></div>
-              </div>
-              <div class="flex flex-wrap gap-3 text-[11px] font-semibold text-gray-600 pt-1">
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Jam Layanan: Full Day (07.00 - 18.00) / Half Day</span>
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Rasio Guru: 1 Guru : 3-4 Anak</span>
-              </div>
-              <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <span class="text-[11px] font-semibold text-gray-500 block">Mulai dari Biaya Bulanan</span>
-                  <div class="font-bubble text-2xl font-black text-amber-700">Rp 2.250.000 <span class="text-xs font-semibold text-gray-500">/ Bulan</span></div>
-                  <span class="text-[11px] text-gray-500">Tersedia paket Half Day Rp 1.550.000 / Bln</span>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-2">
-                  <button type="button" onclick="openAddChildModal('toddler')" class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all active:scale-95">
-                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                    <span>+ Masukkan Keranjang</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 3: PRESCHOOL -->
-        <div id="pane-preschool" class="program-tab-pane bg-white rounded-[30px] p-6 sm:p-8 border border-emerald-200 shadow-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
-            <div class="lg:col-span-5">
-              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] border border-emerald-100 shadow-sm">
-                <img src="assets/images/program-preschool.jpg" alt="Paket Preschool Mandiri & Kreatif" class="w-full h-full object-cover">
-                <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">Usia 3 - 5 Tahun (Preschool)</span>
-                <div class="absolute inset-x-3 bottom-3 bg-gray-900/75 backdrop-blur-sm text-white p-3 rounded-xl text-xs">
-                  <p class="font-bold">Pra-Literasi, Seni &amp; Kemandirian Sosial</p>
-                  <p class="text-[11px] text-gray-200">Persiapan ceria menuju jenjang TK / Sekolah Dasar.</p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:col-span-7 space-y-4">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">Program Kesiapan Sekolah</span>
-                <h2 class="font-bubble text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">Paket Preschool Mandiri &amp; Kreatif</h2>
-                <span class="inline-block mt-2 text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-0.5 rounded-full">Belajar Sambil Bermain</span>
-              </div>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Membantu anak membangun kepercayaan diri, pengenalan huruf dan angka melalui permainan Montessori, kreativitas seni rupa, serta kerja sama kelompok yang positif.
-              </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-gray-700">
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Pra-Literasi, Angka &amp; Logika Dasar</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Kreasi Seni, Musik &amp; Gerak Lagu</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Menu 3x Makan + 2x Snack Sehat</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Latihan Kemandirian &amp; Etika Sosial</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Akses Pemantauan CCTV 24 Jam</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Evaluasi Tumbuh Kembang via WA</span></div>
-              </div>
-              <div class="flex flex-wrap gap-3 text-[11px] font-semibold text-gray-600 pt-1">
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Jam Layanan: Full Day (07.00 - 18.00) / Half Day</span>
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Rasio Guru: 1 Guru : 5 Anak</span>
-              </div>
-              <div class="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <span class="text-[11px] font-semibold text-gray-500 block">Mulai dari Biaya Bulanan</span>
-                  <div class="font-bubble text-2xl font-black text-emerald-700">Rp 1.950.000 <span class="text-xs font-semibold text-gray-500">/ Bulan</span></div>
-                  <span class="text-[11px] text-gray-500">Tersedia paket Half Day Rp 1.350.000 / Bln</span>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-2">
-                  <button type="button" onclick="openAddChildModal('preschool')" class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all active:scale-95">
-                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                    <span>+ Masukkan Keranjang</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 4: AFTER SCHOOL -->
-        <div id="pane-afterschool" class="program-tab-pane bg-white rounded-[30px] p-6 sm:p-8 border border-rose-200 shadow-lg">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
-            <div class="lg:col-span-5">
-              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] border border-rose-100 shadow-sm">
-                <img src="assets/images/program-afterschool.jpg" alt="Paket After School Transit" class="w-full h-full object-cover">
-                <span class="absolute top-3 left-3 bg-rose-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">Usia 5 - 7 Tahun (After School)</span>
-                <div class="absolute inset-x-3 bottom-3 bg-gray-900/75 backdrop-blur-sm text-white p-3 rounded-xl text-xs">
-                  <p class="font-bold">Transit Sekolah, Makan Siang &amp; Bimbingan PR</p>
-                  <p class="text-[11px] text-gray-200">Anak aman, nyaman &amp; produktif hingga dijemput orang tua.</p>
-                </div>
-              </div>
-            </div>
-            <div class="lg:col-span-7 space-y-4">
-              <div>
-                <span class="text-[11px] font-bold uppercase tracking-wider text-rose-600">Program Transit Sepulang Sekolah</span>
-                <h2 class="font-bubble text-2xl sm:text-3xl font-extrabold text-gray-900 mt-1">Paket After School Transit &amp; Pendampingan</h2>
-                <span class="inline-block mt-2 text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200 px-3 py-0.5 rounded-full">Nyaman &amp; Produktif</span>
-              </div>
-              <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Solusi aman bagi orang tua bekerja: anak disambut sepulang sekolah untuk makan siang bergizi, istirahat siang yang nyaman, pendampingan PR ringan, serta kegiatan membaca dan bermain edukatif.
-              </p>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-gray-700">
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Makan Siang Bergizi &amp; Snack Sore</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Bimbingan PR &amp; Pojok Baca Ceria</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Kamar Istirahat Siang Nyaman &amp; Bersih</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Permainan Edukatif &amp; Seni Sore</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Akses Pemantauan CCTV 24 Jam</span></div>
-                <div class="flex items-center gap-2 bg-[#FCFBF7] p-2.5 rounded-xl border border-gray-100"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i><span>Log Kegiatan &amp; Buku Pantau Harian</span></div>
-              </div>
-              <div class="flex flex-wrap gap-3 text-[11px] font-semibold text-gray-600 pt-1">
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Jam Layanan: 11.00 - 18.00 WIB</span>
-                <span class="bg-gray-100 px-3 py-1 rounded-lg">Rasio Pembimbing: 1 : 6 Anak</span>
-              </div>
-              <div class="bg-rose-50/80 border border-rose-200 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div>
-                  <span class="text-[11px] font-semibold text-gray-500 block">Mulai dari Biaya Bulanan</span>
-                  <div class="font-bubble text-2xl font-black text-rose-700">Rp 1.450.000 <span class="text-xs font-semibold text-gray-500">/ Bulan</span></div>
-                  <span class="text-[11px] text-gray-500">Tersedia paket Half Day Rp 950.000 / Bln</span>
-                </div>
-                <div class="flex flex-col sm:flex-row gap-2">
-                  <button type="button" onclick="openAddChildModal('afterschool')" class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-md transition-all active:scale-95">
-                    <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-                    <span>+ Masukkan Keranjang</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       TABEL PERBANDINGAN FITUR ANTAR KATEGORI USIA
-       ========================================================================== -->
-  <section class="py-12 sm:py-16 bg-white border-y border-purple-50">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="text-[11px] font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
-          Perbandingan Paket
-        </span>
-        <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
-          Perbandingan Fitur Antar Kategori Usia
-        </h2>
-        <p class="text-xs sm:text-sm text-gray-500 mt-1">
-          Pilih paket yang paling sesuai dengan kebutuhan perkembangan si kecil dan jadwal Ayah &amp; Bunda.
-        </p>
-      </div>
-
-      <div class="max-w-5xl mx-auto overflow-x-auto rounded-3xl border border-gray-200 shadow-sm">
-        <table class="w-full text-left border-collapse min-w-[680px]">
-          <thead>
-            <tr class="bg-gray-50 border-b border-gray-200 text-xs font-extrabold">
-              <th class="p-4 text-gray-700">Fitur Layanan</th>
-              <th class="p-4 text-purple-700">Infant (3-18 Bln)</th>
-              <th class="p-4 text-amber-700 bg-amber-50/70">Toddler (1.5-3 Thn)</th>
-              <th class="p-4 text-emerald-700">Preschool (3-5 Thn)</th>
-              <th class="p-4 text-rose-700">After School (5-7 Thn)</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-gray-100 text-xs">
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Rentang Usia</td>
-              <td class="p-4 font-bold text-purple-700">3 &ndash; 18 Bulan</td>
-              <td class="p-4 font-bold text-amber-700 bg-amber-50/40">1.5 &ndash; 3 Tahun</td>
-              <td class="p-4 font-bold text-emerald-700">3 &ndash; 5 Tahun</td>
-              <td class="p-4 font-bold text-rose-700">5 &ndash; 7 Tahun</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Fasilitas Makanan</td>
-              <td class="p-4 text-gray-600">3x Makan + MPASI &amp; Snack</td>
-              <td class="p-4 text-gray-600 bg-amber-50/40">3x Makan + 2x Snack</td>
-              <td class="p-4 text-gray-600">3x Makan + 2x Snack</td>
-              <td class="p-4 text-gray-600">Makan Siang + Snack Sore</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Fokus Program</td>
-              <td class="p-4 text-gray-600">Sensory &amp; Motorik Dasar Bayi</td>
-              <td class="p-4 text-gray-600 bg-amber-50/40">Sensory Play &amp; Toilet Training</td>
-              <td class="p-4 text-gray-600">Literasi, Seni &amp; Kemandirian</td>
-              <td class="p-4 text-gray-600">Bimbingan PR &amp; Bacaan Ceria</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">CCTV Real-Time</td>
-              <td class="p-4 font-bold text-emerald-600">&#10003; Tersedia</td>
-              <td class="p-4 font-bold text-emerald-600 bg-amber-50/40">&#10003; Tersedia</td>
-              <td class="p-4 font-bold text-emerald-600">&#10003; Tersedia</td>
-              <td class="p-4 font-bold text-emerald-600">&#10003; Tersedia</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Laporan Aktivitas Harian</td>
-              <td class="p-4 text-gray-600">Buku &amp; WA Real-Time</td>
-              <td class="p-4 text-gray-600 bg-amber-50/40">Buku &amp; WA Real-Time</td>
-              <td class="p-4 text-gray-600">Report &amp; Dokumentasi WA</td>
-              <td class="p-4 text-gray-600">Log Kegiatan &amp; Buku Pantau</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Biaya Paket Bulanan</td>
-              <td class="p-4 font-extrabold text-purple-700">Rp 2.450.000</td>
-              <td class="p-4 font-extrabold text-amber-700 bg-amber-50/40">Rp 2.250.000</td>
-              <td class="p-4 font-extrabold text-emerald-700">Rp 1.950.000</td>
-              <td class="p-4 font-extrabold text-rose-700">Rp 1.450.000</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-bold text-gray-700">Pendaftaran (Keranjang)</td>
-              <td class="p-4"><button type="button" onclick="openAddChildModal('infant')" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-3.5 py-1.5 rounded-lg shadow-sm transition-all active:scale-95">+ Keranjang</button></td>
-              <td class="p-4 bg-amber-50/40"><button type="button" onclick="openAddChildModal('toddler')" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-3.5 py-1.5 rounded-lg shadow-sm transition-all active:scale-95">+ Keranjang</button></td>
-              <td class="p-4"><button type="button" onclick="openAddChildModal('preschool')" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-3.5 py-1.5 rounded-lg shadow-sm transition-all active:scale-95">+ Keranjang</button></td>
-              <td class="p-4"><button type="button" onclick="openAddChildModal('afterschool')" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-3.5 py-1.5 rounded-lg shadow-sm transition-all active:scale-95">+ Keranjang</button></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       3 LANGKAH CEPAT RESERVASI KE WHATSAPP
-       ========================================================================== -->
-  <section class="py-12 sm:py-16 bg-[#FAF9F5]">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="text-[11px] font-bold text-emerald-700 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-          Proses Mudah &amp; Transparan
-        </span>
-        <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
-          3 Langkah Cepat Reservasi ke WhatsApp
-        </h2>
-        <p class="text-xs sm:text-sm text-gray-500 mt-1">
-          Tidak perlu mengisi form panjang yang rumit. Sistem kami langsung menghasilkan template otomatis ke WhatsApp resmi Baby Grow: <strong>0813-2503-4250</strong>.
-        </p>
-      </div>
-
-      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-        <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm space-y-2.5">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-purple-100 text-purple-700 font-bubble text-sm font-black">01</span>
-          <h3 class="font-bubble text-base font-bold text-gray-900">Pilih Kategori Usia</h3>
-          <p class="text-xs text-gray-500 leading-relaxed">Klik salah satu tab paket: Infant, Toddler, Preschool, atau After School sesuai usia anak Anda.</p>
-        </div>
-        <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm space-y-2.5">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-amber-100 text-amber-700 font-bubble text-sm font-black">02</span>
-          <h3 class="font-bubble text-base font-bold text-gray-900">Klik Tambah ke Keranjang</h3>
-          <p class="text-xs text-gray-500 leading-relaxed">Klik tombol &ldquo;+ Masukkan Keranjang&rdquo; untuk mengisi data anak dan mengirim formulir resmi via WhatsApp.</p>
-        </div>
-        <div class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm space-y-2.5">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 font-bubble text-sm font-black">03</span>
-          <h3 class="font-bubble text-base font-bold text-gray-900">Survey &amp; Free Trial</h3>
-          <p class="text-xs text-gray-500 leading-relaxed">Admin kami (0813-2503-4250) akan mengonfirmasi slot, menjawab pertanyaan, dan menjadwalkan trial 1 hari.</p>
-        </div>
-      </div>
-
-      <!-- Banner Konsultasi -->
-      <div class="max-w-4xl mx-auto bg-gradient-to-r from-purple-700 via-indigo-700 to-purple-800 text-white rounded-3xl p-6 sm:p-8 shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-5 mb-10">
-        <div class="space-y-1.5">
-          <span class="inline-block text-[10px] font-bold uppercase tracking-wider bg-white/15 px-3 py-0.5 rounded-full">Layanan Konsultasi Khusus Orang Tua</span>
-          <h3 class="font-bubble text-xl sm:text-2xl font-extrabold">Ingin Konsultasi Khusus Sebelum Menentukan Paket?</h3>
-          <p class="text-xs sm:text-sm text-purple-100 max-w-xl">
-            Hubungi tim pendidik kami di WhatsApp resmi 0813-2503-4250 untuk mendiskusikan kebutuhan buah hati Anda.
-          </p>
-        </div>
-        <a href="https://wa.me/6281325034250?text=Halo%20Admin%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20konsultasi%20khusus%20sebelum%20memilih%20paket%20penitipan%20anak."
-           target="_blank"
-           class="w-full md:w-auto inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-all shrink-0">
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
-          <span>Konsultasi WA: 0813-2503-4250</span>
-        </a>
-      </div>
-
-      <!-- Navigasi Bawah (Kembali ke Page 2 & Formulir Keluhan) -->
-      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-        <a href="page2.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-50 text-gray-700 font-bold text-xs sm:text-sm px-5 py-3 rounded-xl border border-gray-200 shadow-sm transition-all">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i>
-          <span>Kembali ke Page 2 (Profil Guru &amp; Tim)</span>
-        </a>
-        <button type="button" onclick="openKeluhanModal()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-rose-600 to-purple-700 hover:from-rose-700 hover:to-purple-800 text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-xl shadow-md transition-all active:scale-95">
-          <i data-lucide="message-square-warning" class="w-4 h-4"></i>
-          <span>Buka Formulir Keluhan Orang Tua (WA)</span>
-          <i data-lucide="arrow-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       FOOTER RINGKAS (ALAMAT, JAM BUKA, KONTAK & LEGALITAS)
-       ========================================================================== -->
-  <footer class="bg-gray-900 text-gray-300 py-8 sm:py-10 border-t border-gray-800 text-xs">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-6 border-b border-gray-800">
-
-        <!-- Kolom 1: Brand & Legalitas Ringkas -->
-        <div class="space-y-3">
-          <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 rounded-xl overflow-hidden bg-white p-0.5 border border-purple-300 shrink-0">
-              <img src="assets/images/baby-grow-logo.jpg" alt="Logo" class="w-full h-full object-contain">
-            </div>
-            <div>
-              <span class="font-bubble text-base font-bold text-white tracking-wide">BABY GROW</span>
-              <p class="text-[9px] text-purple-400 font-bold uppercase">Day Care Center</p>
-            </div>
-          </div>
-          <p class="text-gray-400 text-[11px] leading-relaxed">
-            PT Tumbuh Kembang Si Kecil &bull; Izin Kemendikbud No. 421.1/0892-PAUD/2023 &bull; Akreditasi A BAN PAUD PNF.
-          </p>
-        </div>
-
-        <!-- Kolom 2: Alamat & Jam Buka (Open - Close) -->
-        <div class="space-y-2">
-          <h4 class="font-bubble text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
-            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i>
-            <span>Alamat &amp; Jam Operasional</span>
-          </h4>
-          <p class="text-gray-400 text-[11px] leading-relaxed">
-            Jl. Melati Indah No. 28, Kebayoran Baru, Jakarta Selatan 12160
-          </p>
-          <div class="text-[11px] text-gray-400 space-y-0.5 pt-0.5">
-            <p><span class="text-emerald-400 font-semibold">Senin - Jumat:</span> 07.00 - 18.00 WIB</p>
-            <p><span class="text-amber-400 font-semibold">Sabtu:</span> 07.30 - 14.00 WIB &bull; <span class="text-rose-400 font-semibold">Minggu:</span> Tutup</p>
-          </div>
-        </div>
-
-        <!-- Kolom 3: Kontak -->
-        <div class="space-y-2">
-          <h4 class="font-bubble text-xs font-bold text-white uppercase tracking-wider flex items-center gap-1.5">
-            <i data-lucide="phone" class="w-3.5 h-3.5 text-emerald-400"></i>
-            <span>Kontak Kami</span>
-          </h4>
-          <div class="flex flex-col gap-2 pt-0.5">
-            <a href="https://wa.me/6281325034250?text=Halo%20Admin%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20konsultasi%20paket%20penitipan%20anak."
-               target="_blank"
-               class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors text-[11px] font-semibold">
-              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
-              <span>WhatsApp: 0813-2503-4250</span>
+            <a href="https://wa.me/6281325034250?text=Halo%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20mendaftar%20program%20Infant%20%26%20Bayi%20Care%20(3-18%20Bulan)." target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-bold text-sm py-3 px-5 rounded-xl transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Daftar via WA</span>
             </a>
-            <button type="button" onclick="openKeluhanModal()" class="inline-flex items-center gap-2 text-rose-400 hover:text-rose-300 transition-colors text-[11px] font-semibold text-left">
-              <i data-lucide="message-square-warning" class="w-3.5 h-3.5"></i>
-              <span>Formulir Keluhan Orang Tua</span>
-            </button>
           </div>
         </div>
-
       </div>
 
-      <!-- Copyright Bottom Bar -->
-      <div class="pt-4 flex flex-col sm:flex-row items-center justify-between text-[11px] text-gray-500 gap-2 text-center sm:text-left">
-        <p>&copy; 2026 Baby Grow Day Care Center. All rights reserved.</p>
-        <p class="text-gray-500">Pusat Penitipan &amp; Stimulasi Tumbuh Kembang Anak Usia Dini</p>
+      <!-- Program 2: Toddler Eksplorasi -->
+      <div class="bg-white rounded-3xl border border-amber-100 shadow-sm card-hover overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-4 bg-amber-50 relative min-h-[220px]">
+          <img src="assets/images/program-toddler.jpg" alt="Toddler Eksplorasi" class="w-full h-full object-cover">
+          <span class="absolute top-3 left-3 text-[11px] font-bold uppercase text-amber-800 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm">
+            Usia 1.5 - 3 Tahun
+          </span>
+        </div>
+        <div class="md:col-span-8 p-6 sm:p-8 flex flex-col justify-between gap-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h2 class="font-bubble text-2xl font-bold text-gray-900">2. Toddler Eksplorasi</h2>
+              <span class="font-bubble text-lg font-extrabold text-amber-700 bg-amber-50 px-3.5 py-1 rounded-xl border border-amber-200">
+                Rp 2.300.000 <span class="text-xs font-sans font-normal text-gray-500">/bln</span>
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Dirancang untuk balita yang sedang aktif bereksplorasi. Mencakup pelatihan toilet training, makan mandiri, pengenalan kosakata melalui flashcard, serta stimulasi motorik kasar dan halus.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4 text-xs text-gray-700 bg-amber-50/50 p-4 rounded-2xl border border-amber-100">
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0"></i><span>Rasio 1 pengasuh : 3 anak</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0"></i><span>Sensory play &amp; toilet training</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0"></i><span>Menu 3x makan + 2x snack sehat</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0"></i><span>Laporan tumbuh kembang via WA</span></div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-gray-100">
+            <button type="button" onclick="pilihProgram('Toddler Eksplorasi (1.5-3 Thn)', 2300000, 'toddler')" class="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 active:scale-95 text-white font-bold text-sm py-3 px-5 rounded-xl shadow-md transition-all">
+              <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              <span>Masukkan Kelas ke Keranjang</span>
+            </button>
+            <a href="https://wa.me/6281325034250?text=Halo%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20mendaftar%20program%20Toddler%20Eksplorasi%20(1.5-3%20Tahun)." target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-bold text-sm py-3 px-5 rounded-xl transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Daftar via WA</span>
+            </a>
+          </div>
+        </div>
       </div>
 
+      <!-- Program 3: Preschool & Playgroup -->
+      <div class="bg-white rounded-3xl border border-emerald-100 shadow-sm card-hover overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-4 bg-emerald-50 relative min-h-[220px]">
+          <img src="assets/images/program-preschool.jpg" alt="Preschool & Playgroup" class="w-full h-full object-cover">
+          <span class="absolute top-3 left-3 text-[11px] font-bold uppercase text-emerald-800 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm">
+            Usia 3 - 5 Tahun
+          </span>
+        </div>
+        <div class="md:col-span-8 p-6 sm:p-8 flex flex-col justify-between gap-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h2 class="font-bubble text-2xl font-bold text-gray-900">3. Preschool &amp; Playgroup</h2>
+              <span class="font-bubble text-lg font-extrabold text-emerald-700 bg-emerald-50 px-3.5 py-1 rounded-xl border border-emerald-200">
+                Rp 2.200.000 <span class="text-xs font-sans font-normal text-gray-500">/bln</span>
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Persiapan dini menuju jenjang TK dengan metode belajar sambil bermain: circle time interaktif, pengenalan pra-literasi &amp; angka, kreativitas seni, serta sosialisasi kelompok.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4 text-xs text-gray-700 bg-emerald-50/50 p-4 rounded-2xl border border-emerald-100">
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i><span>Kurikulum pra-literasi, angka &amp; seni</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i><span>Latihan kemandirian &amp; emosi</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i><span>Evaluasi tumbuh kembang berkala</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i><span>Menu gizi seimbang tanpa MSG</span></div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-gray-100">
+            <button type="button" onclick="pilihProgram('Preschool & Playgroup (3-5 Thn)', 2200000, 'preschool')" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-sm py-3 px-5 rounded-xl shadow-md transition-all">
+              <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              <span>Masukkan Kelas ke Keranjang</span>
+            </button>
+            <a href="https://wa.me/6281325034250?text=Halo%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20mendaftar%20program%20Preschool%20%26%20Playgroup%20(3-5%20Tahun)." target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-bold text-sm py-3 px-5 rounded-xl transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Daftar via WA</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 4: After School Transit -->
+      <div class="bg-white rounded-3xl border border-rose-100 shadow-sm card-hover overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-4 bg-rose-50 relative min-h-[220px]">
+          <img src="assets/images/program-afterschool.jpg" alt="After School Transit" class="w-full h-full object-cover">
+          <span class="absolute top-3 left-3 text-[11px] font-bold uppercase text-rose-800 bg-white/95 backdrop-blur px-3 py-1 rounded-full shadow-sm">
+            Usia 5 - 7 Tahun
+          </span>
+        </div>
+        <div class="md:col-span-8 p-6 sm:p-8 flex flex-col justify-between gap-5">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <h2 class="font-bubble text-2xl font-bold text-gray-900">4. After School Transit</h2>
+              <span class="font-bubble text-lg font-extrabold text-rose-700 bg-rose-50 px-3.5 py-1 rounded-xl border border-rose-200">
+                Rp 1.800.000 <span class="text-xs font-sans font-normal text-gray-500">/bln</span>
+              </span>
+            </div>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Solusi aman bagi anak sepulang sekolah hingga orang tua selesai bekerja. Dilengkapi makan siang bernutrisi, istirahat siang yang nyaman, aktivitas bermain positif, dan bantuan PR ringan.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4 text-xs text-gray-700 bg-rose-50/50 p-4 rounded-2xl border border-rose-100">
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-rose-600 shrink-0"></i><span>Makan siang &amp; snack sore bergizi</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-rose-600 shrink-0"></i><span>Pendampingan belajar &amp; PR ringan</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-rose-600 shrink-0"></i><span>Ruang istirahat &amp; bermain aman</span></div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-rose-600 shrink-0"></i><span>Pengawasan CCTV hingga jam jemput</span></div>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3 pt-2 border-t border-gray-100">
+            <button type="button" onclick="pilihProgram('After School Transit (5-7 Thn)', 1800000, 'afterschool')" class="flex-1 inline-flex items-center justify-center gap-2 bg-rose-600 hover:bg-rose-700 active:scale-95 text-white font-bold text-sm py-3 px-5 rounded-xl shadow-md transition-all">
+              <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+              <span>Masukkan Kelas ke Keranjang</span>
+            </button>
+            <a href="https://wa.me/6281325034250?text=Halo%20Baby%20Grow%20Day%20Care,%20saya%20ingin%20mendaftar%20program%20After%20School%20Transit%20(5-7%20Tahun)." target="_blank" class="inline-flex items-center justify-center gap-2 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 font-bold text-sm py-3 px-5 rounded-xl transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Daftar via WA</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-8 sm:py-10 border-t border-gray-800 text-xs">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+      <p>&copy; 2026 Baby Grow Day Care Center. All rights reserved.</p>
+      <a href="https://wa.me/6281325034250" target="_blank" class="text-emerald-400 hover:text-emerald-300 font-semibold">WhatsApp: 0813-2503-4250</a>
     </div>
   </footer>
 
-  <!-- ==========================================================================
-       JAVASCRIPT
-       ========================================================================== -->
+  <!-- JAVASCRIPT KERANJANG & MENU -->
   <script>
     lucide.createIcons();
 
-    // Mobile Menu Toggle
     const mobileMenuToggle = document.getElementById('mobileMenuToggle');
     const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
     const closeMobileMenu = document.getElementById('closeMobileMenu');
-
     if (mobileMenuToggle && mobileMenuDrawer) {
-      mobileMenuToggle.addEventListener('click', () => {
-        mobileMenuDrawer.classList.toggle('hidden');
-      });
-      if (closeMobileMenu) {
-        closeMobileMenu.addEventListener('click', () => {
-          mobileMenuDrawer.classList.add('hidden');
-        });
-      }
+      mobileMenuToggle.addEventListener('click', () => mobileMenuDrawer.classList.toggle('hidden'));
+      if (closeMobileMenu) closeMobileMenu.addEventListener('click', () => mobileMenuDrawer.classList.add('hidden'));
     }
 
-    // Tab Switcher untuk Kategori Usia
-    const tabButtons = document.querySelectorAll('.program-tab-btn');
-    const tabPanes = document.querySelectorAll('.program-tab-pane');
+    // SISTEM KERANJANG OTOMATIS (SINKRON DENGAN INDEX.HTML VIA LOCALSTORAGE)
+    window.babyGrowCart = JSON.parse(localStorage.getItem('babyGrowCart') || '[]');
 
-    tabButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const key = btn.getAttribute('data-program-tab');
+    function saveCart() {
+      localStorage.setItem('babyGrowCart', JSON.stringify(window.babyGrowCart));
+      updateCartUI();
+    }
 
-        tabButtons.forEach((b) => {
-          b.classList.remove('active', 'bg-purple-600', 'text-white', 'shadow-sm');
-          b.classList.add('text-gray-600');
-        });
-        btn.classList.add('active', 'bg-purple-600', 'text-white', 'shadow-sm');
-        btn.classList.remove('text-gray-600');
-
-        tabPanes.forEach((pane) => {
-          if (pane.id === `pane-${key}`) {
-            pane.classList.add('active');
-          } else {
-            pane.classList.remove('active');
-          }
-        });
+    function updateCartUI() {
+      const totalItems = window.babyGrowCart.reduce((sum, item) => sum + item.qty, 0);
+      document.querySelectorAll('.cart-badge-count').forEach(el => {
+        el.textContent = totalItems;
       });
-    });
+      renderCartModalItems();
+    }
+
+    function showCartToast(namaProgram) {
+      const existing = document.getElementById('cartToastNotif');
+      if (existing) existing.remove();
+
+      const toast = document.createElement('div');
+      toast.id = 'cartToastNotif';
+      toast.className = 'fixed bottom-5 right-5 z-[90] bg-gray-900 text-white px-4 py-3 rounded-2xl shadow-2xl border border-purple-500/40 flex items-center gap-3 text-xs sm:text-sm animate-bounce';
+      toast.innerHTML = `
+        <span class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">✓</span>
+        <div>
+          <p class="font-bold">${namaProgram}</p>
+          <p class="text-[11px] text-emerald-300">Berhasil masuk ke keranjang!</p>
+        </div>
+        <button type="button" onclick="openCartModal()" class="ml-2 bg-purple-600 hover:bg-purple-700 text-white text-[11px] font-bold px-2.5 py-1.5 rounded-lg">Lihat</button>
+      `;
+      document.body.appendChild(toast);
+      setTimeout(() => toast.remove(), 3500);
+    }
+
+    window.pilihProgram = function (namaProgram, harga) {
+      const existing = window.babyGrowCart.find(item => item.name === namaProgram);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        window.babyGrowCart.push({ name: namaProgram, price: harga, qty: 1 });
+      }
+      saveCart();
+      showCartToast(namaProgram);
+      if (typeof window.addToCart === 'function') {
+        try { window.addToCart(namaProgram, harga); } catch (e) {}
+      }
+    };
+
+    window.changeCartQty = function (index, delta) {
+      if (!window.babyGrowCart[index]) return;
+      window.babyGrowCart[index].qty += delta;
+      if (window.babyGrowCart[index].qty <= 0) window.babyGrowCart.splice(index, 1);
+      saveCart();
+    };
+
+    window.removeCartItem = function (index) {
+      window.babyGrowCart.splice(index, 1);
+      saveCart();
+    };
+
+    window.clearCart = function () {
+      window.babyGrowCart = [];
+      saveCart();
+    };
+
+    function createCartModalIfNeeded() {
+      if (document.getElementById('builtInCartModal')) return;
+      const modalHtml = `
+        <div id="builtInCartModal" class="hidden fixed inset-0 z-[80] bg-gray-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+          <div class="w-full max-w-lg bg-white rounded-3xl shadow-2xl border border-sky-100 overflow-hidden">
+            <div class="bg-gradient-to-r from-sky-600 to-purple-600 text-white px-6 py-4 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                <div>
+                  <h3 class="font-bubble text-lg font-bold leading-tight">Keranjang Pendaftaran</h3>
+                  <p class="text-[11px] text-sky-100">Program kelas yang sudah Anda pilih</p>
+                </div>
+              </div>
+              <button type="button" onclick="closeCartModal()" class="p-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-white">
+                <i data-lucide="x" class="w-5 h-5"></i>
+              </button>
+            </div>
+            <div id="cartItemsContainer" class="p-5 max-h-[55vh] overflow-y-auto space-y-3"></div>
+            <div class="bg-gray-50 px-6 py-4 border-t border-gray-100 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold text-gray-500 uppercase">Total Estimasi / Bulan</span>
+                <span id="cartTotalPrice" class="font-bubble text-lg font-extrabold text-purple-700">Rp 0</span>
+              </div>
+              <div class="flex gap-2">
+                <button type="button" onclick="clearCart()" class="px-3.5 py-2.5 rounded-xl border border-gray-300 text-gray-600 hover:bg-gray-100 text-xs font-bold">Kosongkan</button>
+                <button type="button" onclick="checkoutCartWA()" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm py-2.5 rounded-xl shadow-md">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Checkout via WhatsApp</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      document.body.insertAdjacentHTML('beforeend', modalHtml);
+      const modal = document.getElementById('builtInCartModal');
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeCartModal(); });
+      lucide.createIcons();
+    }
+
+    function renderCartModalItems() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalEl = document.getElementById('cartTotalPrice');
+      if (!container || !totalEl) return;
+
+      if (window.babyGrowCart.length === 0) {
+        container.innerHTML = `<div class="text-center py-8 text-gray-400"><p class="font-bold text-sm text-gray-600">Keranjang masih kosong</p><p class="text-xs mt-1">Klik tombol <strong>Masukkan Kelas</strong> pada salah satu dari 4 program.</p></div>`;
+        totalEl.textContent = 'Rp 0';
+        return;
+      }
+
+      let total = 0;
+      container.innerHTML = window.babyGrowCart.map((item, idx) => {
+        const subtotal = item.price * item.qty;
+        total += subtotal;
+        return `
+          <div class="flex items-center justify-between gap-3 bg-[#FCFBF7] border border-gray-200/80 rounded-2xl p-3">
+            <div class="min-w-0">
+              <h4 class="font-bubble text-sm font-bold text-gray-900 truncate">${item.name}</h4>
+              <p class="text-xs text-purple-700 font-semibold">Rp ${item.price.toLocaleString('id-ID')} / bln</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="changeCartQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-gray-200 hover:bg-gray-300 font-bold text-xs">-</button>
+              <span class="w-5 text-center text-xs font-bold">${item.qty}</span>
+              <button type="button" onclick="changeCartQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs">+</button>
+              <button type="button" onclick="removeCartItem(${idx})" class="ml-1 text-rose-500 hover:text-rose-700 text-xs font-bold">✕</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      totalEl.textContent = `Rp ${total.toLocaleString('id-ID')}`;
+    }
+
+    window.openCartModal = function () {
+      createCartModalIfNeeded();
+      renderCartModalItems();
+      const modal = document.getElementById('builtInCartModal');
+      if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    };
+
+    window.closeCartModal = function () {
+      const modal = document.getElementById('builtInCartModal');
+      if (modal) { modal.classList.add('hidden'); document.body.style.overflow = ''; }
+    };
+
+    window.checkoutCartWA = function () {
+      if (window.babyGrowCart.length === 0) return;
+      let total = 0;
+      const itemsText = window.babyGrowCart.map(item => {
+        const sub = item.price * item.qty;
+        total += sub;
+        return `- ${item.name} (${item.qty} anak) = Rp ${sub.toLocaleString('id-ID')}/bln`;
+      }).join('\n');
+      const msg = `*PENDAFTARAN KELAS - BABY GROW DAY CARE*\n\nProgram yang dipilih:\n${itemsText}\n\n*Total Estimasi: Rp ${total.toLocaleString('id-ID')}/bln*\n\nMohon info langkah pendaftaran selanjutnya. Terima kasih!`;
+      window.open(`https://wa.me/6281325034250?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    };
+
+    // Modal Keluhan Orang Tua
+    window.openKeluhanModal = function () {
+      window.location.href = 'index.html';
+    };
+
+    updateCartUI();
   </script>
-  <!-- Sistem Formulir Keluhan Orang Tua -->
-  <script src="keluhan.js"></script>
-  <!-- Sistem Keranjang Pendaftaran Multi-Anak -->
   <script src="cart.js"></script>
 </body>
 </html>
