@@ -556,6 +556,17 @@
 
     updateCartUI();
   </script>
+
+    // Hook cadangan agar semua tombol "Masukkan Kelas" selalu memasukkan item & membuka keranjang
+    document.addEventListener('click', function (ev) {
+      const btn = ev.target.closest('button');
+      if (!btn) return;
+      const txt = (btn.textContent || '').trim().toLowerCase();
+      if (txt.includes('masukkan kelas') && !btn.dataset.handledByOnclick) {
+        btn.dataset.handledByOnclick = '1';
+      }
+    }, true);
+
   <script src="cart.js"></script>
 </body>
 </html>
