@@ -219,90 +219,18 @@
   </header>
 
   <!-- ==========================================================================
-       VIDEO TUR FASILITAS SECTION (AUTOPLAY WITH SOUND)
-       ========================================================================== -->
-  <section class="py-12 sm:py-16 bg-gradient-to-b from-purple-50/70 via-[#FCFBF7] to-white border-b border-purple-100/70">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold text-sky-700 uppercase tracking-widest bg-sky-100 px-3.5 py-1 rounded-full border border-sky-200 inline-flex items-center gap-1.5">
-          <i data-lucide="video" class="w-3.5 h-3.5"></i>
-          <span>Video Tur Fasilitas</span>
-        </span>
-        <h1 class="font-bubble text-2xl sm:text-4xl font-extrabold text-gray-900 mt-3 leading-snug">
-          Lingkungan Aman, Bersih &amp; Nyaman untuk Si Kecil
-        </h1>
-        <p class="text-gray-600 text-xs sm:text-sm mt-2 leading-relaxed">
-          Lihat langsung suasana ruang bermain, area belajar sensori, dan kenyamanan fasilitas di <strong class="text-gray-900">Baby Grow Day Care Center</strong>.
-        </p>
-      </div>
-
-      <!-- Video Player Card -->
-      <div class="max-w-4xl mx-auto">
-        <div class="relative rounded-3xl overflow-hidden bg-gray-950 shadow-2xl border-4 border-white ring-1 ring-purple-100">
-
-          <!-- Video Fasilitas -->
-          <video
-            id="fasilitasVideo"
-            class="w-full max-h-[540px] object-contain bg-black"
-            autoplay
-            loop
-            playsinline
-            controls
-            preload="auto">
-            <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
-            Browser Anda tidak mendukung pemutar video HTML5.
-          </video>
-
-          <!-- Badge Status Autoplay & Suara -->
-          <div class="absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/65 backdrop-blur-md text-white text-[11px] font-bold border border-white/15">
-              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Tur Fasilitas Baby Grow</span>
-            </div>
-
-            <button
-              id="fasilitasSoundBtn"
-              type="button"
-              class="pointer-events-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-500 hover:bg-amber-600 text-white text-[11px] font-bold shadow-lg transition-all active:scale-95">
-              <i data-lucide="volume-2" id="fasilitasSoundIcon" class="w-3.5 h-3.5"></i>
-              <span id="fasilitasSoundText">Suara Aktif</span>
-            </button>
-          </div>
-
-        </div>
-
-        <!-- Bar Info Kontrol Bawah Video -->
-        <div id="soundNoticeBar" class="hidden mt-3 bg-amber-50 border border-amber-200 text-amber-900 rounded-2xl px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-2">
-            <i data-lucide="volume-x" class="w-4 h-4 text-amber-600 shrink-0"></i>
-            <span>Browser menunda suara otomatis saat halaman dibuka. Klik di mana saja atau tekan tombol <strong>Aktifkan Suara</strong>.</span>
-          </div>
-          <button
-            id="unmuteBannerBtn"
-            type="button"
-            class="bg-amber-500 hover:bg-amber-600 text-white font-bold px-3 py-1 rounded-lg text-[11px] transition-all">
-            Aktifkan Suara
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
        DAFTAR FASILITAS UNGGULAN DAY CARE
        ========================================================================== -->
-  <section class="py-14 sm:py-20 bg-white">
+  <section class="py-12 sm:py-16 bg-white">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8">
 
       <div class="text-center max-w-2xl mx-auto mb-12">
         <span class="text-xs font-bold text-purple-600 uppercase tracking-widest bg-purple-50 px-3 py-1 rounded-full border border-purple-200">
           Standar Kenyamanan &amp; Keamanan
         </span>
-        <h2 class="font-bubble text-2xl sm:text-3xl font-bold text-gray-900 mt-3">
+        <h1 class="font-bubble text-2xl sm:text-4xl font-extrabold text-gray-900 mt-3 leading-snug">
           Fasilitas Lengkap Baby Grow Day Care Center
-        </h2>
+        </h1>
         <p class="text-gray-500 text-sm mt-2">
           Dirancang khusus untuk mendukung tumbuh kembang optimal sekaligus memberi ketenangan bagi orang tua.
         </p>
@@ -312,7 +240,7 @@
 
         <!-- Fasilitas 1 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -320,10 +248,8 @@
               loop
               playsinline
               preload="auto"
-              poster="assets/images/facility-montessori.jpg"
-              data-start="0"
-              data-end="11">
-              <source src="assets/videos/daycare-kids.mp4" type="video/mp4">
+              poster="assets/images/facility-montessori.jpg">
+              <source src="assets/videos/facility-sensori.mp4" type="video/mp4">
             </video>
             <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -347,7 +273,7 @@
 
         <!-- Fasilitas 2 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -355,10 +281,8 @@
               loop
               playsinline
               preload="auto"
-              poster="assets/images/facility-playground.jpg"
-              data-start="0"
-              data-end="12">
-              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+              poster="assets/images/facility-playground.jpg">
+              <source src="assets/videos/facility-sterilisasi.mp4" type="video/mp4">
             </video>
             <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -382,7 +306,7 @@
 
         <!-- Fasilitas 3 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -417,7 +341,7 @@
 
         <!-- Fasilitas 4 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -425,10 +349,8 @@
               loop
               playsinline
               preload="auto"
-              poster="assets/images/facility-bedroom.jpg"
-              data-start="22"
-              data-end="32">
-              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+              poster="assets/images/facility-bedroom.jpg">
+              <source src="assets/videos/facility-tidur.mp4" type="video/mp4">
             </video>
             <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -452,7 +374,7 @@
 
         <!-- Fasilitas 5 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -460,10 +382,8 @@
               loop
               playsinline
               preload="auto"
-              poster="assets/images/facility-kitchen.jpg"
-              data-start="32"
-              data-end="45">
-              <source src="assets/videos/fasilitas-daycare.mp4" type="video/mp4">
+              poster="assets/images/facility-kitchen.jpg">
+              <source src="assets/videos/facility-dapur.mp4" type="video/mp4">
             </video>
             <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -487,7 +407,7 @@
 
         <!-- Fasilitas 6 -->
         <div class="bg-[#FCFBF7] rounded-3xl overflow-hidden border border-gray-100 card-hover flex flex-col">
-          <div class="relative aspect-video bg-gray-950 overflow-hidden">
+          <div class="relative aspect-[4/3] bg-gray-950 overflow-hidden">
             <video
               class="facility-card-video w-full h-full object-cover"
               autoplay
@@ -495,10 +415,8 @@
               loop
               playsinline
               preload="auto"
-              poster="assets/images/facility-medical.svg"
-              data-start="11"
-              data-end="22">
-              <source src="assets/videos/daycare-kids.mp4" type="video/mp4">
+              poster="assets/images/facility-medical.svg">
+              <source src="assets/videos/facility-kesehatan.mp4" type="video/mp4">
             </video>
             <div class="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -647,85 +565,7 @@
       }
     }
 
-    // Autoplay Video Fasilitas dengan Suara
-    const fasilitasVideo = document.getElementById('fasilitasVideo');
-    const fasilitasSoundBtn = document.getElementById('fasilitasSoundBtn');
-    const fasilitasSoundIcon = document.getElementById('fasilitasSoundIcon');
-    const fasilitasSoundText = document.getElementById('fasilitasSoundText');
-    const soundNoticeBar = document.getElementById('soundNoticeBar');
-    const unmuteBannerBtn = document.getElementById('unmuteBannerBtn');
-
-    function updateSoundUI() {
-      if (!fasilitasVideo || !fasilitasSoundBtn) return;
-      if (fasilitasVideo.muted) {
-        fasilitasSoundText.textContent = 'Aktifkan Suara';
-        fasilitasSoundIcon.setAttribute('data-lucide', 'volume-x');
-        fasilitasSoundBtn.classList.remove('bg-emerald-500', 'hover:bg-emerald-600');
-        fasilitasSoundBtn.classList.add('bg-amber-500', 'hover:bg-amber-600');
-      } else {
-        fasilitasSoundText.textContent = 'Suara Aktif';
-        fasilitasSoundIcon.setAttribute('data-lucide', 'volume-2');
-        fasilitasSoundBtn.classList.remove('bg-amber-500', 'hover:bg-amber-600');
-        fasilitasSoundBtn.classList.add('bg-emerald-500', 'hover:bg-emerald-600');
-        if (soundNoticeBar) soundNoticeBar.classList.add('hidden');
-      }
-      lucide.createIcons();
-    }
-
-    function enableSoundAndPlay() {
-      if (!fasilitasVideo) return;
-      fasilitasVideo.muted = false;
-      fasilitasVideo.volume = 1.0;
-      const playPromise = fasilitasVideo.play();
-      if (playPromise !== undefined) {
-        playPromise.then(() => {
-          updateSoundUI();
-        }).catch(() => {
-          // Fallback jika browser memblokir autoplay bersuara sebelum ada interaksi pengguna
-          fasilitasVideo.muted = true;
-          fasilitasVideo.play().catch(() => {});
-          if (soundNoticeBar) soundNoticeBar.classList.remove('hidden');
-          updateSoundUI();
-
-          const unlockAudio = () => {
-            fasilitasVideo.muted = false;
-            fasilitasVideo.volume = 1.0;
-            fasilitasVideo.play().catch(() => {});
-            updateSoundUI();
-          };
-          window.addEventListener('pointerdown', unlockAudio, { once: true });
-          window.addEventListener('keydown', unlockAudio, { once: true });
-        });
-      }
-    }
-
-    if (fasilitasVideo) {
-      enableSoundAndPlay();
-
-      if (fasilitasSoundBtn) {
-        fasilitasSoundBtn.addEventListener('click', () => {
-          fasilitasVideo.muted = !fasilitasVideo.muted;
-          if (!fasilitasVideo.muted) {
-            fasilitasVideo.volume = 1.0;
-            fasilitasVideo.play().catch(() => {});
-          }
-          updateSoundUI();
-        });
-      }
-
-      if (unmuteBannerBtn) {
-        unmuteBannerBtn.addEventListener('click', () => {
-          fasilitasVideo.muted = false;
-          fasilitasVideo.volume = 1.0;
-          fasilitasVideo.play().catch(() => {});
-          updateSoundUI();
-        });
-      }
-
-      fasilitasVideo.addEventListener('volumechange', updateSoundUI);
-    }
-
-    // Autoplay & Looping Segmen untuk Video Setiap Kartu Fasilitas
+    // Autoplay & Looping untuk Video Setiap Kartu Fasilitas
     const facilityVideos = document.querySelectorAll('.facility-card-video');
     facilityVideos.forEach((video) => {
       const start = Number(video.dataset.start || 0);
@@ -780,7 +620,6 @@
           const willUnmute = video.muted;
           if (willUnmute) {
             // Bisukan video lain agar suara tidak bertumpuk
-            if (fasilitasVideo) fasilitasVideo.muted = true;
             facilityVideos.forEach((other) => {
               if (other !== video) other.muted = true;
             });
